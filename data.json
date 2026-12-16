@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/16 下午5:21:37",
+  "updated_at": "2026/12/17 上午4:53:21",
   "count": 9795,
   "items": [
     {
@@ -265,14 +265,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd4/h9f/192681036644382.jpg"
-    },
-    {
-      "code": "160456",
-      "name": "ASUS 雙頻 Wi-Fi 7 可擴充式路由器 RT-BE3600S",
-      "price": "$2,449",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h7d/h19/470130422186014.jpg"
     },
     {
       "code": "169010-B",
@@ -1297,6 +1289,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hdd/h44/256217723568158.jpg"
+    },
+    {
+      "code": "138881",
+      "name": "HP 彩色雷射無線複合印表機 178nw 含1黑3彩 + 1黑碳匣",
+      "price": "$11,899",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/h48/137650256478238.jpg"
     },
     {
       "code": "131605",
@@ -2473,14 +2473,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h51/h1d/523257733742622.jpg"
-    },
-    {
-      "code": "165056-B",
-      "name": "Apple MacBook Pro 14吋 M6晶片 12核心 CPU 12核心 GPU 24GB 1TB SSD",
-      "price": "$68,999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h44/ha3/523257724141598.jpg"
     },
     {
       "code": "165054-B",
@@ -3787,6 +3779,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha5/hb0/506669201850398.jpg"
     },
     {
+      "code": "160456",
+      "name": "ASUS 雙頻 Wi-Fi 7 可擴充式路由器 RT-BE3600S",
+      "price": "$2,449",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h7d/h19/470130422186014.jpg"
+    },
+    {
       "code": "150078",
       "name": "Apple Pencil Pro",
       "price": "$4,185",
@@ -3857,14 +3857,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hba/ha2/506669124747294.jpg"
-    },
-    {
-      "code": "138881",
-      "name": "HP 彩色雷射無線複合印表機 178nw 含1黑3彩 + 1黑碳匣",
-      "price": "$11,899",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/h48/137650256478238.jpg"
     },
     {
       "code": "136510",
@@ -4113,6 +4105,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h75/h38/523257728925726.jpg"
+    },
+    {
+      "code": "165056-B",
+      "name": "Apple MacBook Pro 14吋 M6晶片 12核心 CPU 12核心 GPU 24GB 1TB SSD",
+      "price": "$68,999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h44/ha3/523257724141598.jpg"
     },
     {
       "code": "165038-B",
@@ -5547,14 +5547,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hcf/h95/439234195587102.jpg"
     },
     {
-      "code": "162151",
-      "name": "Jimclub 蛋型布面搖椅 含腳凳",
-      "price": "$5,899",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/heb/hbb/506668795199518.jpg"
-    },
-    {
       "code": "157491",
       "name": "歐樂B iO Gentle 微震科技充電式電動牙刷 2握柄+8刷頭",
       "price": "$4,089",
@@ -6227,14 +6219,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3d/h95/315743916458014.jpg"
     },
     {
-      "code": "149470",
-      "name": "TCL 333公升 變頻雙門冰箱 P333TM",
-      "price": "$13,999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha6/hcc/308063101059102.jpg"
-    },
-    {
       "code": "148769",
       "name": "飛利浦 抗敏除甲醛空氣清淨機 AC0917",
       "price": "$7,999",
@@ -6525,7 +6509,7 @@
     {
       "code": "1881606",
       "name": "科克蘭 雙層夾鏈冷凍保鮮袋 (大) 32入 X 6盒",
-      "price": "$599",
+      "price": "$579",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h18/hd2/343414016114718.jpg"
@@ -6585,14 +6569,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h85/he2/490097862148126.jpg"
-    },
-    {
-      "code": "159693",
-      "name": "SodaStream Terra 自動扣瓶氣泡水機",
-      "price": "$3,499",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd2/h8e/437687258873886.jpg"
     },
     {
       "code": "159502",
@@ -7371,6 +7347,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hbd/h0b/298052155473950.jpg"
     },
     {
+      "code": "141041",
+      "name": "艾美特 居浴兩用對流式電暖器 HC12108R",
+      "price": "$2,529",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hfe/he8/174435373023262.jpg"
+    },
+    {
       "code": "139914",
       "name": "象印 壓力IH炊飯電子鍋 NW-HXF10",
       "price": "$9,999",
@@ -7579,14 +7563,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfc/h63/503356416688158.jpg"
     },
     {
-      "code": "161724",
-      "name": "TCL 85吋 A400M 高階 QD-Mini LED 量子智能連網液晶顯示器 不含視訊盒 85A400M",
-      "price": "$59,999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h1a/hf0/490097907892254.jpg"
-    },
-    {
       "code": "161696",
       "name": "Circle Joy 不鏽鋼電動調味料研磨機 2件組",
       "price": "$729",
@@ -7725,9 +7701,9 @@
     {
       "code": "152339",
       "name": "歐司朗 LED 護眼檯燈",
-      "price": "$3,199",
-      "original_price": null,
-      "discount": null,
+      "price": "$2,599",
+      "original_price": "$3,199",
+      "discount": "$600",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2a/h5e/401755728904222.jpg"
     },
     {
@@ -8291,14 +8267,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h12/hd1/379632226271262.jpg"
     },
     {
-      "code": "154926",
-      "name": "伊萊克斯 12公升極適家居 500 清淨除濕機 ED1251DD",
-      "price": "$12,789",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h5f/ha5/386020185866270.jpg"
-    },
-    {
       "code": "153085",
       "name": "美康雅 二合一手持式掛燙熨斗 GS308TW",
       "price": "$1,999",
@@ -8393,6 +8361,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf9/h48/298414436712478.jpg"
+    },
+    {
+      "code": "149318",
+      "name": "百靈 經典復刻 現代主義 掛鐘 壁鐘 白色 BC26-W",
+      "price": "$899",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h49/hcb/298414433370142.jpg"
     },
     {
       "code": "149317",
@@ -10387,6 +10363,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h34/h41/382511419949086.jpg"
     },
     {
+      "code": "152585",
+      "name": "德國百靈 經典類比鬧鐘 黑白 #BC12BW",
+      "price": "$799",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/hbb/344774510542878.jpg"
+    },
+    {
       "code": "152577",
       "name": "德國百靈 經典類比鬧鐘 灰 #BC22G",
       "price": "$1,099",
@@ -10521,14 +10505,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha6/hbe/255087841607710.jpg"
-    },
-    {
-      "code": "146484",
-      "name": "Ballarini Ancona 不鏽鋼單柄湯鍋 + 雙耳湯鍋含蓋 4件組",
-      "price": "$1,399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4c/hf2/256217708691486.jpg"
     },
     {
       "code": "146409-B",
@@ -13097,14 +13073,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfe/h9d/260838228426782.jpg"
-    },
-    {
-      "code": "640857",
-      "name": "Caliphil 雙人純棉床包兩用被四件組 152公分 X 190公分 伊莉雅絲",
-      "price": "$2,289",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf8/hf4/260517143642142.jpg"
     },
     {
       "code": "6408561",
@@ -16451,12 +16419,28 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9d/h1f/344774521618462.jpg"
     },
     {
+      "code": "152588",
+      "name": "德國百靈 經典類比鬧鐘 灰 #BC12G",
+      "price": "$799",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha2/h84/344774514802718.jpg"
+    },
+    {
       "code": "152587",
       "name": "德國百靈 經典類比鬧鐘 白 #BC12W",
       "price": "$799",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h32/hbf/345530185252894.jpg"
+    },
+    {
+      "code": "152586",
+      "name": "德國百靈 經典類比鬧鐘 黑 #BC12B",
+      "price": "$799",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hbd/h5a/344774511067166.jpg"
     },
     {
       "code": "152580",
@@ -16945,6 +16929,22 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h25/h39/379074198306846.jpg"
+    },
+    {
+      "code": "149315",
+      "name": "百靈 經典指針式掛鐘 白色 BC06-W",
+      "price": "$899",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h30/h33/298414421901342.jpg"
+    },
+    {
+      "code": "149314",
+      "name": "百靈 經典指針式掛鐘 黑色 BC06-B",
+      "price": "$899",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h51/hdf/298414387036190.jpg"
     },
     {
       "code": "149226",
@@ -18949,9 +18949,9 @@
     {
       "code": "1782904",
       "name": "DPS Insight 電競椅 黑金",
-      "price": "$4,799",
-      "original_price": null,
-      "discount": null,
+      "price": "$3,849",
+      "original_price": "$4,799",
+      "discount": "$950",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h4c/h3e/384789214756894.jpg"
     },
     {
@@ -18977,6 +18977,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h37/ha1/10688517636126.jpg"
+    },
+    {
+      "code": "162151",
+      "name": "Jimclub 蛋型布面搖椅 含腳凳",
+      "price": "$5,899",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/heb/hbb/506668795199518.jpg"
     },
     {
       "code": "111557",
@@ -19027,12 +19035,28 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h0c/h47/205293524123678.jpg"
     },
     {
+      "code": "149470",
+      "name": "TCL 333公升 變頻雙門冰箱 P333TM",
+      "price": "$13,999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha6/hcc/308063101059102.jpg"
+    },
+    {
       "code": "153519",
       "name": "飛利浦 55吋 4K Google TV 顯示器 55PUH7630/96",
       "price": "$13,699",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h73/h71/438072169955358.jpg"
+    },
+    {
+      "code": "159693",
+      "name": "SodaStream Terra 自動扣瓶氣泡水機",
+      "price": "$3,499",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd2/h8e/437687258873886.jpg"
     },
     {
       "code": "164063",
@@ -19049,14 +19073,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5c/h3f/502266442022942.jpg"
-    },
-    {
-      "code": "141041",
-      "name": "艾美特 居浴兩用對流式電暖器 HC12108R",
-      "price": "$2,529",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hfe/he8/174435373023262.jpg"
     },
     {
       "code": "946339",
@@ -19083,6 +19099,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h15/hc8/501514882678814.jpg"
     },
     {
+      "code": "161724",
+      "name": "TCL 85吋 A400M 高階 QD-Mini LED 量子智能連網液晶顯示器 不含視訊盒 85A400M",
+      "price": "$59,999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h1a/hf0/490097907892254.jpg"
+    },
+    {
       "code": "163057",
       "name": "IRIS OHYAMA 360° 旋轉折疊椅 淺灰色",
       "price": "$2,289",
@@ -19091,20 +19115,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h17/hc5/504930914566174.jpg"
     },
     {
+      "code": "154926",
+      "name": "伊萊克斯 12公升極適家居 500 清淨除濕機 ED1251DD",
+      "price": "$12,789",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h5f/ha5/386020185866270.jpg"
+    },
+    {
       "code": "154036",
       "name": "大金 4-6坪 3.5kW 大關Z系列 變頻冷暖一對一分離式冷氣 含運費及基本安裝",
       "price": "$37,399",
       "original_price": "$40,499",
       "discount": "$3,100",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h92/h8b/361386704470046.jpg"
-    },
-    {
-      "code": "149318",
-      "name": "百靈 經典復刻 現代主義 掛鐘 壁鐘 白色 BC26-W",
-      "price": "$899",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h49/hcb/298414433370142.jpg"
     },
     {
       "code": "135230",
@@ -19203,12 +19227,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/he7/h59/452750214463518.jpg"
     },
     {
-      "code": "152585",
-      "name": "德國百靈 經典類比鬧鐘 黑白 #BC12BW",
-      "price": "$799",
+      "code": "146484",
+      "name": "Ballarini Ancona 不鏽鋼單柄湯鍋 + 雙耳湯鍋含蓋 4件組",
+      "price": "$1,399",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/hbb/344774510542878.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4c/hf2/256217708691486.jpg"
     },
     {
       "code": "145619",
@@ -19289,6 +19313,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h84/h69/361110574202910.jpg"
+    },
+    {
+      "code": "640857",
+      "name": "Caliphil 雙人純棉床包兩用被四件組 152公分 X 190公分 伊莉雅絲",
+      "price": "$2,289",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf8/hf4/260517143642142.jpg"
     },
     {
       "code": "640856",
@@ -19373,9 +19405,9 @@
     {
       "code": "158418",
       "name": "Sidiz 人體工學網布辦公椅 灰",
-      "price": "$4,389",
-      "original_price": null,
-      "discount": null,
+      "price": "$3,489",
+      "original_price": "$4,389",
+      "discount": "$900",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h91/h82/471660197576734.jpg"
     },
     {
@@ -19523,44 +19555,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2f/h36/362804415889438.jpg"
     },
     {
-      "code": "152588",
-      "name": "德國百靈 經典類比鬧鐘 灰 #BC12G",
-      "price": "$799",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha2/h84/344774514802718.jpg"
-    },
-    {
-      "code": "152586",
-      "name": "德國百靈 經典類比鬧鐘 黑 #BC12B",
-      "price": "$799",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hbd/h5a/344774511067166.jpg"
-    },
-    {
       "code": "152534",
       "name": "東芝 Regza 65型 4K QLED 144Hz 全陣列背光智慧顯示器65Z670NT",
       "price": "$29,499",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf7/h24/438072160911390.jpg"
-    },
-    {
-      "code": "149315",
-      "name": "百靈 經典指針式掛鐘 白色 BC06-W",
-      "price": "$899",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h30/h33/298414421901342.jpg"
-    },
-    {
-      "code": "149314",
-      "name": "百靈 經典指針式掛鐘 黑色 BC06-B",
-      "price": "$899",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h51/hdf/298414387036190.jpg"
     },
     {
       "code": "148412",
@@ -19635,6 +19635,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h65/h2e/508719848128542.jpg"
     },
     {
+      "code": "1896901",
+      "name": "Lifetime 塑膠折疊椅 4入組 白",
+      "price": "$2,499",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2c/h2a/369281204486174.jpg"
+    },
+    {
       "code": "158245",
       "name": "INTEX Jump-O-Lene 城堡彈跳池",
       "price": "$1,739",
@@ -19693,17 +19701,17 @@
     {
       "code": "1807228",
       "name": "Yardistry 7.6呎 X 7.6呎 戶外遮陽亭",
-      "price": "$59,999",
-      "original_price": null,
-      "discount": null,
+      "price": "$47,999",
+      "original_price": "$59,999",
+      "discount": "$12,000",
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc2/h89/489126587400222.jpg"
     },
     {
       "code": "1807224",
       "name": "Mirador 111DA 8.8呎 X 8.2呎 戶外遮陽亭 深灰色",
-      "price": "$59,999",
-      "original_price": null,
-      "discount": null,
+      "price": "$47,999",
+      "original_price": "$59,999",
+      "discount": "$12,000",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/h85/472952462016542.jpg"
     },
     {
@@ -19733,33 +19741,33 @@
     {
       "code": "2127695",
       "name": "Mirador 111DA 10呎 X 10呎 戶外遮陽亭 白色",
-      "price": "$61,999",
-      "original_price": null,
-      "discount": null,
+      "price": "$49,559",
+      "original_price": "$61,999",
+      "discount": "$12,440",
       "img": "https://www.costco.com.tw/medias/sys_master/images/had/hcc/472952507236382.jpg"
     },
     {
       "code": "2127608",
       "name": "Yardistry 12呎 X 14呎 戶外遮陽亭",
-      "price": "$89,999",
-      "original_price": null,
-      "discount": null,
+      "price": "$71,999",
+      "original_price": "$89,999",
+      "discount": "$18,000",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h0c/h3d/489126754156574.jpg"
     },
     {
       "code": "2127216",
       "name": "Mirador 111DA 10呎 X 10呎 戶外遮陽亭 深灰色",
-      "price": "$59,999",
-      "original_price": null,
-      "discount": null,
+      "price": "$47,999",
+      "original_price": "$59,999",
+      "discount": "$12,000",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9f/h68/472952502779934.jpg"
     },
     {
       "code": "2127011",
       "name": "Mirador 111DA 10呎 X 20呎 戶外遮陽亭 深灰色",
-      "price": "$109,999",
-      "original_price": null,
-      "discount": null,
+      "price": "$87,999",
+      "original_price": "$109,999",
+      "discount": "$22,000",
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb4/h13/472952499929118.jpg"
     },
     {
@@ -19773,17 +19781,17 @@
     {
       "code": "1807326",
       "name": "Mirador 111DA 8.8呎 X 14.4呎 戶外遮陽亭 白色",
-      "price": "$74,999",
-      "original_price": null,
-      "discount": null,
+      "price": "$59,999",
+      "original_price": "$74,999",
+      "discount": "$15,000",
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfb/haa/472952470601758.jpg"
     },
     {
       "code": "1807225",
       "name": "Mirador 111DA 8.8呎 X 14.4呎 戶外遮陽亭 深灰色",
-      "price": "$74,999",
-      "original_price": null,
-      "discount": null,
+      "price": "$59,999",
+      "original_price": "$74,999",
+      "discount": "$15,000",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h17/hac/472952465883166.jpg"
     },
     {
@@ -19821,9 +19829,9 @@
     {
       "code": "1690280",
       "name": "Mirador 111DA 10呎 X 20呎 戶外遮陽亭 白色",
-      "price": "$109,999",
-      "original_price": null,
-      "discount": null,
+      "price": "$87,999",
+      "original_price": "$109,999",
+      "discount": "$22,000",
       "img": "https://www.costco.com.tw/medias/sys_master/images/hbe/h96/472952457429022.jpg"
     },
     {
@@ -19905,14 +19913,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6f/h7b/16243884359710.jpg"
-    },
-    {
-      "code": "1896901",
-      "name": "Lifetime 塑膠折疊椅 4入組 白",
-      "price": "$2,499",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2c/h2a/369281204486174.jpg"
     },
     {
       "code": "131227",
@@ -20963,6 +20963,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc2/h5e/240231528661022.jpg"
     },
     {
+      "code": "143962",
+      "name": "Kohler Cachet Quiet-Close 系列緩降馬桶蓋 4636-RL-0",
+      "price": "$1,779",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha9/h56/225582865121310.jpg"
+    },
+    {
       "code": "141947",
       "name": "dormakaba 五合一人臉辨識智慧電子鎖 FA9000",
       "price": "$24,399",
@@ -21089,6 +21097,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h18/h3f/15712124174366.jpg"
+    },
+    {
+      "code": "1844246",
+      "name": "Mac Sports 全地形折疊拖車附煞車輪",
+      "price": "$2,999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4d/hb7/466558820745246.jpg"
     },
     {
       "code": "1806348",
@@ -21489,14 +21505,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h0a/h0a/238305950728222.jpg"
-    },
-    {
-      "code": "144161",
-      "name": "和成 沐浴龍頭 BF520",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/h38/219954975965214.jpg"
     },
     {
       "code": "144160",
@@ -22019,14 +22027,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h40/h48/279044999249950.jpg"
     },
     {
-      "code": "143962",
-      "name": "Kohler Cachet Quiet-Close 系列緩降馬桶蓋 4636-RL-0",
-      "price": "$1,779",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha9/h56/225582865121310.jpg"
-    },
-    {
       "code": "1936026",
       "name": "HOTO Wand 無線電動清潔刷",
       "price": "$729",
@@ -22041,14 +22041,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h25/h53/502266475970590.jpg"
-    },
-    {
-      "code": "1844246",
-      "name": "Mac Sports 全地形折疊拖車附煞車輪",
-      "price": "$2,999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4d/hb7/466558820745246.jpg"
     },
     {
       "code": "160163",
@@ -22097,6 +22089,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h67/h36/296816272736286.jpg"
+    },
+    {
+      "code": "144161",
+      "name": "和成 沐浴龍頭 BF520",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/h38/219954975965214.jpg"
     },
     {
       "code": "142895",
@@ -23371,14 +23371,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb4/h67/332150462906398.jpg"
     },
     {
-      "code": "238410",
-      "name": "適樂膚 溫和泡沫潔膚露 976毫升",
-      "price": "$789",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h80/he1/433249678196766.jpg"
-    },
-    {
       "code": "146005",
       "name": "棕欖 橄欖精萃保濕沐浴乳 4公斤",
       "price": "$369",
@@ -23987,14 +23979,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc9/h1e/50344441380894.jpg"
     },
     {
-      "code": "151738",
-      "name": "日本獅王 趣淨抗菌洗手慕斯花香組 500毫升 1入 + 2公升補充瓶 1入",
-      "price": "$699",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h51/h6c/332150674194462.jpg"
-    },
-    {
       "code": "144826",
       "name": "牛乳石鹼 植物性無添加沐浴乳 500毫升",
       "price": "$249",
@@ -24153,14 +24137,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h67/h90/381454935261214.jpg"
-    },
-    {
-      "code": "149204",
-      "name": "來復易 宛如內褲超薄成人紙褲 M 72片",
-      "price": "$999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h08/h2a/295028807401502.jpg"
     },
     {
       "code": "148193",
@@ -26955,6 +26931,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/h1c/381454938275870.jpg"
     },
     {
+      "code": "154032",
+      "name": "belif 斗篷草高效水分炸彈霜 31毫升 X 2入",
+      "price": "$975",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h83/h72/398741511077918.jpg"
+    },
+    {
       "code": "153267",
       "name": "米森 乳清蛋白纖食餐 草莓莓果 70公克 X 12包",
       "price": "$749",
@@ -28273,14 +28257,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hce/h8a/150219055726622.jpg"
-    },
-    {
-      "code": "137233",
-      "name": "靠得住pH5.5安全瞬吸護墊 17.5cm 24片x18包",
-      "price": "$559",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h62/h08/118693228118046.jpg"
     },
     {
       "code": "135960",
@@ -29715,6 +29691,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h94/h36/103208532148254.jpg"
     },
     {
+      "code": "131302",
+      "name": "MARO17 Black Plus 洗髮精+膠原健髮噴霧",
+      "price": "$1,299",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd4/ha6/62224339894302.jpg"
+    },
+    {
       "code": "1296031",
       "name": "科克蘭 助聽器電池 Size 10",
       "price": "$285",
@@ -30619,6 +30603,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/products/h2b/hf3/8834817130526.jpg"
     },
     {
+      "code": "238410",
+      "name": "適樂膚 溫和泡沫潔膚露 976毫升",
+      "price": "$789",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h80/he1/433249678196766.jpg"
+    },
+    {
       "code": "156439",
       "name": "米森 纖女低脂乳清蛋白飲 紅玉歐蕾 750公克",
       "price": "$1,199",
@@ -30643,12 +30635,28 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h02/h26/398741201223710.jpg"
     },
     {
+      "code": "151738",
+      "name": "日本獅王 趣淨抗菌洗手慕斯花香組 500毫升 1入 + 2公升補充瓶 1入",
+      "price": "$699",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h51/h6c/332150674194462.jpg"
+    },
+    {
       "code": "662630",
       "name": "科克蘭 還原型輔酵素Q10 25毫克+維生素E 液態軟膠囊 150粒",
       "price": "$919",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h37/h91/32150074654750.jpg"
+    },
+    {
+      "code": "149204",
+      "name": "來復易 宛如內褲超薄成人紙褲 M 72片",
+      "price": "$999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h08/h2a/295028807401502.jpg"
     },
     {
       "code": "146562",
@@ -30689,14 +30697,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h95/h6b/48950165864478.jpg"
-    },
-    {
-      "code": "154032",
-      "name": "belif 斗篷草高效水分炸彈霜 31毫升 X 2入",
-      "price": "$975",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h83/h72/398741511077918.jpg"
     },
     {
       "code": "159911",
@@ -30747,6 +30747,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h87/h70/138871498965022.jpg"
     },
     {
+      "code": "137233",
+      "name": "靠得住pH5.5安全瞬吸護墊 17.5cm 24片x18包",
+      "price": "$559",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h62/h08/118693228118046.jpg"
+    },
+    {
       "code": "139129",
       "name": "健康力 優關鍵360凍 45入",
       "price": "$1,359",
@@ -30761,14 +30769,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/heb/h58/507674664009758.jpg"
-    },
-    {
-      "code": "131302",
-      "name": "MARO17 Black Plus 洗髮精+膠原健髮噴霧",
-      "price": "$1,299",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd4/ha6/62224339894302.jpg"
     },
     {
       "code": "994333",
@@ -31877,7 +31877,7 @@
     {
       "code": "132083",
       "name": "宏裕行 冷凍花枝蝦卷 1公斤",
-      "price": "$669",
+      "price": "$599",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h00/h15/64294387777566.jpg"
@@ -31977,14 +31977,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf0/hf2/34526582931486.jpg"
-    },
-    {
-      "code": "134819",
-      "name": "大武山牧場 茶葉蛋 600公克 X 6包",
-      "price": "$579",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h41/hba/469716639645726.jpg"
     },
     {
       "code": "527792",
@@ -34603,6 +34595,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf4/h92/455116981731358.jpg"
     },
     {
+      "code": "888668",
+      "name": "翠果子 古早味手工黑芝麻糕 480公克",
+      "price": "$329",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h7c/h92/298414615429150.jpg"
+    },
+    {
       "code": "75620",
       "name": "S&B 特樂口元氣咖哩 甘 1公斤",
       "price": "$259",
@@ -35413,7 +35413,7 @@
     {
       "code": "619064",
       "name": "McCormick 蒙特婁口味雞肉調味料 652公克",
-      "price": "$319",
+      "price": "$349",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3f/hcb/11953611505694.jpg"
@@ -37573,7 +37573,7 @@
     {
       "code": "158083",
       "name": "鬼金棒 辣麻味噌拉麵 138公克 X 10入",
-      "price": "$625",
+      "price": "$497",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h4c/haa/415043990454302.jpg"
@@ -37713,6 +37713,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/he9/396189855252510.jpg"
+    },
+    {
+      "code": "164280",
+      "name": "泰安 安康豬 台灣冷凍豬腹脅排切塊 300公克 X 10盒/箱",
+      "price": "$1,689",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h8a/he6/527372028903454.jpg"
     },
     {
       "code": "162219",
@@ -38187,6 +38195,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/hff/386020419108894.jpg"
     },
     {
+      "code": "154433",
+      "name": "金御園 冷凍綜合煎餅 120公克 X 12入",
+      "price": "$339",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he2/hfe/367572759019550.jpg"
+    },
+    {
       "code": "151631",
       "name": "一芯一粒 御黑米 3公斤",
       "price": "$489",
@@ -38323,6 +38339,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6e/h2c/315744204226590.jpg"
     },
     {
+      "code": "164276",
+      "name": "泰安 安康豬 台灣冷凍豬梅花肉排 300公克 X 10盒/箱",
+      "price": "$1,559",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h38/h5e/527372028608542.jpg"
+    },
+    {
       "code": "162403",
       "name": "灣仔碼頭 冷凍干貝豬肉水餃 450公克 X 3包",
       "price": "$497",
@@ -38337,6 +38361,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h35/h5b/468568618860574.jpg"
+    },
+    {
+      "code": "157713",
+      "name": "大成 冷凍土雞里肌肉 4.8公斤",
+      "price": "$1,229",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h9a/h5b/403085692895262.jpg"
     },
     {
       "code": "155716",
@@ -38417,6 +38449,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9d/h9d/210493797335070.jpg"
+    },
+    {
+      "code": "960666",
+      "name": "米森 無麩質莓果一口捲 17公克 X 5包 X 6盒",
+      "price": "$739",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h8c/hd4/432046604681246.jpg"
     },
     {
       "code": "960663",
@@ -38549,7 +38589,7 @@
     {
       "code": "164023",
       "name": "老協珍 X 晶華軒 冷凍石斑西施泡飯 1520公克",
-      "price": "$3,169",
+      "price": "$2,999",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/hce/508719817031710.jpg"
@@ -38585,6 +38625,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h00/h35/279946052665374.jpg"
+    },
+    {
+      "code": "146553",
+      "name": "IRIS OHYAMA 低溫製法生切麻糬 1公斤 X 2包",
+      "price": "$559",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd8/h32/242857644818462.jpg"
     },
     {
       "code": "145456",
@@ -38987,6 +39035,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hbc/hfb/526007394500638.jpg"
     },
     {
+      "code": "162435",
+      "name": "凱馨 台灣冷凍法洛斯土雞胸薄片 360公克 X 12入",
+      "price": "$1,399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/hbb/488032050118686.jpg"
+    },
+    {
       "code": "160100",
       "name": "元進莊 冷藏黑蒜雞湯 1200公克 X 2入",
       "price": "$739",
@@ -39193,6 +39249,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h74/h2b/527372032245790.jpg"
+    },
+    {
+      "code": "164282",
+      "name": "泰安 安康豬 台灣冷凍豬肉綜合包 15入",
+      "price": "$2,549",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he5/hf0/536636066988062.jpg"
     },
     {
       "code": "162362",
@@ -41269,9 +41333,9 @@
     {
       "code": "67643",
       "name": "New Choice 摩卡咖啡脆捲 1公斤",
-      "price": "$235",
-      "original_price": "$289",
-      "discount": "$54",
+      "price": "$289",
+      "original_price": null,
+      "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h49/h4b/79975395360798.webp"
     },
     {
@@ -41297,6 +41361,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h67/hd8/123032957190174.jpg"
+    },
+    {
+      "code": "134819",
+      "name": "大武山牧場 茶葉蛋 600公克 X 6包",
+      "price": "$579",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h41/hba/469716639645726.jpg"
     },
     {
       "code": "143895",
@@ -41353,14 +41425,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd5/hbc/34958970421278.jpg"
-    },
-    {
-      "code": "888668",
-      "name": "翠果子 古早味手工黑芝麻糕 480公克",
-      "price": "$329",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h7c/h92/298414615429150.jpg"
     },
     {
       "code": "153788",
@@ -41427,14 +41491,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h58/ha3/262758173966366.jpg"
     },
     {
-      "code": "164280",
-      "name": "泰安 安康豬 台灣冷凍豬腹脅排切塊 300公克 X 10盒/箱",
-      "price": "$1,689",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h8a/he6/527372028903454.jpg"
-    },
-    {
       "code": "872027",
       "name": "Baci 義大利之吻 巧克力禮盒 350公克",
       "price": "$629",
@@ -41451,14 +41507,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf2/had/413421499285534.jpg"
     },
     {
-      "code": "154433",
-      "name": "金御園 冷凍綜合煎餅 120公克 X 12入",
-      "price": "$339",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he2/hfe/367572759019550.jpg"
-    },
-    {
       "code": "143669",
       "name": "台灣冷凍鴨胸真空包 7.2公斤",
       "price": "$3,099",
@@ -41467,44 +41515,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h1b/ha1/203141680234526.jpg"
     },
     {
-      "code": "164276",
-      "name": "泰安 安康豬 台灣冷凍豬梅花肉排 300公克 X 10盒/箱",
-      "price": "$1,559",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h38/h5e/527372028608542.jpg"
-    },
-    {
-      "code": "157713",
-      "name": "大成 冷凍土雞里肌肉 4.8公斤",
-      "price": "$1,229",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h9a/h5b/403085692895262.jpg"
-    },
-    {
       "code": "124372",
       "name": "明治 杏仁可可球袋裝 1000公克",
       "price": "$609",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd5/hec/227295521177630.jpg"
-    },
-    {
-      "code": "960666",
-      "name": "米森 無麩質莓果一口捲 17公克 X 5包 X 6盒",
-      "price": "$739",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h8c/hd4/432046604681246.jpg"
-    },
-    {
-      "code": "146553",
-      "name": "IRIS OHYAMA 低溫製法生切麻糬 1公斤 X 2包",
-      "price": "$559",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd8/h32/242857644818462.jpg"
     },
     {
       "code": "2477701",
@@ -41529,22 +41545,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6c/h7a/398742020685854.jpg"
-    },
-    {
-      "code": "162435",
-      "name": "凱馨 台灣冷凍法洛斯土雞胸薄片 360公克 X 12入",
-      "price": "$1,399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/hbb/488032050118686.jpg"
-    },
-    {
-      "code": "164282",
-      "name": "泰安 安康豬 台灣冷凍豬肉綜合包 15入",
-      "price": "$2,549",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he5/hf0/536636066988062.jpg"
     },
     {
       "code": "158243",
@@ -41773,7 +41773,7 @@
     {
       "code": "159838",
       "name": "久世福 海鮮珍味禮盒 400公克 (烤竹筴魚乾+香烤鰻魚乾)",
-      "price": "$495",
+      "price": "$499",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3b/h3d/526007380377630.jpg"
@@ -43493,7 +43493,7 @@
     {
       "code": "2025865",
       "name": "Puma 女運動內衣兩件組 XL",
-      "price": "$729",
+      "price": "$749",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h79/h92/488032638435358.jpg"
@@ -43501,7 +43501,7 @@
     {
       "code": "2025858",
       "name": "Puma 女運動內衣兩件組 M",
-      "price": "$729",
+      "price": "$749",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h35/hb4/488032618414110.jpg"
@@ -44845,7 +44845,7 @@
     {
       "code": "2025864",
       "name": "Puma 女運動內衣兩件組 L",
-      "price": "$729",
+      "price": "$749",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf7/h43/488032629424158.jpg"
@@ -46445,7 +46445,7 @@
     {
       "code": "2025855",
       "name": "Puma 女運動內衣兩件組 S",
-      "price": "$729",
+      "price": "$749",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/he6/488032611827742.jpg"
@@ -46985,6 +46985,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h91/ha0/522405954387998.jpg"
+    },
+    {
+      "code": "160679",
+      "name": "郡是 女發熱保暖肚圍 紫",
+      "price": "$669",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/hbe/522083760439326.jpg"
     },
     {
       "code": "160678",
@@ -48171,14 +48179,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h99/h29/487711205720094.jpg"
     },
     {
-      "code": "160679",
-      "name": "郡是 女發熱保暖肚圍 紫",
-      "price": "$669",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/hbe/522083760439326.jpg"
-    },
-    {
       "code": "156862",
       "name": "OUTDOOR 男短袖上衣",
       "price": "$449",
@@ -48269,7 +48269,7 @@
     {
       "code": "159851",
       "name": "PAMP 幸運鳳凰 黃金條塊 999.9純金 10公克",
-      "price": "$43,509",
+      "price": "$43,559",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/h66/523257635864606.jpg"
@@ -51797,7 +51797,7 @@
     {
       "code": "162056",
       "name": "PAMP 羊年彌月黃金條塊 999.9純金 5公克",
-      "price": "$22,489",
+      "price": "$22,669",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h4f/h11/524431976431646.jpg"
@@ -52241,14 +52241,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h0f/h7d/350548680736798.jpg"
-    },
-    {
-      "code": "149167",
-      "name": "歐護噴霧式防蚊液 180毫升 X 3入",
-      "price": "$419",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h99/h27/325606288719902.jpg"
     },
     {
       "code": "144442",
@@ -52859,6 +52851,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/h20/153320606007326.jpg"
     },
     {
+      "code": "1872234",
+      "name": "Mac Sports 全地形折疊拖車 附煞車輪",
+      "price": "$2,399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h60/h52/439234210070558.jpg"
+    },
+    {
       "code": "163086",
       "name": "grantclassic 二勢力 Dualfind Pro 機車手機架 雙系統定位倉版",
       "price": "$1,299",
@@ -52937,14 +52937,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/hf4/168536096112670.jpg"
-    },
-    {
-      "code": "116482",
-      "name": "巨園開花肥 5公斤 X 4入",
-      "price": "$599",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h20/h73/12447182979102.jpg"
     },
     {
       "code": "116481",
@@ -53299,14 +53291,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/h78/492247739203614.jpg"
     },
     {
-      "code": "162617",
-      "name": "馬牌 235/60 R18 103V XC7 CS SIL 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h7d/hcf/368528941383710.jpg"
-    },
-    {
       "code": "162616",
       "name": "馬牌 215/60 R17 96H XC7 CS SIL 輪胎",
       "price": "點入確認價格",
@@ -53593,6 +53577,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h53/275511569580062.jpg"
+    },
+    {
+      "code": "148601",
+      "name": "倍耐力 235/55 R19 105V XL P-ZERO VOL 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
     },
     {
       "code": "148545",
@@ -54961,6 +54953,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
+    },
+    {
+      "code": "165724",
+      "name": "倍耐力 225/55 R19 SC-MS 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h21/h99/527372075597854.jpg"
     },
     {
       "code": "165723",
@@ -56371,14 +56371,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h8c/455933970350110.jpg"
     },
     {
-      "code": "161246",
-      "name": "普利司通 235/55 R19 105W ALENZA LX200 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h8c/455933970350110.jpg"
-    },
-    {
       "code": "161242",
       "name": "普利司通 225/60 R16 98V ECOPIA EP300 輪胎",
       "price": "點入確認價格",
@@ -56453,14 +56445,6 @@
     {
       "code": "161218",
       "name": "普利司通 235/35 R19 91Y POTENZA RE005 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h5e/he0/450045417193502.jpg"
-    },
-    {
-      "code": "161217",
-      "name": "普利司通 225/40 R19 93Y POTENZA RE005 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
@@ -57411,14 +57395,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfe/hb6/368528939548702.jpg"
     },
     {
-      "code": "155370",
-      "name": "馬牌 295/35 R21 107Y XL FR UX7 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hfe/hb6/368528939548702.jpg"
-    },
-    {
       "code": "155368",
       "name": "馬牌 265/45 R20 108Y XL FR UX7 輪胎",
       "price": "點入確認價格",
@@ -58107,14 +58083,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h53/275511569580062.jpg"
     },
     {
-      "code": "154206",
-      "name": "倍耐力 285/35 R22 106Y XL P ZERO PZ3 N0 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h06/h31/275511570628638.jpg"
-    },
-    {
       "code": "154200",
       "name": "倍耐力 275/45 R20 110Y XL P ZERO PZ3 N0 輪胎",
       "price": "點入確認價格",
@@ -58195,6 +58163,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
     },
     {
+      "code": "154185",
+      "name": "倍耐力 275/40 R22 107Y XL P-ZERO PZ4 I* ncs elt 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
+    },
+    {
       "code": "154184",
       "name": "倍耐力 315/30 R22 107Y XL P-ZERO PZ4 * KS 輪胎",
       "price": "點入確認價格",
@@ -58267,6 +58243,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
     },
     {
+      "code": "154167",
+      "name": "倍耐力 275/40 R19 105Y XL P-ZERO PZ4 MO 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
+    },
+    {
       "code": "154166",
       "name": "倍耐力 225/45 R19 96Y XL P-ZERO PZ4 * 輪胎",
       "price": "點入確認價格",
@@ -58321,6 +58305,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h68/h94/275511641210910.jpg"
+    },
+    {
+      "code": "154143",
+      "name": "倍耐力 285/45 R22 114V XL S-VEas 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h60/275511641276446.jpg"
     },
     {
       "code": "154142",
@@ -60003,6 +59995,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h60/275511641276446.jpg"
     },
     {
+      "code": "148683",
+      "name": "倍耐力 225/55 R18 98H S-VEas 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h60/275511641276446.jpg"
+    },
+    {
       "code": "148680",
       "name": "倍耐力 225/60 R17 99H S-VEas 輪胎",
       "price": "點入確認價格",
@@ -60035,12 +60035,28 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h53/275511569580062.jpg"
     },
     {
+      "code": "148673",
+      "name": "倍耐力 215/60 R17 96V S-VEas 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h60/275511641276446.jpg"
+    },
+    {
       "code": "148672",
       "name": "倍耐力 215/55 R17 94V CNT-RO 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h53/275511569580062.jpg"
+    },
+    {
+      "code": "148671",
+      "name": "倍耐力 215/65 R16 98V S-VEas 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h60/275511641276446.jpg"
     },
     {
       "code": "148670",
@@ -60059,12 +60075,36 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h53/275511569580062.jpg"
     },
     {
+      "code": "148663",
+      "name": "倍耐力 305/30 ZR21 100Y P-ZERONA1 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
+    },
+    {
+      "code": "148659",
+      "name": "倍耐力 195/60 R15 88V CNT-RO 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h53/275511569580062.jpg"
+    },
+    {
       "code": "148658",
       "name": "倍耐力 315/35 ZR21 111YXL P ZERO N0 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h06/h31/275511570628638.jpg"
+    },
+    {
+      "code": "148655",
+      "name": "倍耐力 305/30 ZR21 104Y XL P-ZERO NF0 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
     },
     {
       "code": "148653",
@@ -60077,6 +60117,14 @@
     {
       "code": "148652",
       "name": "倍耐力 285/40 ZR21 109YXL P ZERO N0 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h06/h31/275511570628638.jpg"
+    },
+    {
+      "code": "148650",
+      "name": "倍耐力 295/30 ZR20 101YXL P ZERO N0 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
@@ -60107,6 +60155,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
     },
     {
+      "code": "148646",
+      "name": "倍耐力 275/40 R21 107W XL PZEROE elt 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h3d/hba/275511646847006.jpg"
+    },
+    {
       "code": "148639",
       "name": "倍耐力 275/45 R21 110W XL S-VEasLR ncs 輪胎",
       "price": "點入確認價格",
@@ -60121,6 +60177,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
+    },
+    {
+      "code": "148633",
+      "name": "倍耐力 255/45 R19 104Y XL P7-CNT MO 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2a/h58/275511569776670.jpg"
     },
     {
       "code": "148632",
@@ -60145,6 +60209,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h06/h31/275511570628638.jpg"
+    },
+    {
+      "code": "148626",
+      "name": "倍耐力 245/40 R19 98Y XLr-fP7cint* MOE 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hfa/h28/275511639244830.jpg"
     },
     {
       "code": "148625",
@@ -60197,6 +60269,14 @@
     {
       "code": "148617",
       "name": "倍耐力 275/35 R20 102Y XL P-ZERO* MO 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
+    },
+    {
+      "code": "148616",
+      "name": "倍耐力 275/30 R20 97Y XL P-ZERO T2 ncs elt 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
@@ -60405,6 +60485,14 @@
     {
       "code": "148508",
       "name": "倍耐力 245/45 R19 102Y XL P-ZERO* MO 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
+    },
+    {
+      "code": "148507",
+      "name": "倍耐力 225/40 R19 93W XL P-ZERO MO 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
@@ -63299,12 +63387,36 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h45/h9c/66317139509278.jpg"
     },
     {
+      "code": "109353",
+      "name": "花寶3號肥料 開花結果專用 400公克 X 3入",
+      "price": "$799",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha1/h81/65191826653214.jpg"
+    },
+    {
+      "code": "109352",
+      "name": "花寶2號肥料 各類植物通用 400公克 X 3入",
+      "price": "$799",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h31/h89/65191826620446.jpg"
+    },
+    {
       "code": "106961",
       "name": "依美琦 SPA 會館 按摩課程",
       "price": "$1,339",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/products/h98/h63/8823189536798.jpg"
+    },
+    {
+      "code": "149167",
+      "name": "歐護噴霧式防蚊液 180毫升 X 3入",
+      "price": "$419",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h99/h27/325606288719902.jpg"
     },
     {
       "code": "124635",
@@ -63347,12 +63459,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h06/h48/189643017977886.jpg"
     },
     {
-      "code": "1872234",
-      "name": "Mac Sports 全地形折疊拖車 附煞車輪",
-      "price": "$2,399",
+      "code": "116482",
+      "name": "巨園開花肥 5公斤 X 4入",
+      "price": "$599",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h60/h52/439234210070558.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h20/h73/12447182979102.jpg"
     },
     {
       "code": "164940",
@@ -63363,12 +63475,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h0f/h7d/350548680736798.jpg"
     },
     {
-      "code": "148601",
-      "name": "倍耐力 235/55 R19 105V XL P-ZERO VOL 輪胎",
+      "code": "162617",
+      "name": "馬牌 235/60 R18 103V XC7 CS SIL 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h7d/hcf/368528941383710.jpg"
     },
     {
       "code": "153728",
@@ -63393,14 +63505,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/he9/h21/346355760988190.jpg"
-    },
-    {
-      "code": "165724",
-      "name": "倍耐力 225/55 R19 SC-MS 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h21/h99/527372075597854.jpg"
     },
     {
       "code": "164958",
@@ -63755,8 +63859,24 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h63/hc7/487916139806750.jpg"
     },
     {
+      "code": "161246",
+      "name": "普利司通 235/55 R19 105W ALENZA LX200 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h8c/455933970350110.jpg"
+    },
+    {
       "code": "161226",
       "name": "普利司通 205/50 R16 91W POTENZA RE005 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h5e/he0/450045417193502.jpg"
+    },
+    {
+      "code": "161217",
+      "name": "普利司通 225/40 R19 93Y POTENZA RE005 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
@@ -63981,6 +64101,14 @@
     {
       "code": "155381",
       "name": "馬牌 285/40 R21 109Y XL FR UX7 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hfe/hb6/368528939548702.jpg"
+    },
+    {
+      "code": "155370",
+      "name": "馬牌 295/35 R21 107Y XL FR UX7 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
@@ -64411,6 +64539,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h53/275511569580062.jpg"
     },
     {
+      "code": "154206",
+      "name": "倍耐力 285/35 R22 106Y XL P ZERO PZ3 N0 輪胎",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h06/h31/275511570628638.jpg"
+    },
+    {
       "code": "154195",
       "name": "倍耐力 295/30 R19 100Y XL P ZERO PZ3 N2 輪胎",
       "price": "點入確認價格",
@@ -64437,14 +64573,6 @@
     {
       "code": "154187",
       "name": "倍耐力 285/40 R22 110Y XL P-ZERO PZ4 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
-    },
-    {
-      "code": "154185",
-      "name": "倍耐力 275/40 R22 107Y XL P-ZERO PZ4 I* ncs elt 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
@@ -64485,14 +64613,6 @@
     {
       "code": "154170",
       "name": "倍耐力 235/35 R20 92Y XL P-ZERO PZ4 T2 ncselt 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
-    },
-    {
-      "code": "154167",
-      "name": "倍耐力 275/40 R19 105Y XL P-ZERO PZ4 MO 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
@@ -64561,14 +64681,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h68/h94/275511641210910.jpg"
-    },
-    {
-      "code": "154143",
-      "name": "倍耐力 285/45 R22 114V XL S-VEas 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h60/275511641276446.jpg"
     },
     {
       "code": "154133",
@@ -65307,44 +65419,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h68/h94/275511641210910.jpg"
     },
     {
-      "code": "148683",
-      "name": "倍耐力 225/55 R18 98H S-VEas 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h60/275511641276446.jpg"
-    },
-    {
-      "code": "148673",
-      "name": "倍耐力 215/60 R17 96V S-VEas 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h60/275511641276446.jpg"
-    },
-    {
-      "code": "148671",
-      "name": "倍耐力 215/65 R16 98V S-VEas 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h60/275511641276446.jpg"
-    },
-    {
       "code": "148665",
       "name": "倍耐力 195/65 R15 91V CNT-RO 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h53/275511569580062.jpg"
-    },
-    {
-      "code": "148663",
-      "name": "倍耐力 305/30 ZR21 100Y P-ZERONA1 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
     },
     {
       "code": "148661",
@@ -65363,14 +65443,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
     },
     {
-      "code": "148659",
-      "name": "倍耐力 195/60 R15 88V CNT-RO 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h53/275511569580062.jpg"
-    },
-    {
       "code": "148657",
       "name": "倍耐力 305/40 R20 112V XL S-Veas N1 輪胎",
       "price": "點入確認價格",
@@ -65385,30 +65457,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
-    },
-    {
-      "code": "148655",
-      "name": "倍耐力 305/30 ZR21 104Y XL P-ZERO NF0 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
-    },
-    {
-      "code": "148650",
-      "name": "倍耐力 295/30 ZR20 101YXL P ZERO N0 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h06/h31/275511570628638.jpg"
-    },
-    {
-      "code": "148646",
-      "name": "倍耐力 275/40 R21 107W XL PZEROE elt 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h3d/hba/275511646847006.jpg"
     },
     {
       "code": "148645",
@@ -65443,14 +65491,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
     },
     {
-      "code": "148633",
-      "name": "倍耐力 255/45 R19 104Y XL P7-CNT MO 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2a/h58/275511569776670.jpg"
-    },
-    {
       "code": "148631",
       "name": "倍耐力 245/45 R19 102Y XL P ZERO MO 輪胎",
       "price": "點入確認價格",
@@ -65461,14 +65501,6 @@
     {
       "code": "148630",
       "name": "倍耐力 245/45 R18100YXLr-f P7cint* MOE 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hfa/h28/275511639244830.jpg"
-    },
-    {
-      "code": "148626",
-      "name": "倍耐力 245/40 R19 98Y XLr-fP7cint* MOE 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
@@ -65489,14 +65521,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h60/275511641276446.jpg"
-    },
-    {
-      "code": "148616",
-      "name": "倍耐力 275/30 R20 97Y XL P-ZERO T2 ncs elt 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
     },
     {
       "code": "148610",
@@ -65653,14 +65677,6 @@
     {
       "code": "148510",
       "name": "倍耐力 245/40 R19 98Y XL P-ZERO I* 輪胎",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/hd3/275511639900190.jpg"
-    },
-    {
-      "code": "148507",
-      "name": "倍耐力 225/40 R19 93W XL P-ZERO MO 輪胎",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
@@ -66579,22 +66595,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h31/h74/487900253650974.jpg"
     },
     {
-      "code": "109353",
-      "name": "花寶3號肥料 開花結果專用 400公克 X 3入",
-      "price": "$799",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha1/h81/65191826653214.jpg"
-    },
-    {
-      "code": "109352",
-      "name": "花寶2號肥料 各類植物通用 400公克 X 3入",
-      "price": "$799",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h31/h89/65191826620446.jpg"
-    },
-    {
       "code": "106142",
       "name": "米其林 255/50 19吋 LATITUDE TOUR HP 失壓續跑 ZP 輪胎",
       "price": "點入確認價格",
@@ -66609,14 +66609,6 @@
       "original_price": "$1,129",
       "discount": "$230",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h72/h79/65294097023006.jpg"
-    },
-    {
-      "code": "238003",
-      "name": "橘子工坊 蔬果碗盤洗潔液 2.7公升",
-      "price": "$369",
-      "original_price": "$449",
-      "discount": "$80",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h26/h8e/452750405959710.jpg"
     },
     {
       "code": "131144",
@@ -66929,14 +66921,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf4/hdb/65826732179486.jpg"
-    },
-    {
-      "code": "126098",
-      "name": "Cat Chow 貓乾糧完整均衡配方 6.8公斤",
-      "price": "$749",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc6/h78/419358173954078.jpg"
     },
     {
       "code": "161792",
@@ -68205,9 +68189,9 @@
     {
       "code": "163967",
       "name": "Super Mario 倒數日曆抽抽樂 / 3歲以上",
-      "price": "$1,045",
-      "original_price": null,
-      "discount": null,
+      "price": "$745",
+      "original_price": "$1,045",
+      "discount": "$300",
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/h76/536636057747486.jpg"
     },
     {
@@ -70131,14 +70115,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/haf/h31/501515180933150.jpg"
     },
     {
-      "code": "2529177",
-      "name": "Scoop Away 超凝結貓砂 4.76公斤 X 4入 X 52箱",
-      "price": "$35,999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h69/h54/240878322843678.jpg"
-    },
-    {
       "code": "1929839",
       "name": "Bburago 1:43 合金賽車模型 5入組 / 14歲以上",
       "price": "$1,349",
@@ -70851,6 +70827,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h50/h1a/348867412885534.jpg"
     },
     {
+      "code": "1529177",
+      "name": "Scoop Away 超凝結貓砂 4.76公斤 X 4入",
+      "price": "$719",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h36/he9/523257631997982.jpg"
+    },
+    {
       "code": "152453",
       "name": "Wonderfold VW2 福斯聯名款雙人座推車 附防水地墊及折疊購物籃 邦迪藍",
       "price": "$30,999",
@@ -71219,6 +71203,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb4/h33/17434554204190.jpg"
     },
     {
+      "code": "238003",
+      "name": "橘子工坊 蔬果碗盤洗潔液 2.7公升",
+      "price": "$369",
+      "original_price": "$449",
+      "discount": "$80",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h26/h8e/452750405959710.jpg"
+    },
+    {
       "code": "151524",
       "name": "汪喵星球 寵物骰子牛凍乾零食 348公克",
       "price": "$969",
@@ -71233,6 +71225,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc3/h53/28534423945246.jpg"
+    },
+    {
+      "code": "126098",
+      "name": "Cat Chow 貓乾糧完整均衡配方 6.8公斤",
+      "price": "$749",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc6/h78/419358173954078.jpg"
     },
     {
       "code": "340298",
@@ -71339,6 +71339,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h90/hf2/50344409923614.jpg"
     },
     {
+      "code": "2529177",
+      "name": "Scoop Away 超凝結貓砂 4.76公斤 X 4入 X 52箱",
+      "price": "$35,999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h69/h54/240878322843678.jpg"
+    },
+    {
       "code": "2189436",
       "name": "Clorox 高樂氏 萬用清潔擦拭濕巾 85張 X 5入",
       "price": "$719",
@@ -71393,14 +71401,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h49/h60/403520056426526.jpg"
-    },
-    {
-      "code": "1529177",
-      "name": "Scoop Away 超凝結貓砂 4.76公斤 X 4入",
-      "price": "$719",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h36/he9/523257631997982.jpg"
     },
     {
       "code": "134660",
