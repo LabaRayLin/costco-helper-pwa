@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/18 上午1:44:27",
+  "updated_at": "2026/12/18 上午7:37:02",
   "count": 9816,
   "items": [
     {
@@ -211,14 +211,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hdf/hce/470130412322846.jpg"
     },
     {
-      "code": "160066",
-      "name": "eiP Pencil 2 全磁吸觸控筆 Halo 環燈款",
-      "price": "$999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h3a/ha7/449275404910622.jpg"
-    },
-    {
       "code": "147653",
       "name": "Apple 60W USB-C 充電連接線 (1 公尺)",
       "price": "$539",
@@ -297,6 +289,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h1e/h8f/522083869818910.jpg"
+    },
+    {
+      "code": "160066",
+      "name": "eiP Pencil 2 全磁吸觸控筆 Halo 環燈款",
+      "price": "$999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h3a/ha7/449275404910622.jpg"
     },
     {
       "code": "158488",
@@ -4699,6 +4699,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hda/ha9/492247864770590.jpg"
     },
     {
+      "code": "122574",
+      "name": "象印 VE真空微電腦熱水瓶 CV-DXF40",
+      "price": "$3,819",
+      "original_price": "$4,769",
+      "discount": "$950",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc3/ha9/15809938718750.jpg"
+    },
+    {
       "code": "1851683",
       "name": "LED 旋轉玻璃球聖誕擺飾 2件組",
       "price": "$408",
@@ -4737,14 +4745,6 @@
       "original_price": "$66,999",
       "discount": "$13,400",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3f/he7/454001859264542.jpg"
-    },
-    {
-      "code": "122574",
-      "name": "象印 VE真空微電腦熱水瓶 CV-DXF40",
-      "price": "$3,819",
-      "original_price": "$4,769",
-      "discount": "$950",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc3/ha9/15809938718750.jpg"
     },
     {
       "code": "1646074",
@@ -4859,20 +4859,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6c/hea/11953488363550.jpg"
     },
     {
-      "code": "477345",
-      "name": "科克蘭 保鮮膜 30.16公分 X 231.03公尺 X 2入",
-      "price": "$569",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb3/he2/69511258177566.jpg"
-    },
-    {
       "code": "163509",
       "name": "La Belle 全方位好眠蝶型記憶枕 61公分 X 38公分 X 12公分",
       "price": "$1,259",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/haa/522083842293790.jpg"
+    },
+    {
+      "code": "477345",
+      "name": "科克蘭 保鮮膜 30.16公分 X 231.03公尺 X 2入",
+      "price": "$569",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb3/he2/69511258177566.jpg"
     },
     {
       "code": "239289",
@@ -4883,20 +4883,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h95/hf3/151758802681886.jpg"
     },
     {
-      "code": "177300",
-      "name": "科克蘭 保鮮膜 30.48公分 X 914.4公尺",
-      "price": "$699",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2e/haa/69511254179870.jpg"
-    },
-    {
       "code": "127295",
       "name": "舒潔 Viva 三層廚房紙巾 60張 X 16卷",
       "price": "$565",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hdf/he6/120613025742878.jpg"
+    },
+    {
+      "code": "177300",
+      "name": "科克蘭 保鮮膜 30.48公分 X 914.4公尺",
+      "price": "$699",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2e/haa/69511254179870.jpg"
     },
     {
       "code": "116416",
@@ -4963,20 +4963,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6e/h7b/11953595252766.jpg"
     },
     {
-      "code": "1176956",
-      "name": "Grandeur 雙股紗純棉商用方巾 24入組 33公分 X 33公分",
-      "price": "$459",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf6/ha2/261465433800734.jpg"
-    },
-    {
       "code": "1851470",
       "name": "4.5吋聖誕絨毛裝飾 6入組",
       "price": "$499",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hbc/hf0/508719829942302.jpg"
+    },
+    {
+      "code": "68080",
+      "name": "Reynolds 雷諾茲 保鮮膜 30公分 X 300公尺",
+      "price": "$329",
+      "original_price": "$399",
+      "discount": "$70",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd0/hae/34958972256286.jpg"
     },
     {
       "code": "350086",
@@ -4987,12 +4987,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hee/h4d/454002201886750.jpg"
     },
     {
-      "code": "68080",
-      "name": "Reynolds 雷諾茲 保鮮膜 30公分 X 300公尺",
-      "price": "$329",
-      "original_price": "$399",
-      "discount": "$70",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd0/hae/34958972256286.jpg"
+      "code": "1176955",
+      "name": "Grandeur 商用純棉毛巾 12入組 40公分 X 76公分",
+      "price": "$629",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd9/h4c/261465434062878.jpg"
+    },
+    {
+      "code": "1176956",
+      "name": "Grandeur 雙股紗純棉商用方巾 24入組 33公分 X 33公分",
+      "price": "$459",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf6/ha2/261465433800734.jpg"
     },
     {
       "code": "162967",
@@ -5041,14 +5049,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha2/hcd/294120931098654.jpg"
-    },
-    {
-      "code": "1176955",
-      "name": "Grandeur 商用純棉毛巾 12入組 40公分 X 76公分",
-      "price": "$629",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd9/h4c/261465434062878.jpg"
     },
     {
       "code": "638218",
@@ -5115,14 +5115,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9b/hf6/398742028156958.jpg"
     },
     {
-      "code": "868821",
-      "name": "Ziploc 夾鏈保鮮袋綜合組 347入",
-      "price": "$615",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h42/h09/28172851052574.jpg"
-    },
-    {
       "code": "1812395",
       "name": "True Innovations 全網布辦公椅",
       "price": "$3,399",
@@ -5153,6 +5145,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha1/h49/298414457323550.jpg"
+    },
+    {
+      "code": "868821",
+      "name": "Ziploc 夾鏈保鮮袋綜合組 347入",
+      "price": "$615",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h42/h09/28172851052574.jpg"
     },
     {
       "code": "1855703",
@@ -5475,14 +5475,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/hbd/522406064422942.jpg"
     },
     {
-      "code": "157491",
-      "name": "歐樂B iO Gentle 微震科技充電式電動牙刷 2握柄+8刷頭",
-      "price": "$4,089",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/hb2/466198998417438.jpg"
-    },
-    {
       "code": "144642",
       "name": "Waterpik Ultra Plus 多功能沖牙機 WP-320 + 無線沖牙機 WF-10 雙機組",
       "price": "$3,549",
@@ -5523,14 +5515,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h25/hc9/47087585001502.jpg"
     },
     {
-      "code": "1851161",
-      "name": "Purely Indulgent 印度純棉浴巾 76公分 X 147公分 藍色",
-      "price": "$269",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h11/h16/351316169850910.jpg"
-    },
-    {
       "code": "163011",
       "name": "Roborock 石頭科技 洗地機 F25 ACE Pro WD5M14A",
       "price": "$12,499",
@@ -5569,6 +5553,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h1d/15712094879774.jpg"
+    },
+    {
+      "code": "157491",
+      "name": "歐樂B iO Gentle 微震科技充電式電動牙刷 2握柄+8刷頭",
+      "price": "$4,089",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/hb2/466198998417438.jpg"
     },
     {
       "code": "147423",
@@ -5827,6 +5819,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/h04/351316170211358.jpg"
     },
     {
+      "code": "1851161",
+      "name": "Purely Indulgent 印度純棉浴巾 76公分 X 147公分 藍色",
+      "price": "$269",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h11/h16/351316169850910.jpg"
+    },
+    {
       "code": "164478",
       "name": "Saikai 日本製輕量瓷製丼碗 3件組",
       "price": "$849",
@@ -6025,14 +6025,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h32/h9c/414650633060382.jpg"
-    },
-    {
-      "code": "152142",
-      "name": "Brita Liquelli Jug 日式簡約純淨濾水壺 2.2公升 附6入 Maxtra Pro 濾芯",
-      "price": "$1,299",
-      "original_price": "$1,639",
-      "discount": "$340",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h77/h77/333377820426270.jpg"
     },
     {
       "code": "150625",
@@ -6659,6 +6651,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha0/h34/368770434793502.jpg"
     },
     {
+      "code": "152142",
+      "name": "Brita Liquelli Jug 日式簡約純淨濾水壺 2.2公升 附6入 Maxtra Pro 濾芯",
+      "price": "$1,299",
+      "original_price": "$1,639",
+      "discount": "$340",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h77/h77/333377820426270.jpg"
+    },
+    {
       "code": "1510146",
       "name": "Multy Home 門前腳踏墊",
       "price": "$519",
@@ -7003,6 +7003,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h24/h02/171156033699870.jpg"
     },
     {
+      "code": "127960",
+      "name": "Gemini 精梳棉輕柔浴巾 3入組 65公分 X 137公分",
+      "price": "$769",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h7c/h6b/33958140018718.jpg"
+    },
+    {
       "code": "125082",
       "name": "Tefal 法國特福 智能溫控電水壺 1.7L",
       "price": "$1,649",
@@ -7129,14 +7137,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3a/h28/491698191269918.jpg"
-    },
-    {
-      "code": "1929711",
-      "name": "25吋 LED 狗家族擺飾 3件組",
-      "price": "$2,669",
-      "original_price": "$3,669",
-      "discount": "$1,000",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he4/h95/492247826726942.jpg"
     },
     {
       "code": "169121",
@@ -7355,14 +7355,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb6/hcf/85397714862110.jpg"
     },
     {
-      "code": "127960",
-      "name": "Gemini 精梳棉輕柔浴巾 3入組 65公分 X 137公分",
-      "price": "$769",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h7c/h6b/33958140018718.jpg"
-    },
-    {
       "code": "127611-B",
       "name": "歐司朗 朗德萬斯 5W 1呎星皓LED支架燈 2入",
       "price": "$539",
@@ -7457,6 +7449,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfe/h6e/520917131067422.jpg"
+    },
+    {
+      "code": "1929711",
+      "name": "25吋 LED 狗家族擺飾 3件組",
+      "price": "$2,669",
+      "original_price": "$3,669",
+      "discount": "$1,000",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he4/h95/492247826726942.jpg"
     },
     {
       "code": "1901881",
@@ -19939,6 +19939,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h71/h21/333076434092062.jpg"
     },
     {
+      "code": "1600205",
+      "name": "Gorilla 多功能組合置物架",
+      "price": "$3,499",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/h81/245391149465630.jpg"
+    },
+    {
       "code": "129244",
       "name": "永備 碳鋅 4號電池 40入",
       "price": "$259",
@@ -19947,12 +19955,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h7e/h1a/175063514578974.jpg"
     },
     {
-      "code": "1600205",
-      "name": "Gorilla 多功能組合置物架",
-      "price": "$3,499",
+      "code": "1012891",
+      "name": "金頂 三號電池 40入",
+      "price": "$475",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/h81/245391149465630.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc9/h58/175686348505118.jpg"
     },
     {
       "code": "137494",
@@ -19971,6 +19979,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/h62/11953596366878.jpg"
     },
     {
+      "code": "176073",
+      "name": "科克蘭 四號鹼性電池 48入",
+      "price": "$365",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h14/h15/16055901585438.jpg"
+    },
+    {
       "code": "129242",
       "name": "永備 碳鋅 3號電池 48入",
       "price": "$319",
@@ -19979,20 +19995,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h1b/h51/174434777399326.jpg"
     },
     {
-      "code": "1012891",
-      "name": "金頂 三號電池 40入",
+      "code": "1012885",
+      "name": "金頂 四號電池 40入",
       "price": "$475",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc9/h58/175686348505118.jpg"
-    },
-    {
-      "code": "176073",
-      "name": "科克蘭 四號鹼性電池 48入",
-      "price": "$365",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h14/h15/16055901585438.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/h37/175686348898334.jpg"
     },
     {
       "code": "150694",
@@ -20009,14 +20017,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/products/h89/h7e/8826001555486.jpg"
-    },
-    {
-      "code": "1012885",
-      "name": "金頂 四號電池 40入",
-      "price": "$475",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/h37/175686348898334.jpg"
     },
     {
       "code": "152791",
@@ -20179,6 +20179,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha7/hd1/10345978298398.jpg"
     },
     {
+      "code": "1022328",
+      "name": "金頂 超能量電池三號 20入",
+      "price": "$349",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he4/h68/85397521301534.jpg"
+    },
+    {
       "code": "161120",
       "name": "FECA 吸盤式黑白掛勾 X 8入組",
       "price": "$799",
@@ -20217,14 +20225,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h19/hb1/187326416289822.jpg"
-    },
-    {
-      "code": "1022328",
-      "name": "金頂 超能量電池三號 20入",
-      "price": "$349",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he4/h68/85397521301534.jpg"
     },
     {
       "code": "153633",
@@ -22235,14 +22235,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h7e/hfa/349916405465118.jpg"
     },
     {
-      "code": "1770258",
-      "name": "StriVectin 升級版保濕淡紋面霜 47毫升 X 2入",
-      "price": "$2,059",
-      "original_price": "$2,659",
-      "discount": "$600",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h89/hf6/382254194491422.jpg"
-    },
-    {
       "code": "133133",
       "name": "中衛 醫療口罩 200入",
       "price": "$429",
@@ -22467,14 +22459,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/he4/hdb/386020565843998.jpg"
     },
     {
-      "code": "149706",
-      "name": "森歐黎漾 質進化 咖啡因豐盈健髮洗髮露 1200毫升",
-      "price": "$629",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/h6c/292858413023262.jpg"
-    },
-    {
       "code": "139253",
       "name": "補體素 鉻100(糖尿病適用)均衡營養配方食品 237毫升 X 32入",
       "price": "$2,039",
@@ -22483,12 +22467,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h07/hf1/333377466105886.jpg"
     },
     {
-      "code": "109211",
-      "name": "來復易 黏貼紙尿褲L號 78片",
-      "price": "$1,399",
+      "code": "149706",
+      "name": "森歐黎漾 質進化 咖啡因豐盈健髮洗髮露 1200毫升",
+      "price": "$629",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4b/hed/168535909761054.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/h6c/292858413023262.jpg"
     },
     {
       "code": "370438",
@@ -22497,6 +22481,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h4a/hf4/294120930377758.jpg"
+    },
+    {
+      "code": "109211",
+      "name": "來復易 黏貼紙尿褲L號 78片",
+      "price": "$1,399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4b/hed/168535909761054.jpg"
     },
     {
       "code": "135520",
@@ -22555,14 +22547,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h48/h96/156051802914846.jpg"
     },
     {
-      "code": "341611",
-      "name": "樂維根 經典植物優蛋白 無額外添加糖 豆漿 2.5公斤",
-      "price": "$1,479",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h02/h4e/508720219029534.jpg"
-    },
-    {
       "code": "137176",
       "name": "舒特膚 長效潤膚乳 591毫升 X 2入",
       "price": "$659",
@@ -22603,14 +22587,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h04/hd2/65525035040798.jpg"
     },
     {
-      "code": "159276",
-      "name": "來復易 復健褲內褲型成人紙尿褲 L號 56片",
-      "price": "$1,299",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h91/h80/432345251643422.jpg"
-    },
-    {
       "code": "130795",
       "name": "石安 滴雞精 65毫升 X 16包",
       "price": "$1,629",
@@ -22627,6 +22603,22 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2e/hf6/27131083128862.jpg"
     },
     {
+      "code": "341611",
+      "name": "樂維根 經典植物優蛋白 無額外添加糖 豆漿 2.5公斤",
+      "price": "$1,479",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h02/h4e/508720219029534.jpg"
+    },
+    {
+      "code": "159276",
+      "name": "來復易 復健褲內褲型成人紙尿褲 L號 56片",
+      "price": "$1,299",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h91/h80/432345251643422.jpg"
+    },
+    {
       "code": "240887",
       "name": "Alpecin 咖啡因洗髮露 PUMP 900毫升",
       "price": "$779",
@@ -22641,14 +22633,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hab/h68/402145143128094.jpg"
-    },
-    {
-      "code": "599899",
-      "name": "科克蘭 漱口水 1.5公升 X 3入",
-      "price": "$399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/products/h2b/hf3/8834817130526.jpg"
     },
     {
       "code": "155405",
@@ -22697,6 +22681,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h8f/h47/450045550624798.jpg"
+    },
+    {
+      "code": "983890",
+      "name": "亞培 葡勝納SR原味+纖維糖尿病營養品 200毫升 X 32瓶",
+      "price": "$2,549",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hfb/h40/472592071819294.jpg"
     },
     {
       "code": "438047",
@@ -22769,14 +22761,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3b/h2c/274784098615326.jpg"
-    },
-    {
-      "code": "983890",
-      "name": "亞培 葡勝納SR原味+纖維糖尿病營養品 200毫升 X 32瓶",
-      "price": "$2,549",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hfb/h40/472592071819294.jpg"
     },
     {
       "code": "141870",
@@ -22891,6 +22875,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/h72/505689374556190.jpg"
     },
     {
+      "code": "599899",
+      "name": "科克蘭 漱口水 1.5公升 X 3入",
+      "price": "$399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/products/h2b/hf3/8834817130526.jpg"
+    },
+    {
       "code": "246115",
       "name": "亞培安素 穀物 HMB 配方 800公克 X 2入 + 60.6公克 X 3包",
       "price": "$1,715",
@@ -22905,6 +22897,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9f/hc7/255088064430110.jpg"
+    },
+    {
+      "code": "8825400",
+      "name": "Q-Tips 紙軸棉花棒 625支 X 3入",
+      "price": "$459",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/hda/398742123839518.jpg"
     },
     {
       "code": "139237",
@@ -22953,14 +22953,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h55/h85/378822770950174.jpg"
-    },
-    {
-      "code": "8825400",
-      "name": "Q-Tips 紙軸棉花棒 625支 X 3入",
-      "price": "$459",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/hda/398742123839518.jpg"
     },
     {
       "code": "765269",
@@ -23075,14 +23067,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf0/h06/436181686779934.jpg"
     },
     {
-      "code": "146980",
-      "name": "美舒律 蒸氣眼罩 舒緩氛享組 新年限定 馬上春暖禮盒 36片裝",
-      "price": "$729",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf9/hff/523257627803678.jpg"
-    },
-    {
       "code": "151634",
       "name": "亞培 原味安素 均衡營養升級即飲配方 添加 CaHMB 隨身瓶 220毫升 X 24瓶",
       "price": "$1,749",
@@ -23097,14 +23081,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/hdc/308411238055966.jpg"
-    },
-    {
-      "code": "1303463",
-      "name": "Vital Proteins 膠原蛋白粉 680公克",
-      "price": "$1,169",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he5/h1f/65992240103454.jpg"
     },
     {
       "code": "111185",
@@ -23219,6 +23195,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h70/hdd/403085535739934.jpg"
     },
     {
+      "code": "146980",
+      "name": "美舒律 蒸氣眼罩 舒緩氛享組 新年限定 馬上春暖禮盒 36片裝",
+      "price": "$729",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf9/hff/523257627803678.jpg"
+    },
+    {
       "code": "126352",
       "name": "Red Seal 紅印蜂膠牙膏 160公克 X 6入",
       "price": "$699",
@@ -23243,12 +23227,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9e/h62/438875647770654.jpg"
     },
     {
-      "code": "150879",
-      "name": "TRESemme 深層清潔洗髮露 940毫升 X 2入",
-      "price": "$499",
+      "code": "151632",
+      "name": "亞培 安素高鈣 隨身瓶 香草減甜口味 237毫升 X 24瓶",
+      "price": "$1,749",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h14/h65/345757608050718.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h40/h9b/361109999386654.jpg"
     },
     {
       "code": "146005",
@@ -23283,6 +23267,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2a/h08/277253523374110.jpg"
     },
     {
+      "code": "1303463",
+      "name": "Vital Proteins 膠原蛋白粉 680公克",
+      "price": "$1,169",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he5/h1f/65992240103454.jpg"
+    },
+    {
       "code": "326987",
       "name": "花仙子 茶樹檸檬抗菌洗手乳 3.8公升",
       "price": "$285",
@@ -23297,14 +23289,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h99/hf2/398741607088158.jpg"
-    },
-    {
-      "code": "151632",
-      "name": "亞培 安素高鈣 隨身瓶 香草減甜口味 237毫升 X 24瓶",
-      "price": "$1,749",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h40/h9b/361109999386654.jpg"
     },
     {
       "code": "137232",
@@ -23345,6 +23329,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h7d/h38/399196720463902.jpg"
+    },
+    {
+      "code": "150879",
+      "name": "TRESemme 深層清潔洗髮露 940毫升 X 2入",
+      "price": "$499",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h14/h65/345757608050718.jpg"
     },
     {
       "code": "148675",
@@ -23491,6 +23483,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h44/ha2/222915962437662.jpg"
     },
     {
+      "code": "234845",
+      "name": "Nature Made 萊萃美 全方位維生素B群加C 活力錠 300粒",
+      "price": "$1,099",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h96/h07/484307102203934.jpg"
+    },
+    {
       "code": "153145",
       "name": "森歐黎漾 植研萃淨平衡涼感洗髮露 1200毫升",
       "price": "$499",
@@ -23505,14 +23505,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h68/h0e/242597966020638.jpg"
-    },
-    {
-      "code": "244212",
-      "name": "G.U.M 牙周護理牙膏 140公克 X 4入",
-      "price": "$579",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h05/h09/329850809090078.jpg"
     },
     {
       "code": "217117",
@@ -23539,6 +23531,22 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h84/hce/202920734162974.jpg"
     },
     {
+      "code": "244212",
+      "name": "G.U.M 牙周護理牙膏 140公克 X 4入",
+      "price": "$579",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h05/h09/329850809090078.jpg"
+    },
+    {
+      "code": "207056",
+      "name": "森永in果凍 (維他命) 百香果口味 180公克 X 18入",
+      "price": "$539",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hac/h8a/349916572975134.jpg"
+    },
+    {
       "code": "152431",
       "name": "安安 成人紙尿褲 頂級淨爽型 L-XL號 10片 X 6包",
       "price": "$1,299",
@@ -23555,28 +23563,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h14/h03/152907845369886.jpg"
     },
     {
-      "code": "106479",
-      "name": "ESMOND NATURAL 複方葉黃素山桑子錠 300錠 (150 錠 X 2 瓶)",
-      "price": "$1,699",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd9/hde/172867324903454.jpg"
-    },
-    {
       "code": "881751",
       "name": "愛爾康 愛倍潤全效保養液 420毫升 X 3瓶",
       "price": "$655",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h63/hfd/350548994392094.jpg"
-    },
-    {
-      "code": "234845",
-      "name": "Nature Made 萊萃美 全方位維生素B群加C 活力錠 300粒",
-      "price": "$1,099",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h96/h07/484307102203934.jpg"
     },
     {
       "code": "125360",
@@ -23723,6 +23715,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/h02/413801221521438.jpg"
     },
     {
+      "code": "106479",
+      "name": "ESMOND NATURAL 複方葉黃素山桑子錠 300錠 (150 錠 X 2 瓶)",
+      "price": "$1,699",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd9/hde/172867324903454.jpg"
+    },
+    {
       "code": "401408",
       "name": "威德 蔓越莓錠 250錠",
       "price": "$569",
@@ -23731,28 +23731,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/h58/381684958232606.jpg"
     },
     {
-      "code": "207056",
-      "name": "森永in果凍 (維他命) 百香果口味 180公克 X 18入",
-      "price": "$539",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hac/h8a/349916572975134.jpg"
-    },
-    {
       "code": "139913",
       "name": "愛康涼感衛生棉 日用型 24公分 8片 X 16包",
       "price": "$599",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd5/hcd/202920732885022.jpg"
-    },
-    {
-      "code": "710000",
-      "name": "Webber Naturals 甘胺酸鋅膠囊 240粒",
-      "price": "$699",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h3a/hac/238306621751326.jpg"
     },
     {
       "code": "151637",
@@ -23787,6 +23771,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h41/h8f/27922032066590.jpg"
     },
     {
+      "code": "307066",
+      "name": "森永in果凍 (膠原蛋白) 水蜜桃口味 180公克 X 18入",
+      "price": "$539",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h0a/ha1/349916569829406.jpg"
+    },
+    {
       "code": "145579",
       "name": "IRIS OHYAMA 日本製握式暖暖包 60入",
       "price": "$449",
@@ -23811,6 +23803,22 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5d/hb0/168536103845918.jpg"
     },
     {
+      "code": "116505",
+      "name": "科克蘭 魚油軟膠囊 1000毫克 400粒",
+      "price": "$769",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/haa/h66/367572281851934.jpg"
+    },
+    {
+      "code": "710000",
+      "name": "Webber Naturals 甘胺酸鋅膠囊 240粒",
+      "price": "$699",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h3a/hac/238306621751326.jpg"
+    },
+    {
       "code": "241504",
       "name": "紅牛 聰勁濃縮乳清蛋白 蜂蜜牛奶 2.27公斤",
       "price": "$2,059",
@@ -23825,14 +23833,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h89/h33/350522145636382.jpg"
-    },
-    {
-      "code": "116505",
-      "name": "科克蘭 魚油軟膠囊 1000毫克 400粒",
-      "price": "$769",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/haa/h66/367572281851934.jpg"
     },
     {
       "code": "973345",
@@ -23899,20 +23899,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h21/h41/14169093537822.jpg"
     },
     {
-      "code": "128413",
-      "name": "Clayge 海泥毛孔淨透洗面乳 120公克 X 2入",
-      "price": "$549",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h5c/ha6/279209995534366.jpg"
-    },
-    {
       "code": "208576",
       "name": "舒適牌 水次元 5 刮鬍刀組 1刀架 + 9刀片",
       "price": "$519",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfd/h2c/241739615043614.jpg"
+    },
+    {
+      "code": "128413",
+      "name": "Clayge 海泥毛孔淨透洗面乳 120公克 X 2入",
+      "price": "$549",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h5c/ha6/279209995534366.jpg"
     },
     {
       "code": "162991",
@@ -23977,14 +23977,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h99/ha9/396190072373278.jpg"
-    },
-    {
-      "code": "307066",
-      "name": "森永in果凍 (膠原蛋白) 水蜜桃口味 180公克 X 18入",
-      "price": "$539",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h0a/ha1/349916569829406.jpg"
     },
     {
       "code": "155539",
@@ -24091,14 +24083,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h67/h16/329850238959646.jpg"
     },
     {
-      "code": "244328",
-      "name": "明治 明倍適營養補充杯 草莓少甜 125毫升 X 36入",
-      "price": "$1,899",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h39/hfe/439613357457438.jpg"
-    },
-    {
       "code": "142037",
       "name": "威德 益生菌保護力配方 3公克 X 60包",
       "price": "$1,599",
@@ -24145,6 +24129,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hed/hb7/153265443831838.jpg"
+    },
+    {
+      "code": "244328",
+      "name": "明治 明倍適營養補充杯 草莓少甜 125毫升 X 36入",
+      "price": "$1,899",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h39/hfe/439613357457438.jpg"
     },
     {
       "code": "200762",
@@ -24217,14 +24209,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha5/hde/346620865118238.jpg"
-    },
-    {
-      "code": "137425",
-      "name": "雀巢 纖維佳 5公克 X 50包",
-      "price": "$1,389",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h61/h55/155914101784606.jpg"
     },
     {
       "code": "122184",
@@ -24339,6 +24323,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/hc4/136216850989086.jpg"
     },
     {
+      "code": "152430",
+      "name": "安安 成人加大型看護墊 XXL號 6+2片 X 12包",
+      "price": "$999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h5f/h55/350522150060062.jpg"
+    },
+    {
       "code": "152429",
       "name": "安安 成人立體抽換式尿片-乾爽柔膚型 30片 X 6包",
       "price": "$739",
@@ -24361,6 +24353,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5e/h29/348866691792926.jpg"
+    },
+    {
+      "code": "137425",
+      "name": "雀巢 纖維佳 5公克 X 50包",
+      "price": "$1,389",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h61/h55/155914101784606.jpg"
     },
     {
       "code": "154796",
@@ -24435,14 +24435,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h1e/hd8/397422619263006.jpg"
     },
     {
-      "code": "152430",
-      "name": "安安 成人加大型看護墊 XXL號 6+2片 X 12包",
-      "price": "$999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h5f/h55/350522150060062.jpg"
-    },
-    {
       "code": "103093",
       "name": "桂格 雙效活靈芝滋補液 60毫升 X 30入",
       "price": "$1,549",
@@ -24505,6 +24497,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h62/ha3/9979408154654.jpg"
+    },
+    {
+      "code": "249596",
+      "name": "UNOVE 角蛋白深層修護髮膜 320毫升 + 40毫升",
+      "price": "$649",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h05/h07/503697527930910.jpg"
     },
     {
       "code": "241298",
@@ -24891,14 +24891,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h31/h43/16942162608158.jpg"
     },
     {
-      "code": "249596",
-      "name": "UNOVE 角蛋白深層修護髮膜 320毫升 + 40毫升",
-      "price": "$649",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h05/h07/503697527930910.jpg"
-    },
-    {
       "code": "225190",
       "name": "蘇菲 天然原生棉 日用量少型17.5公分 18片 X 48入",
       "price": "$1,499",
@@ -24961,14 +24953,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hde/hde/206972191997982.jpg"
-    },
-    {
-      "code": "142684",
-      "name": "m2 美度 22 LAB 超能膠原飲 50毫升 X 44包",
-      "price": "$3,499",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h45/h81/207534654488606.jpg"
     },
     {
       "code": "120066",
@@ -25337,6 +25321,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha6/ha8/227296503988254.jpg"
+    },
+    {
+      "code": "142684",
+      "name": "m2 美度 22 LAB 超能膠原飲 50毫升 X 44包",
+      "price": "$3,499",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h45/h81/207534654488606.jpg"
     },
     {
       "code": "139917",
@@ -25779,14 +25771,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h35/h55/386411417894942.jpg"
     },
     {
-      "code": "153314",
-      "name": "IRIS OHYAMA 低溫暖宮貼 16小時 30入",
-      "price": "$315",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd7/h49/368770453372958.jpg"
-    },
-    {
       "code": "144975",
       "name": "EUTHYMOL 英國百年牙膏禮盒 蜜桃花香 106公克 X 3入 + 擠牙膏器 X 1入",
       "price": "$699",
@@ -25995,14 +25979,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2e/h4e/26784628375582.jpg"
     },
     {
-      "code": "686067",
-      "name": "Biosilk Silk Therapy 熱能防護柔順免沖洗修護乳 120毫升 X 2入",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h6a/h72/490098124980254.jpg"
-    },
-    {
       "code": "241835",
       "name": "老協珍 人蔘精 GABA Plus 麥蘆卡蜂蜜口味 70毫升 X 33入",
       "price": "$1,399",
@@ -26065,6 +26041,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/he4/h21/398741602861086.jpg"
+    },
+    {
+      "code": "153314",
+      "name": "IRIS OHYAMA 低溫暖宮貼 16小時 30入",
+      "price": "$315",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd7/h49/368770453372958.jpg"
     },
     {
       "code": "144329",
@@ -26481,6 +26465,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h42/h1b/17021588471838.jpg"
+    },
+    {
+      "code": "686067",
+      "name": "Biosilk Silk Therapy 熱能防護柔順免沖洗修護乳 120毫升 X 2入",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h6a/h72/490098124980254.jpg"
     },
     {
       "code": "671538",
@@ -27035,14 +27027,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6a/h9d/467794529124382.jpg"
     },
     {
-      "code": "677939",
-      "name": "Jordan 自我風格個性軟毛牙刷 X 8入",
-      "price": "$439",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hec/h6a/416282519273502.jpg"
-    },
-    {
       "code": "34116",
       "name": "白蘭氏 活顏馥莓飲 50毫升 X 20瓶",
       "price": "$859",
@@ -27321,6 +27305,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h34/h2b/14264838291486.jpg"
+    },
+    {
+      "code": "677939",
+      "name": "Jordan 自我風格個性軟毛牙刷 X 8入",
+      "price": "$439",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hec/h6a/416282519273502.jpg"
     },
     {
       "code": "219216",
@@ -28299,6 +28291,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3f/h7e/10880908165150.jpg"
     },
     {
+      "code": "305931",
+      "name": "威德 白藜蘆醇 青春膠囊 90粒",
+      "price": "$999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h50/h50/330166912843806.jpg"
+    },
+    {
       "code": "296689",
       "name": "Dr.B 保博適 兒童綜合維他命 微發泡口含錠 60錠 X 2入",
       "price": "$599",
@@ -29099,14 +29099,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hbd/h7f/450045576445982.jpg"
     },
     {
-      "code": "305931",
-      "name": "威德 白藜蘆醇 青春膠囊 90粒",
-      "price": "$999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h50/h50/330166912843806.jpg"
-    },
-    {
       "code": "259620",
       "name": "潘婷 3分鐘奇蹟護髮精華組 180毫升 X 5入",
       "price": "$659",
@@ -29657,14 +29649,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h94/h36/103208532148254.jpg"
-    },
-    {
-      "code": "1296031",
-      "name": "科克蘭 助聽器電池 Size 10",
-      "price": "$285",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h52/hfa/366793020178462.jpg"
     },
     {
       "code": "121131",
@@ -30523,6 +30507,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd4/ha6/62224339894302.jpg"
     },
     {
+      "code": "1296031",
+      "name": "科克蘭 助聽器電池 Size 10",
+      "price": "$285",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h52/hfa/366793020178462.jpg"
+    },
+    {
       "code": "128783",
       "name": "3M 護多樂 特級穩定型護腕左手",
       "price": "$1,159",
@@ -30561,6 +30553,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/products/h06/h1c/8826198327326.jpg"
+    },
+    {
+      "code": "1770258",
+      "name": "StriVectin 升級版保濕淡紋面霜 47毫升 X 2入",
+      "price": "$2,059",
+      "original_price": "$2,659",
+      "discount": "$600",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h89/hf6/382254194491422.jpg"
     },
     {
       "code": "112987",
@@ -31115,44 +31115,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h70/hfa/418236891136030.jpg"
     },
     {
-      "code": "1866580",
-      "name": "亞細亞田園 冷凍智利綜合莓果 1.5公斤 X 6包",
-      "price": "$1,885",
-      "original_price": "$2,359",
-      "discount": "$474",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hed/hcf/382254200324126.jpg"
-    },
-    {
-      "code": "138245",
-      "name": "卡迪那 豌豆脆片 原味 80公克 X 10包",
-      "price": "$299",
-      "original_price": "$359",
-      "discount": "$60",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hed/hf1/138087516110878.jpg"
-    },
-    {
-      "code": "436011",
-      "name": "品客 章魚燒風味洋芋片 48公克 X 12入",
-      "price": "$259",
-      "original_price": "$319",
-      "discount": "$60",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h52/h0a/450045560324126.jpg"
-    },
-    {
       "code": "479946",
       "name": "Swiss Miss 即溶可可粉 28公克 X 60入",
       "price": "$309",
       "original_price": "$389",
       "discount": "$80",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h50/hde/174614641901598.jpg"
-    },
-    {
-      "code": "886605",
-      "name": "卡廸那 寶咔咔 綜合箱 60公克 X 10包 共600公克",
-      "price": "$249",
-      "original_price": "$299",
-      "discount": "$50",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h27/h66/490098160140318.jpg"
     },
     {
       "code": "160960",
@@ -31163,12 +31131,52 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb2/h9e/472591607988254.jpg"
     },
     {
+      "code": "1866580",
+      "name": "亞細亞田園 冷凍智利綜合莓果 1.5公斤 X 6包",
+      "price": "$1,885",
+      "original_price": "$2,359",
+      "discount": "$474",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hed/hcf/382254200324126.jpg"
+    },
+    {
+      "code": "436011",
+      "name": "品客 章魚燒風味洋芋片 48公克 X 12入",
+      "price": "$259",
+      "original_price": "$319",
+      "discount": "$60",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h52/h0a/450045560324126.jpg"
+    },
+    {
+      "code": "138245",
+      "name": "卡迪那 豌豆脆片 原味 80公克 X 10包",
+      "price": "$299",
+      "original_price": "$359",
+      "discount": "$60",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hed/hf1/138087516110878.jpg"
+    },
+    {
+      "code": "886605",
+      "name": "卡廸那 寶咔咔 綜合箱 60公克 X 10包 共600公克",
+      "price": "$249",
+      "original_price": "$299",
+      "discount": "$50",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h27/h66/490098160140318.jpg"
+    },
+    {
       "code": "343456",
       "name": "哈瑞寶 葡萄風味 Q軟糖 1000公克",
       "price": "$389",
       "original_price": "$479",
       "discount": "$90",
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf9/hcc/508720220209182.jpg"
+    },
+    {
+      "code": "408462",
+      "name": "星巴克 佛羅娜綜合咖啡豆 1.13公斤",
+      "price": "$835",
+      "original_price": "$1,035",
+      "discount": "$200",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h45/he4/226392005443614.jpg"
     },
     {
       "code": "116754",
@@ -31203,6 +31211,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h35/h95/30056565735454.jpg"
     },
     {
+      "code": "251225",
+      "name": "多力多滋 聖誕大餐派對箱 143公克 X 6包",
+      "price": "$299",
+      "original_price": "$359",
+      "discount": "$60",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/hd2/519858870124574.jpg"
+    },
+    {
       "code": "153693",
       "name": "CJ Bibigo 韓式辣炒年糕 1080公克",
       "price": "$285",
@@ -31219,12 +31235,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h31/h41/452308878491678.jpg"
     },
     {
-      "code": "251225",
-      "name": "多力多滋 聖誕大餐派對箱 143公克 X 6包",
-      "price": "$299",
-      "original_price": "$359",
-      "discount": "$60",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/hd2/519858870124574.jpg"
+      "code": "337333",
+      "name": "樂事 濃香菜風味洋芋片 580公克",
+      "price": "$209",
+      "original_price": "$259",
+      "discount": "$50",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h1a/he5/350052654907422.jpg"
     },
     {
       "code": "2026100",
@@ -31243,14 +31259,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/h99/470130473762846.jpg"
     },
     {
-      "code": "337333",
-      "name": "樂事 濃香菜風味洋芋片 580公克",
-      "price": "$209",
-      "original_price": "$259",
-      "discount": "$50",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h1a/he5/350052654907422.jpg"
-    },
-    {
       "code": "137722",
       "name": "麥提莎 麥芽脆心牛奶巧克力分享包 528公克",
       "price": "$399",
@@ -31267,20 +31275,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/h7b/415897100550174.jpg"
     },
     {
-      "code": "408462",
-      "name": "星巴克 佛羅娜綜合咖啡豆 1.13公斤",
-      "price": "$835",
-      "original_price": "$1,035",
-      "discount": "$200",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h45/he4/226392005443614.jpg"
-    },
-    {
       "code": "141709",
       "name": "洽富 台灣冷凍氣冷雞半雞切塊 600公克 X 8入",
       "price": "$939",
       "original_price": "$1,069",
       "discount": "$130",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h99/h33/173234192351262.jpg"
+    },
+    {
+      "code": "140295",
+      "name": "星巴克 咖啡膠囊 季節限定組合 60顆 適用Nespresso膠囊咖啡機",
+      "price": "$1,079",
+      "original_price": "$1,349",
+      "discount": "$270",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/hc8/505969053433886.jpg"
     },
     {
       "code": "156743",
@@ -31299,14 +31307,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf6/hb2/502266565820446.jpg"
     },
     {
-      "code": "140295",
-      "name": "星巴克 咖啡膠囊 季節限定組合 60顆 適用Nespresso膠囊咖啡機",
-      "price": "$1,079",
-      "original_price": "$1,349",
-      "discount": "$270",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/hc8/505969053433886.jpg"
-    },
-    {
       "code": "1339241",
       "name": "Stockmeyer 焦糖餅乾音樂盒 300公克",
       "price": "$359",
@@ -31321,14 +31321,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h54/h8f/81353861005342.jpg"
-    },
-    {
-      "code": "999987",
-      "name": "科克蘭 核桃 1.36公斤",
-      "price": "$415",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hce/hea/117962439852062.jpg"
     },
     {
       "code": "2255551",
@@ -31363,6 +31355,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/heb/h51/223676730769438.jpg"
     },
     {
+      "code": "999987",
+      "name": "科克蘭 核桃 1.36公斤",
+      "price": "$415",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hce/hea/117962439852062.jpg"
+    },
+    {
       "code": "153647",
       "name": "大成 冷凍香酥原味炸雞柳 1.7公斤",
       "price": "$559",
@@ -31379,12 +31379,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h67/h7d/210494081630238.jpg"
     },
     {
-      "code": "153962",
-      "name": "興麥 肉鬆蛋捲 20公克 X 24入",
-      "price": "$389",
+      "code": "886606",
+      "name": "卡廸那 95℃玉米粒 燒番麥風味 14公克 X 20入/280公克",
+      "price": "$279",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h04/h51/434798759116830.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h5d/hf4/522084105093150.jpg"
     },
     {
       "code": "1310208",
@@ -31403,20 +31403,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h80/h37/488918544416798.jpg"
     },
     {
-      "code": "886606",
-      "name": "卡廸那 95℃玉米粒 燒番麥風味 14公克 X 20入/280公克",
-      "price": "$279",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h5d/hf4/522084105093150.jpg"
-    },
-    {
       "code": "26154",
       "name": "福記 日式滷蛋 35公克 X 25粒",
       "price": "$379",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5d/hd1/186026785341470.jpg"
+    },
+    {
+      "code": "153962",
+      "name": "興麥 肉鬆蛋捲 20公克 X 24入",
+      "price": "$389",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h04/h51/434798759116830.jpg"
     },
     {
       "code": "107754",
@@ -31435,6 +31435,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h67/h03/488032648724510.jpg"
     },
     {
+      "code": "216971",
+      "name": "卡樂比 富果樂水果早餐麥片 1 公斤",
+      "price": "$319",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha3/h95/191494212550686.jpg"
+    },
+    {
       "code": "149179",
       "name": "硬咖啡 世界冠軍職人配方豆 907公克",
       "price": "$639",
@@ -31451,20 +31459,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h21/h66/32200995438622.jpg"
     },
     {
+      "code": "2048107",
+      "name": "Gavottes 金磚鐵盒原味法式捲餅 375公克",
+      "price": "$539",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h40/h96/509161251143710.jpg"
+    },
+    {
       "code": "90768",
       "name": "東晟 冷凍金目鱸魚排 1公斤",
       "price": "$509",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h46/hae/11507908673566.jpg"
-    },
-    {
-      "code": "216971",
-      "name": "卡樂比 富果樂水果早餐麥片 1 公斤",
-      "price": "$319",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha3/h95/191494212550686.jpg"
     },
     {
       "code": "162781",
@@ -31563,20 +31571,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd8/h9f/536636025765918.jpg"
     },
     {
-      "code": "1067860",
-      "name": "科克蘭 鹽烤開心果 1.36公斤",
-      "price": "$659",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/h11/509160807694366.jpg"
-    },
-    {
       "code": "151543",
       "name": "IRIS OHYAMA 富士山強氣泡水 環保無標籤款 500毫升 X 24瓶",
       "price": "$459",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3b/h91/261465740935198.jpg"
+    },
+    {
+      "code": "1067860",
+      "name": "科克蘭 鹽烤開心果 1.36公斤",
+      "price": "$659",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/h11/509160807694366.jpg"
     },
     {
       "code": "1789247",
@@ -31683,22 +31691,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h36/h84/401755498283038.jpg"
     },
     {
-      "code": "526453",
-      "name": "奧利奧 香草口味夾心餅乾 105公克 X 21入",
-      "price": "$549",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h66/h62/522084068458526.jpg"
-    },
-    {
-      "code": "117409",
-      "name": "卡廸那95℃ 鮮脆薯條鹽味 60公克 X 10入",
-      "price": "$329",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h01/h3d/227295521243166.jpg"
-    },
-    {
       "code": "973134",
       "name": "愛之味 豆漿燕麥 340毫升 X 12 入",
       "price": "$319",
@@ -31739,6 +31731,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h04/h86/32201131425822.jpg"
     },
     {
+      "code": "117409",
+      "name": "卡廸那95℃ 鮮脆薯條鹽味 60公克 X 10入",
+      "price": "$329",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h01/h3d/227295521243166.jpg"
+    },
+    {
       "code": "159604",
       "name": "金博家 台灣茶乳雙口味組 20公克 X 50入",
       "price": "$399",
@@ -31771,12 +31771,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h92/h6e/325606190120990.jpg"
     },
     {
-      "code": "965335",
-      "name": "Starbucks 冬季限定咖啡豆 1.13公斤",
-      "price": "$1,035",
+      "code": "1217294",
+      "name": "科克蘭 有機衣索匹亞咖啡豆 907公克",
+      "price": "$739",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/hca/115904953286686.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf8/ha3/66478959493150.jpg"
+    },
+    {
+      "code": "488431",
+      "name": "ARM & HAMMER 多功能小蘇打粉 6.12公斤",
+      "price": "$369",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h43/h64/188147731365918.jpg"
     },
     {
       "code": "1498677",
@@ -31803,12 +31811,28 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h39/hf9/509994867327006.jpg"
     },
     {
+      "code": "526453",
+      "name": "奧利奧 香草口味夾心餅乾 105公克 X 21入",
+      "price": "$549",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h66/h62/522084068458526.jpg"
+    },
+    {
       "code": "150739",
       "name": "米森 好菌搖搖私密蔓越莓茶 4公克 X 21包",
       "price": "$499",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2d/hf5/308063182782494.jpg"
+    },
+    {
+      "code": "1671929",
+      "name": "科克蘭 無調味綜合堅果 1.13公斤",
+      "price": "$615",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h25/hb0/157971211354142.jpg"
     },
     {
       "code": "304631",
@@ -31827,22 +31851,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h50/h3f/311830169255966.jpg"
     },
     {
-      "code": "488431",
-      "name": "ARM & HAMMER 多功能小蘇打粉 6.12公斤",
-      "price": "$369",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h43/h64/188147731365918.jpg"
-    },
-    {
-      "code": "1217294",
-      "name": "科克蘭 有機衣索匹亞咖啡豆 907公克",
-      "price": "$739",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf8/ha3/66478959493150.jpg"
-    },
-    {
       "code": "1212069",
       "name": "Kokiri 哇象海苔捲原味 5公克 X 22袋",
       "price": "$379",
@@ -31851,12 +31859,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h46/h90/346620755968030.jpg"
     },
     {
-      "code": "183933",
-      "name": "得意的一天 玄米油 2.4公升",
-      "price": "$319",
+      "code": "965335",
+      "name": "Starbucks 冬季限定咖啡豆 1.13公斤",
+      "price": "$1,035",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he7/hca/491324521807902.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/hca/115904953286686.jpg"
     },
     {
       "code": "614575",
@@ -31875,12 +31883,36 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf1/h1c/416282392330270.jpg"
     },
     {
+      "code": "1792518",
+      "name": "科克蘭 無調味烘烤開心果 1.36公斤",
+      "price": "$659",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h97/h84/422091035213854.jpg"
+    },
+    {
+      "code": "77915",
+      "name": "森永 嗨啾軟糖經典綜合水果口味 1000公克",
+      "price": "$299",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha9/hcf/431395554066462.jpg"
+    },
+    {
       "code": "76391",
       "name": "日本森產業 香菇醬油露 500毫升",
       "price": "$249",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/h27/69511260471326.jpg"
+    },
+    {
+      "code": "146965",
+      "name": "西雅圖 雙焙濃拿鐵二合一 21公克 X 80入",
+      "price": "$615",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h75/hef/258345337749534.jpg"
     },
     {
       "code": "132083",
@@ -31899,6 +31931,22 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5e/hf5/523257385386014.jpg"
     },
     {
+      "code": "426451",
+      "name": "奧利奧 迷你奧利奧巧克力夾心餅乾香草口味 20.4公克 X 60入",
+      "price": "$519",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h44/h06/523258140688414.jpg"
+    },
+    {
+      "code": "1512209",
+      "name": "科克蘭 無調味綜合堅果隨手包 45公克 X 21包",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h92/h43/102357827190814.jpg"
+    },
+    {
       "code": "136308",
       "name": "雀巢 金牌微研磨咖啡隨行包 深焙風味 2公克 X 100包",
       "price": "$569",
@@ -31915,20 +31963,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h89/hb3/48950163767326.jpg"
     },
     {
-      "code": "1512209",
-      "name": "科克蘭 無調味綜合堅果隨手包 45公克 X 21包",
-      "price": "$639",
+      "code": "183933",
+      "name": "得意的一天 玄米油 2.4公升",
+      "price": "$319",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h92/h43/102357827190814.jpg"
-    },
-    {
-      "code": "77915",
-      "name": "森永 嗨啾軟糖經典綜合水果口味 1000公克",
-      "price": "$299",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha9/hcf/431395554066462.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he7/hca/491324521807902.jpg"
     },
     {
       "code": "79262",
@@ -31955,14 +31995,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h76/h97/507675076886558.jpg"
     },
     {
-      "code": "1669722",
-      "name": "科克蘭 綜合堅果 1.13公斤",
-      "price": "$615",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he0/h43/157971202768926.jpg"
-    },
-    {
       "code": "1236329",
       "name": "科克蘭 Terra Di Bari初榨橄欖油 1公升",
       "price": "$469",
@@ -31979,12 +32011,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h55/hb7/31388045475870.jpg"
     },
     {
-      "code": "330303",
-      "name": "Galileo 冷凍迷你瑪格麗特披薩 30公克 X 24入",
-      "price": "$389",
+      "code": "1669722",
+      "name": "科克蘭 綜合堅果 1.13公斤",
+      "price": "$615",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc7/hdd/118701928415262.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he0/h43/157971202768926.jpg"
     },
     {
       "code": "133600",
@@ -32019,14 +32051,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/he3/h42/46337917288478.jpg"
     },
     {
-      "code": "426451",
-      "name": "奧利奧 迷你奧利奧巧克力夾心餅乾香草口味 20.4公克 X 60入",
-      "price": "$519",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h44/h06/523258140688414.jpg"
-    },
-    {
       "code": "167882",
       "name": "喜年來 Oh! 醬小蛋餅 42公克 X 21入",
       "price": "$319",
@@ -32035,12 +32059,28 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h73/h39/467794335760414.jpg"
     },
     {
-      "code": "527792",
-      "name": "Daisho 日式燒肉醬 1.15公斤",
-      "price": "$185",
+      "code": "330303",
+      "name": "Galileo 冷凍迷你瑪格麗特披薩 30公克 X 24入",
+      "price": "$389",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h96/ha8/11953597480990.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc7/hdd/118701928415262.jpg"
+    },
+    {
+      "code": "138424",
+      "name": "久世福 減鹽醬油 1800毫升",
+      "price": "$167",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h24/hce/277970833080350.jpg"
+    },
+    {
+      "code": "398703",
+      "name": "UCC 職人精選濾掛式咖啡 7公克 X 75入",
+      "price": "$725",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4f/ha1/328848287825950.jpg"
     },
     {
       "code": "204989",
@@ -32067,20 +32107,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hec/h09/418530813149214.jpg"
     },
     {
-      "code": "1802065",
-      "name": "科克蘭 氣泡水 環保無標籤款 500毫升 X 35瓶",
-      "price": "$539",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h3e/h4b/413421517832222.jpg"
-    },
-    {
       "code": "98271",
       "name": "Ito-En 伊藤園 濃綠茶 530毫升 X 24瓶",
       "price": "$509",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h81/h4e/157251980820510.jpg"
+    },
+    {
+      "code": "666249",
+      "name": "丹尼船長 高蛋白洋芋片 炙烤蒜香玫瑰鹽味 50公克 X 8入",
+      "price": "$389",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd8/hb3/485751463772190.jpg"
     },
     {
       "code": "143277",
@@ -32091,30 +32131,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h28/h51/202920800059422.jpg"
     },
     {
-      "code": "1671940",
-      "name": "科克蘭 無調味腰果 1.13公斤",
-      "price": "$529",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h24/hf8/157971214827550.jpg"
-    },
-    {
-      "code": "1515772",
-      "name": "AvoPacific 冷壓酪梨油 1公升",
-      "price": "$659",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h3f/h38/167144702246942.jpg"
-    },
-    {
-      "code": "146965",
-      "name": "西雅圖 雙焙濃拿鐵二合一 21公克 X 80入",
-      "price": "$615",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h75/hef/258345337749534.jpg"
-    },
-    {
       "code": "160266",
       "name": "米大師 菠菜蛋花湯泡飯 137公克 X 8入",
       "price": "$349",
@@ -32123,12 +32139,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6d/h03/473819875803166.jpg"
     },
     {
-      "code": "398703",
-      "name": "UCC 職人精選濾掛式咖啡 7公克 X 75入",
-      "price": "$725",
+      "code": "1802065",
+      "name": "科克蘭 氣泡水 環保無標籤款 500毫升 X 35瓶",
+      "price": "$539",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4f/ha1/328848287825950.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h3e/h4b/413421517832222.jpg"
+    },
+    {
+      "code": "1671940",
+      "name": "科克蘭 無調味腰果 1.13公斤",
+      "price": "$529",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h24/hf8/157971214827550.jpg"
     },
     {
       "code": "153913",
@@ -32171,14 +32195,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h0d/h96/116669213376542.jpg"
     },
     {
-      "code": "1792518",
-      "name": "科克蘭 無調味烘烤開心果 1.36公斤",
-      "price": "$659",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h97/h84/422091035213854.jpg"
-    },
-    {
       "code": "101776",
       "name": "桂格 無糖黃金蕎麥多穀飲 28公克 X 50入",
       "price": "$419",
@@ -32211,6 +32227,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5b/h41/501515175952414.jpg"
     },
     {
+      "code": "1515772",
+      "name": "AvoPacific 冷壓酪梨油 1公升",
+      "price": "$659",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h3f/h38/167144702246942.jpg"
+    },
+    {
       "code": "153418",
       "name": "大拙匠人 青花椒香麻麵 110公克 X 10包入",
       "price": "$329",
@@ -32225,30 +32249,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hda/h16/272954707181598.jpg"
-    },
-    {
-      "code": "968318",
-      "name": "科克蘭 藍莓乾 567公克",
-      "price": "$419",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h1e/hba/50940708225054.jpg"
-    },
-    {
-      "code": "666249",
-      "name": "丹尼船長 高蛋白洋芋片 炙烤蒜香玫瑰鹽味 50公克 X 8入",
-      "price": "$389",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd8/hb3/485751463772190.jpg"
-    },
-    {
-      "code": "571577",
-      "name": "UCC The Blend 無糖濃縮冷萃咖啡球 17.4毫升 X 50入",
-      "price": "$469",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h8c/h61/205293654704158.jpg"
     },
     {
       "code": "164227",
@@ -32283,6 +32283,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h4f/hcc/448868563648542.jpg"
     },
     {
+      "code": "527792",
+      "name": "Daisho 日式燒肉醬 1.15公斤",
+      "price": "$185",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h96/ha8/11953597480990.jpg"
+    },
+    {
       "code": "2255533",
       "name": "科克蘭 冷凍養殖超特大生蝦仁 1.5磅 / 680公克, 每磅11-15隻",
       "price": "$605",
@@ -32307,12 +32315,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h38/h04/65765252857886.jpg"
     },
     {
-      "code": "89839",
-      "name": "斐濟 天然深層礦泉水 500毫升 X 24瓶",
-      "price": "$859",
+      "code": "968318",
+      "name": "科克蘭 藍莓乾 567公克",
+      "price": "$419",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc6/h35/262500518821918.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h1e/hba/50940708225054.jpg"
     },
     {
       "code": "163985",
@@ -32321,6 +32329,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h82/h76/506668938330142.jpg"
+    },
+    {
+      "code": "2068889",
+      "name": "Gelovery Gift 海波浪夾心餅乾禮盒 (抹茶 & 草莓) 456公克",
+      "price": "$375",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h0a/h66/526375740473374.jpg"
     },
     {
       "code": "117731",
@@ -32363,20 +32379,28 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h8b/ha1/12522592436254.jpg"
     },
     {
-      "code": "365006",
-      "name": "Trevijano 香菇牛肝菌燉飯 1400公克",
+      "code": "89839",
+      "name": "斐濟 天然深層礦泉水 500毫升 X 24瓶",
+      "price": "$859",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc6/h35/262500518821918.jpg"
+    },
+    {
+      "code": "571577",
+      "name": "UCC The Blend 無糖濃縮冷萃咖啡球 17.4毫升 X 50入",
       "price": "$469",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h28/h48/432046590689310.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h8c/h61/205293654704158.jpg"
     },
     {
-      "code": "2048107",
-      "name": "Gavottes 金磚鐵盒原味法式捲餅 375公克",
-      "price": "$539",
+      "code": "105918",
+      "name": "Juver 蘋果汁 200毫升 X 30入",
+      "price": "$479",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h40/h96/509161251143710.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/heb/hf2/350052315398174.jpg"
     },
     {
       "code": "75130",
@@ -32427,6 +32451,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2d/hea/399196936011806.jpg"
     },
     {
+      "code": "365006",
+      "name": "Trevijano 香菇牛肝菌燉飯 1400公克",
+      "price": "$469",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h28/h48/432046590689310.jpg"
+    },
+    {
       "code": "231119",
       "name": "格力高 綜合乳酸菌夾心餅 200片",
       "price": "$489",
@@ -32457,14 +32489,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd0/hff/81084508733470.jpg"
-    },
-    {
-      "code": "593330",
-      "name": "Tropical Maria 冷凍切片酪梨 500公克 X 2包",
-      "price": "$489",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h5a/hab/151072160776222.jpg"
     },
     {
       "code": "217493",
@@ -32505,14 +32529,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h48/hc6/135180812550174.jpg"
-    },
-    {
-      "code": "105918",
-      "name": "Juver 蘋果汁 200毫升 X 30入",
-      "price": "$479",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/heb/hf2/350052315398174.jpg"
     },
     {
       "code": "37693",
@@ -32627,6 +32643,22 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/he6/h61/27171449929758.jpg"
     },
     {
+      "code": "593330",
+      "name": "Tropical Maria 冷凍切片酪梨 500公克 X 2包",
+      "price": "$489",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h5a/hab/151072160776222.jpg"
+    },
+    {
+      "code": "510863",
+      "name": "Daisho 胡椒鹽 400公克 X 2入",
+      "price": "$209",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he4/h45/366249733324830.jpg"
+    },
+    {
       "code": "213492",
       "name": "韓味不二 海苔酥 80公克 X 4袋",
       "price": "$419",
@@ -32657,6 +32689,22 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfb/h31/448868217028638.jpg"
+    },
+    {
+      "code": "605927",
+      "name": "科克蘭 玉米片 1.13公斤",
+      "price": "$309",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h24/hae/132769800355870.jpg"
+    },
+    {
+      "code": "1861628",
+      "name": "科克蘭 義式深焙咖啡豆 1.13公斤",
+      "price": "$729",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h62/h95/313983070470174.jpg"
     },
     {
       "code": "161697",
@@ -32705,22 +32753,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9d/h7d/70175758680094.jpg"
-    },
-    {
-      "code": "510863",
-      "name": "Daisho 胡椒鹽 400公克 X 2入",
-      "price": "$209",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he4/h45/366249733324830.jpg"
-    },
-    {
-      "code": "1861628",
-      "name": "科克蘭 義式深焙咖啡豆 1.13公斤",
-      "price": "$729",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h62/h95/313983070470174.jpg"
     },
     {
       "code": "150726",
@@ -32811,6 +32843,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf9/h79/363073609662494.jpg"
     },
     {
+      "code": "573511",
+      "name": "北田 天然穀物蛋黃捲 1435公克",
+      "price": "$349",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf4/h7f/255946961846302.jpg"
+    },
+    {
       "code": "56877",
       "name": "西雅圖 即品約克夏奶茶 25公克 X 100包",
       "price": "$629",
@@ -32827,14 +32867,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h78/hcc/227296501235742.jpg"
     },
     {
-      "code": "605927",
-      "name": "科克蘭 玉米片 1.13公斤",
-      "price": "$309",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h24/hae/132769800355870.jpg"
-    },
-    {
       "code": "424331",
       "name": "Red Rock Deli 甜辣酸奶口味洋芋片 640公克",
       "price": "$349",
@@ -32849,14 +32881,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9f/hc2/522406195101726.jpg"
-    },
-    {
-      "code": "1516849",
-      "name": "科克蘭 杏仁 1.36公斤",
-      "price": "$529",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h62/h9f/118320267395102.jpg"
     },
     {
       "code": "143022",
@@ -32939,30 +32963,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h12/h76/527372175835166.jpg"
     },
     {
-      "code": "573511",
-      "name": "北田 天然穀物蛋黃捲 1435公克",
-      "price": "$349",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf4/h7f/255946961846302.jpg"
-    },
-    {
-      "code": "268168",
-      "name": "Wonder Time 每日堅果 30公克 X 30入",
-      "price": "$559",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf4/he0/522215713177630.jpg"
-    },
-    {
-      "code": "2068889",
-      "name": "Gelovery Gift 海波浪夾心餅乾禮盒 (抹茶 & 草莓) 456公克",
-      "price": "$375",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h0a/h66/526375740473374.jpg"
-    },
-    {
       "code": "121126",
       "name": "櫻桃爺爺 南棗核桃糕 680公克",
       "price": "$499",
@@ -33011,20 +33011,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h64/h39/344500442071070.jpg"
     },
     {
+      "code": "1276922",
+      "name": "科克蘭 粉紅鹽薯片 907公克",
+      "price": "$279",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h90/hc9/261465438257182.jpg"
+    },
+    {
       "code": "34405",
       "name": "Perrier 沛綠雅 氣泡礦泉水 500毫升 X 24瓶",
       "price": "$815",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5b/h50/27171450191902.jpg"
-    },
-    {
-      "code": "1671929",
-      "name": "科克蘭 無調味綜合堅果 1.13公斤",
-      "price": "$615",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h25/hb0/157971211354142.jpg"
     },
     {
       "code": "114773",
@@ -33049,6 +33049,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h74/h37/381660479782942.jpg"
+    },
+    {
+      "code": "1516849",
+      "name": "科克蘭 杏仁 1.36公斤",
+      "price": "$529",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h62/h9f/118320267395102.jpg"
     },
     {
       "code": "150350",
@@ -33147,14 +33155,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf1/hde/449275194998814.jpg"
     },
     {
-      "code": "1276922",
-      "name": "科克蘭 粉紅鹽薯片 907公克",
-      "price": "$279",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h90/hc9/261465438257182.jpg"
-    },
-    {
       "code": "1058619",
       "name": "科克蘭 冷萃特級初榨橄欖油 2公升",
       "price": "$729",
@@ -33169,6 +33169,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc3/h06/69782854762526.jpg"
+    },
+    {
+      "code": "268168",
+      "name": "Wonder Time 每日堅果 30公克 X 30入",
+      "price": "$559",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf4/he0/522215713177630.jpg"
     },
     {
       "code": "148852",
@@ -33475,6 +33483,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h0c/h1d/522406023823390.jpg"
     },
     {
+      "code": "161854",
+      "name": "寶製菓 鹽奶油卡門貝爾起司風味夾心餅乾 99公克 X 5包",
+      "price": "$329",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h63/hf0/504581727944734.jpg"
+    },
+    {
       "code": "145475",
       "name": "野村煎豆 美樂圓餅 70公克 X 10袋",
       "price": "$329",
@@ -33563,14 +33579,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h07/h70/258345334964254.jpg"
     },
     {
-      "code": "123855",
-      "name": "波樂 雞汁口味厚切洋芋片 580公克",
-      "price": "$219",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h8f/he4/69511232815134.jpg"
-    },
-    {
       "code": "119839",
       "name": "日月潭台茶十八號紅茶（無糖）490毫升 X 24瓶",
       "price": "$539",
@@ -33619,6 +33627,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha2/h9d/17042956419102.jpg"
     },
     {
+      "code": "71895",
+      "name": "屏東紅豆 1公斤",
+      "price": "$199",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf7/hf4/33857917550622.jpg"
+    },
+    {
       "code": "216453",
       "name": "宴麥森林 綜合高纖燕麥棒 24條 共768公克",
       "price": "$429",
@@ -33627,20 +33643,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb6/hff/502266568966174.jpg"
     },
     {
-      "code": "161854",
-      "name": "寶製菓 鹽奶油卡門貝爾起司風味夾心餅乾 99公克 X 5包",
-      "price": "$329",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h63/hf0/504581727944734.jpg"
-    },
-    {
       "code": "158374",
       "name": "無調味夏威夷果仁 680公克",
       "price": "$609",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hbc/he1/437687055745054.jpg"
+    },
+    {
+      "code": "123855",
+      "name": "波樂 雞汁口味厚切洋芋片 580公克",
+      "price": "$219",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h8f/he4/69511232815134.jpg"
     },
     {
       "code": "333285",
@@ -33769,22 +33785,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h24/ha8/226392018485278.jpg"
-    },
-    {
-      "code": "234436",
-      "name": "西雅圖 榛果風味濃淬咖啡球 16毫升 X 40入",
-      "price": "$379",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hbd/h9f/368770706243614.jpg"
-    },
-    {
-      "code": "214245",
-      "name": "Snak Yard 地瓜條 80公克 X 6包",
-      "price": "$309",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h27/he6/490098077433886.jpg"
     },
     {
       "code": "147388",
@@ -33939,14 +33939,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6c/h55/364420201381918.jpg"
     },
     {
-      "code": "71895",
-      "name": "屏東紅豆 1公斤",
-      "price": "$199",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf7/hf4/33857917550622.jpg"
-    },
-    {
       "code": "6005500",
       "name": "Hershey's 綜合金磚巧克力 900公克",
       "price": "$449",
@@ -34091,14 +34083,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h4b/he5/422090937204766.jpg"
     },
     {
-      "code": "138424",
-      "name": "久世福 減鹽醬油 1800毫升",
-      "price": "$167",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h24/hce/277970833080350.jpg"
-    },
-    {
       "code": "101329",
       "name": "鮮一杯 曼特寧濾掛咖啡 11公克 X 50入",
       "price": "$615",
@@ -34219,12 +34203,28 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc7/hb8/469716772945950.jpg"
     },
     {
+      "code": "140571",
+      "name": "IRIS OHYAMA 低溫製法好滋味即時飯 150公克 X 40盒",
+      "price": "$1,245",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h89/ha4/153753944522782.jpg"
+    },
+    {
       "code": "88866",
       "name": "日本萬能醋 900毫升",
       "price": "$299",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/h3a/330166932045854.jpg"
+    },
+    {
+      "code": "167117",
+      "name": "Kewpie 和風醬 1公升",
+      "price": "$245",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h91/ha2/32267462311966.jpg"
     },
     {
       "code": "126802",
@@ -34265,6 +34265,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h80/hbd/168536172855326.jpg"
+    },
+    {
+      "code": "214245",
+      "name": "Snak Yard 地瓜條 80公克 X 6包",
+      "price": "$309",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h27/he6/490098077433886.jpg"
     },
     {
       "code": "203565",
@@ -34313,6 +34321,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h80/h5b/454769552818206.jpg"
+    },
+    {
+      "code": "234436",
+      "name": "西雅圖 榛果風味濃淬咖啡球 16毫升 X 40入",
+      "price": "$379",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hbd/h9f/368770706243614.jpg"
     },
     {
       "code": "179999",
@@ -34595,14 +34611,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h4b/haf/118693302239262.jpg"
     },
     {
-      "code": "165080",
-      "name": "科克蘭 西貢肉桂粉 303公克",
-      "price": "$169",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/h0e/329850590887966.jpg"
-    },
-    {
       "code": "162450",
       "name": "園果園味 綜合果乾禮盒 645公克",
       "price": "$419",
@@ -34617,14 +34625,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h4d/h36/365472246661150.jpg"
-    },
-    {
-      "code": "140571",
-      "name": "IRIS OHYAMA 低溫製法好滋味即時飯 150公克 X 40盒",
-      "price": "$1,245",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h89/ha4/153753944522782.jpg"
     },
     {
       "code": "108612",
@@ -34665,6 +34665,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h9f/104061194272798.jpg"
+    },
+    {
+      "code": "165080",
+      "name": "科克蘭 西貢肉桂粉 303公克",
+      "price": "$169",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/h0e/329850590887966.jpg"
     },
     {
       "code": "960660",
@@ -34811,14 +34819,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h05/h75/31642981957662.jpg"
     },
     {
-      "code": "167117",
-      "name": "Kewpie 和風醬 1公升",
-      "price": "$245",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h91/ha2/32267462311966.jpg"
-    },
-    {
       "code": "162398",
       "name": "Red Tractor 奇亞籽即食燕麥片 800公克 X 2入",
       "price": "$299",
@@ -34865,6 +34865,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h89/hde/202360349786142.jpg"
+    },
+    {
+      "code": "373327",
+      "name": "科克蘭 哥倫比亞濾泡式咖啡 1.36公斤",
+      "price": "$819",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h9e/h08/135957904392222.jpg"
     },
     {
       "code": "341664",
@@ -35027,14 +35035,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9a/h0f/471216560635934.jpg"
     },
     {
-      "code": "373327",
-      "name": "科克蘭 哥倫比亞濾泡式咖啡 1.36公斤",
-      "price": "$819",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h9e/h08/135957904392222.jpg"
-    },
-    {
       "code": "238305",
       "name": "粥易 珠貝鱸魚粥 400公克 X 6 包",
       "price": "$509",
@@ -35065,14 +35065,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb1/h8b/65299940737054.jpg"
-    },
-    {
-      "code": "1044980",
-      "name": "科克蘭 冷凍進口吳郭魚排 2公斤",
-      "price": "$839",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hff/hae/137293026590750.jpg"
     },
     {
       "code": "228788",
@@ -35163,6 +35155,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h33/hd9/527372033589278.jpg"
     },
     {
+      "code": "158852",
+      "name": "大成 冷藏原味嫩雞胸肉 840公克 X 2入",
+      "price": "$799",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/hfe/432046533738526.jpg"
+    },
+    {
       "code": "155030",
       "name": "鮮一杯 鐵觀音焙香歐蕾",
       "price": "$439",
@@ -35225,14 +35225,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h06/h9b/466558908006430.jpg"
-    },
-    {
-      "code": "158852",
-      "name": "大成 冷藏原味嫩雞胸肉 840公克 X 2入",
-      "price": "$799",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/hfe/432046533738526.jpg"
     },
     {
       "code": "156759",
@@ -35347,6 +35339,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha2/hd7/292858122305566.jpg"
     },
     {
+      "code": "1044980",
+      "name": "科克蘭 冷凍進口吳郭魚排 2公斤",
+      "price": "$839",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hff/hae/137293026590750.jpg"
+    },
+    {
       "code": "555551",
       "name": "KOPIKO 咖啡糖分享組 150公克 X 10包",
       "price": "$309",
@@ -35403,6 +35403,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9c/h0b/362804405633054.jpg"
     },
     {
+      "code": "880456",
+      "name": "Garofalo 義大利麵 500公克 X 8入",
+      "price": "$419",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h5e/h06/16578656829470.jpg"
+    },
+    {
       "code": "619064",
       "name": "McCormick 蒙特婁口味雞肉調味料 652公克",
       "price": "$349",
@@ -35441,14 +35449,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/he2/hff/67984470933534.jpg"
-    },
-    {
-      "code": "1272413",
-      "name": "科克蘭有機燕麥飲 946毫升 X 6入",
-      "price": "$459",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/hba/61939550683166.jpg"
     },
     {
       "code": "1181556",
@@ -35531,6 +35531,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h74/hbc/79975131185182.webp"
     },
     {
+      "code": "1254382",
+      "name": "科克蘭 杏仁飲 946毫升 X 12入",
+      "price": "$659",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h56/hae/51056720740382.jpg"
+    },
+    {
       "code": "1199868",
       "name": "M&M's 牛奶糖衣巧克力罐裝 1757.7公克",
       "price": "$729",
@@ -35611,14 +35619,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h84/hf2/70333787013150.jpg"
     },
     {
-      "code": "1254382",
-      "name": "科克蘭 杏仁飲 946毫升 X 12入",
-      "price": "$659",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h56/hae/51056720740382.jpg"
-    },
-    {
       "code": "92026",
       "name": "麗滋 小圓餅乾 100公克 X 16入",
       "price": "$319",
@@ -35633,14 +35633,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hda/h03/526007856922654.jpg"
-    },
-    {
-      "code": "880456",
-      "name": "Garofalo 義大利麵 500公克 X 8入",
-      "price": "$419",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h5e/h06/16578656829470.jpg"
     },
     {
       "code": "8591878",
@@ -35827,6 +35819,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h92/hbe/70333728882718.jpg"
     },
     {
+      "code": "1272413",
+      "name": "科克蘭有機燕麥飲 946毫升 X 6入",
+      "price": "$459",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/hba/61939550683166.jpg"
+    },
+    {
       "code": "1121126",
       "name": "櫻桃爺爺 經典原味牛軋糖 500公克",
       "price": "$419",
@@ -35873,6 +35873,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h44/h87/258345372614686.jpg"
+    },
+    {
+      "code": "619062",
+      "name": "McCormick 蒙特婁口味牛排調味粉 822公克",
+      "price": "$339",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h28/hfa/11953610391582.jpg"
     },
     {
       "code": "244777",
@@ -36123,14 +36131,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h31/had/522083994533918.jpg"
     },
     {
-      "code": "2053463",
-      "name": "Winter Tales 冬日童話書餅乾禮盒 696公克",
-      "price": "$509",
-      "original_price": "$629",
-      "discount": "$120",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/h55/491324544974878.jpg"
-    },
-    {
       "code": "1751055",
       "name": "Pulmuone 冷凍韓式起司脆薯熱狗 90公克 X 8入",
       "price": "$439",
@@ -36219,6 +36219,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfc/h07/260838222725150.jpg"
     },
     {
+      "code": "2053463",
+      "name": "Winter Tales 冬日童話書餅乾禮盒 696公克",
+      "price": "$509",
+      "original_price": "$629",
+      "discount": "$120",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/h55/491324544974878.jpg"
+    },
+    {
       "code": "158289",
       "name": "樂腹 紅藜麥 2公斤",
       "price": "$469",
@@ -36297,6 +36305,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hdd/h99/14323128729630.jpg"
+    },
+    {
+      "code": "174275",
+      "name": "科克蘭 黑胡椒牛排切條肉乾 300公克",
+      "price": "$459",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h18/haf/489126583894046.jpg"
     },
     {
       "code": "168850",
@@ -36571,14 +36587,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h16/h95/469716812202014.jpg"
     },
     {
-      "code": "174275",
-      "name": "科克蘭 黑胡椒牛排切條肉乾 300公克",
-      "price": "$459",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h18/haf/489126583894046.jpg"
-    },
-    {
       "code": "1701743",
       "name": "Kaldi's Coffee 深焙咖啡豆 907公克",
       "price": "$729",
@@ -36707,14 +36715,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h50/h4e/365472581746718.jpg"
     },
     {
-      "code": "1713786",
-      "name": "科克蘭 鹽烤杏仁 1.13公斤",
-      "price": "$499",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4c/hf8/467794339758110.jpg"
-    },
-    {
       "code": "162168",
       "name": "伊賀越 昆布醬油風味高湯露 480毫升 X 2入",
       "price": "$415",
@@ -36769,6 +36769,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/hbf/99943243448350.jpg"
+    },
+    {
+      "code": "869351",
+      "name": "科克蘭 比利時綜合可可禮盒 570公克",
+      "price": "$779",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hec/ha0/490481184538654.jpg"
     },
     {
       "code": "83066",
@@ -36955,14 +36963,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h29/h8f/298052505337886.jpg"
     },
     {
-      "code": "869351",
-      "name": "科克蘭 比利時綜合可可禮盒 570公克",
-      "price": "$779",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hec/ha0/490481184538654.jpg"
-    },
-    {
       "code": "663973",
       "name": "香酥魚片 400公克",
       "price": "$389",
@@ -37057,6 +37057,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h87/hb0/438875973615646.jpg"
+    },
+    {
+      "code": "157706",
+      "name": "大成 冷凍蜜汁去骨清雞腿與十三香清雞胸 5公斤",
+      "price": "$1,469",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h54/hf7/402145330528286.jpg"
     },
     {
       "code": "151455",
@@ -37355,6 +37363,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h57/h34/487711221383198.jpg"
     },
     {
+      "code": "1713786",
+      "name": "科克蘭 鹽烤杏仁 1.13公斤",
+      "price": "$499",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4c/hf8/467794339758110.jpg"
+    },
+    {
       "code": "160172",
       "name": "雀巢 檸檬紅茶粉 13公克 X 54入",
       "price": "$399",
@@ -37377,14 +37393,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2c/h25/437687015505950.jpg"
-    },
-    {
-      "code": "157706",
-      "name": "大成 冷凍蜜汁去骨清雞腿與十三香清雞胸 5公斤",
-      "price": "$1,469",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h54/hf7/402145330528286.jpg"
     },
     {
       "code": "157255",
@@ -37465,14 +37473,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h32/hfa/505689094914078.jpg"
-    },
-    {
-      "code": "619062",
-      "name": "McCormick 蒙特婁口味牛排調味粉 822公克",
-      "price": "$339",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h28/hfa/11953610391582.jpg"
     },
     {
       "code": "218552",
@@ -37715,6 +37715,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3d/h4c/86218148675614.jpg"
     },
     {
+      "code": "1212860",
+      "name": "科克蘭 可可風味燕麥棒 24 公克 X 64 入",
+      "price": "$529",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h48/h17/280207779987486.jpg"
+    },
+    {
       "code": "1141360",
       "name": "亞細亞田園 冷凍冰烤地瓜 1.1公斤 X 6包",
       "price": "$1,119",
@@ -37923,14 +37931,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hcc/h26/34495713116190.jpg"
     },
     {
-      "code": "1212860",
-      "name": "科克蘭 可可風味燕麥棒 24 公克 X 64 入",
-      "price": "$529",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h48/h17/280207779987486.jpg"
-    },
-    {
       "code": "116807",
       "name": "冷凍母香魚",
       "price": "$899",
@@ -38105,14 +38105,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha8/hdb/384010448011294.jpg"
-    },
-    {
-      "code": "596444",
-      "name": "科克蘭 蔓越莓綜合果汁 2.83公升 X 2入",
-      "price": "$459",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h67/hf3/65992444149790.jpg"
     },
     {
       "code": "59203",
@@ -38315,6 +38307,22 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd2/h36/522084071964702.jpg"
     },
     {
+      "code": "596444",
+      "name": "科克蘭 蔓越莓綜合果汁 2.83公升 X 2入",
+      "price": "$459",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h67/hf3/65992444149790.jpg"
+    },
+    {
+      "code": "529638",
+      "name": "Yamaki 柴魚片 500公克",
+      "price": "$549",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd7/h58/27670027730974.jpg"
+    },
+    {
       "code": "3862111",
       "name": "光面哈密瓜 12公斤/7-8入",
       "price": "$999",
@@ -38377,6 +38385,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfc/h52/420739703242782.jpg"
+    },
+    {
+      "code": "181679",
+      "name": "科克蘭 綜合巧克力餅乾 1.4公斤",
+      "price": "$779",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb8/h28/379632502407198.jpg"
     },
     {
       "code": "167643",
@@ -38497,14 +38513,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h79/hb4/30573424934942.jpg"
-    },
-    {
-      "code": "529638",
-      "name": "Yamaki 柴魚片 500公克",
-      "price": "$549",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd7/h58/27670027730974.jpg"
     },
     {
       "code": "356829",
@@ -38995,14 +39003,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9e/h81/491324540616734.jpg"
     },
     {
-      "code": "181679",
-      "name": "科克蘭 綜合巧克力餅乾 1.4公斤",
-      "price": "$779",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb8/h28/379632502407198.jpg"
-    },
-    {
       "code": "164927",
       "name": "一風堂 博多豚骨火鍋湯底 白丸湯底 700公克 X 10入",
       "price": "$799",
@@ -39417,6 +39417,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hba/hd2/298414610972702.jpg"
+    },
+    {
+      "code": "234982",
+      "name": "日本青森千雪蘋果 5公斤 (20-23入)",
+      "price": "$1,449",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/haa/hcb/298414600650782.jpg"
     },
     {
       "code": "217731",
@@ -39929,14 +39937,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h07/h90/508720175382558.jpg"
-    },
-    {
-      "code": "234982",
-      "name": "日本青森千雪蘋果 5公斤 (20-23入)",
-      "price": "$1,449",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/haa/hcb/298414600650782.jpg"
     },
     {
       "code": "166329",
@@ -41491,14 +41491,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h55/hfa/504581521539102.jpg"
     },
     {
-      "code": "901991",
-      "name": "科克蘭 有機蔗糖 4.54公斤",
-      "price": "$469",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h32/h0f/65992445984798.jpg"
-    },
-    {
       "code": "1950408",
       "name": "日本青森名月蘋果 10公斤",
       "price": "$2,499",
@@ -41513,6 +41505,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h58/ha3/262758173966366.jpg"
+    },
+    {
+      "code": "901991",
+      "name": "科克蘭 有機蔗糖 4.54公斤",
+      "price": "$469",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h32/h0f/65992445984798.jpg"
     },
     {
       "code": "283283",
@@ -48371,14 +48371,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/h66/523257635864606.jpg"
     },
     {
-      "code": "146047",
-      "name": "PAMP 財富女神黃金條塊 999.9純金 20公克",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/hb6/238306456928286.jpg"
-    },
-    {
       "code": "159844",
       "name": "PAMP 可口可樂北極熊 黃金條塊 999.9純金 5公克",
       "price": "$23,249",
@@ -51883,6 +51875,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h4f/h11/524431976431646.jpg"
     },
     {
+      "code": "146047",
+      "name": "PAMP 財富女神黃金條塊 999.9純金 20公克",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/hb6/238306456928286.jpg"
+    },
+    {
       "code": "97692",
       "name": "24K黃金墜鍊 愛心 90厘",
       "price": "$15,559",
@@ -52099,14 +52099,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb5/h24/84259973529630.jpg"
     },
     {
-      "code": "148155",
-      "name": "GRAB-A-RAG 超細纖維拭布 每盒 80 抽",
-      "price": "$449",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hff/h22/294120770338846.jpg"
-    },
-    {
       "code": "1509965",
       "name": "Scott 萬用強吸力紙抹布 55張 X 10捲",
       "price": "$819",
@@ -52115,12 +52107,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h37/he0/86648396644382.jpg"
     },
     {
-      "code": "160929-B",
-      "name": "PIAA CR 石墨軟骨雨刷 多種尺寸選擇",
-      "price": "$399",
+      "code": "148155",
+      "name": "GRAB-A-RAG 超細纖維拭布 每盒 80 抽",
+      "price": "$449",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h5f/h23/485488425730078.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hff/h22/294120770338846.jpg"
     },
     {
       "code": "144474",
@@ -52129,6 +52121,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h69/h28/221227225579550.jpg"
+    },
+    {
+      "code": "160929-B",
+      "name": "PIAA CR 石墨軟骨雨刷 多種尺寸選擇",
+      "price": "$399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h5f/h23/485488425730078.jpg"
     },
     {
       "code": "147328",
@@ -52707,14 +52707,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h96/ha2/34195789840414.jpg"
     },
     {
-      "code": "163148",
-      "name": "Soft99 Rain Drop 爆撥水噴槍鍍膜劑 500毫升 X 2入",
-      "price": "$899",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he9/h8b/502597085757470.jpg"
-    },
-    {
       "code": "161248",
       "name": "普利司通 235/60 R18 103H DUELER H/L 33 輪胎",
       "price": "點入確認價格",
@@ -52835,12 +52827,28 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h64/h0f/520917118156830.jpg"
     },
     {
+      "code": "163148",
+      "name": "Soft99 Rain Drop 爆撥水噴槍鍍膜劑 500毫升 X 2入",
+      "price": "$899",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he9/h8b/502597085757470.jpg"
+    },
+    {
       "code": "163086",
       "name": "grantclassic 二勢力 Dualfind Pro 機車手機架 雙系統定位倉版",
       "price": "$1,299",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h91/h61/502266188202014.jpg"
+    },
+    {
+      "code": "163031",
+      "name": "ALC I11 CarPlay AI 車用多媒體盒",
+      "price": "$5,429",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h96/hf2/523257659588638.jpg"
     },
     {
       "code": "161128",
@@ -53041,14 +53049,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6a/h6a/12447175409694.jpg"
-    },
-    {
-      "code": "163031",
-      "name": "ALC I11 CarPlay AI 車用多媒體盒",
-      "price": "$5,429",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h96/hf2/523257659588638.jpg"
     },
     {
       "code": "161127",
@@ -66795,20 +66795,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hde/hb6/228120350031902.jpg"
     },
     {
-      "code": "1919326",
-      "name": "Bounty 兩層隨意撕特級廚房紙巾 103張 X 12卷",
-      "price": "$999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he3/ha6/364687149924382.jpg"
-    },
-    {
       "code": "1768085",
       "name": "科克蘭 兩層隨意撕特級廚房紙巾 160張 X 12捲",
       "price": "$679",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/h0d/260838171934750.jpg"
+    },
+    {
+      "code": "1919326",
+      "name": "Bounty 兩層隨意撕特級廚房紙巾 103張 X 12卷",
+      "price": "$999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he3/ha6/364687149924382.jpg"
     },
     {
       "code": "1725160",
@@ -66931,20 +66931,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/hdb/239549994336286.jpg"
     },
     {
-      "code": "5161247",
-      "name": "Downy 衣物芳香粒 四月清香 1.13公斤",
-      "price": "$799",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h53/h4f/332442925203486.jpg"
-    },
-    {
       "code": "126897",
       "name": "克潮靈 備長炭集水袋除濕劑替換包 40入",
       "price": "$599",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h12/h47/34526578147358.jpg"
+    },
+    {
+      "code": "5161247",
+      "name": "Downy 衣物芳香粒 四月清香 1.13公斤",
+      "price": "$799",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h53/h4f/332442925203486.jpg"
     },
     {
       "code": "246574",
@@ -66963,20 +66963,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc0/ha9/433249679114270.jpg"
     },
     {
-      "code": "1313100",
-      "name": "科克蘭 柔軟無香精嬰兒濕巾 100張 X 9包",
-      "price": "$629",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc8/h41/487710229626910.jpg"
-    },
-    {
       "code": "337700",
       "name": "Ariel 4D 超強極淨洗衣膠囊 70顆 X 2袋入",
       "price": "$1,059",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hde/h66/434799002976286.jpg"
+    },
+    {
+      "code": "1313100",
+      "name": "科克蘭 柔軟無香精嬰兒濕巾 100張 X 9包",
+      "price": "$629",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc8/h41/487710229626910.jpg"
     },
     {
       "code": "1899666",
@@ -67043,14 +67043,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h7c/hfb/136366539931678.jpg"
     },
     {
-      "code": "129390",
-      "name": "Astonish 英國潔 瞬效除黴去汙清潔劑 750毫升 X 3入",
-      "price": "$489",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/haf/64390616285214.jpg"
-    },
-    {
       "code": "94534",
       "name": "Seeds 惜時 寵物雞肉小圓片 600公克",
       "price": "$499",
@@ -67099,6 +67091,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h8c/h1a/48556975357982.jpg"
     },
     {
+      "code": "129390",
+      "name": "Astonish 英國潔 瞬效除黴去汙清潔劑 750毫升 X 3入",
+      "price": "$489",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/haf/64390616285214.jpg"
+    },
+    {
       "code": "5161251",
       "name": "Downy 衣物芳香粒 清新香味 1.13公斤",
       "price": "$799",
@@ -67129,14 +67129,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h73/ha8/223144512815134.jpg"
-    },
-    {
-      "code": "246575",
-      "name": "幫寶適 一級幫 散熱拉拉褲 XXL號 93片",
-      "price": "$1,349",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h8c/hcd/466199229595678.jpg"
     },
     {
       "code": "221647",
@@ -67187,6 +67179,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h58/hc4/293903619981342.jpg"
     },
     {
+      "code": "246575",
+      "name": "幫寶適 一級幫 散熱拉拉褲 XXL號 93片",
+      "price": "$1,349",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h8c/hcd/466199229595678.jpg"
+    },
+    {
       "code": "246572",
       "name": "幫寶適 一級幫 護臀紙尿褲(黏貼型) XL號 124片",
       "price": "$1,349",
@@ -67211,20 +67211,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h83/hf0/243378399543326.jpg"
     },
     {
-      "code": "2848101",
-      "name": "Cascade 洗碗機洗碗錠 92入",
-      "price": "$699",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h97/hd0/509996162449438.jpg"
-    },
-    {
       "code": "221648",
       "name": "倍淨 2.0 豆腐貓砂 綠茶 5公升 X 6入",
       "price": "$689",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hce/h21/489268627275806.jpg"
+    },
+    {
+      "code": "2848101",
+      "name": "Cascade 洗碗機洗碗錠 92入",
+      "price": "$699",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h97/hd0/509996162449438.jpg"
     },
     {
       "code": "246576",
@@ -67267,14 +67267,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h53/h85/327562518691870.jpg"
     },
     {
-      "code": "69406",
-      "name": "克潮靈 備長炭集水袋除濕劑 附集水袋 25入",
-      "price": "$439",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha8/h4b/30573424574494.jpg"
-    },
-    {
       "code": "417742",
       "name": "威拂 除塵魔撢組(無香) 握把 X 1 + 補充紙 X 32片",
       "price": "$429",
@@ -67289,6 +67281,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/h44/277253519310878.jpg"
+    },
+    {
+      "code": "131801",
+      "name": "科克蘭 羊肉&米&蔬菜配方乾狗糧 18.14公斤",
+      "price": "$1,399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he9/hfe/68097117061150.jpg"
     },
     {
       "code": "132541",
@@ -67315,20 +67315,36 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h7b/hde/121045302345758.jpg"
     },
     {
+      "code": "627727",
+      "name": "艾惟諾 嬰兒燕麥洗髮沐浴露532毫升 X 2入",
+      "price": "$465",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h98/h92/84260024123422.jpg"
+    },
+    {
+      "code": "1628919",
+      "name": "科克蘭 拉繩式垃圾袋 49公升 X 200入",
+      "price": "$789",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h92/h59/150739352944670.jpg"
+    },
+    {
+      "code": "69406",
+      "name": "克潮靈 備長炭集水袋除濕劑 附集水袋 25入",
+      "price": "$439",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha8/h4b/30573424574494.jpg"
+    },
+    {
       "code": "689559",
       "name": "Playgo 果汁機烹飪玩具組 / 3歲以上",
       "price": "$629",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h26/hfa/519858880184350.jpg"
-    },
-    {
-      "code": "131801",
-      "name": "科克蘭 羊肉&米&蔬菜配方乾狗糧 18.14公斤",
-      "price": "$1,399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he9/hfe/68097117061150.jpg"
     },
     {
       "code": "529229",
@@ -67355,12 +67371,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h66/h0a/81633487847454.jpg"
     },
     {
-      "code": "1628919",
-      "name": "科克蘭 拉繩式垃圾袋 49公升 X 200入",
-      "price": "$789",
+      "code": "470974",
+      "name": "科克蘭 Nature's Domain 鮭魚&甘薯配方乾狗糧 15.87公斤",
+      "price": "$1,499",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h92/h59/150739352944670.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/h7b/202360345526302.jpg"
     },
     {
       "code": "328028",
@@ -67369,14 +67385,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h9f/h5b/316046287601694.jpg"
-    },
-    {
-      "code": "627727",
-      "name": "艾惟諾 嬰兒燕麥洗髮沐浴露532毫升 X 2入",
-      "price": "$465",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h98/h92/84260024123422.jpg"
     },
     {
       "code": "232542",
@@ -67401,14 +67409,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h48/h35/226673734189086.jpg"
-    },
-    {
-      "code": "470974",
-      "name": "科克蘭 Nature's Domain 鮭魚&甘薯配方乾狗糧 15.87公斤",
-      "price": "$1,499",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/h7b/202360345526302.jpg"
     },
     {
       "code": "154978",
@@ -67483,14 +67483,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h36/h48/30680905908254.jpg"
     },
     {
-      "code": "145406",
-      "name": "亞培 小安素 均衡完整營養配方 (牛奶口味) 無添加蔗糖 850公克 X 2入 + 48.6公克 X 6包",
-      "price": "$1,945",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h7b/h93/239550032936990.jpg"
-    },
-    {
       "code": "133132",
       "name": "Lysol 來舒 衣物抗菌液 清爽亞麻 1.21公升 X 3入",
       "price": "$549",
@@ -67547,12 +67539,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h31/h0f/168536160600094.jpg"
     },
     {
-      "code": "1829715",
-      "name": "科克蘭 檸檬香洗碗錠 (洗碗機專用) 115入",
-      "price": "$489",
+      "code": "1739170",
+      "name": "科克蘭 超濃縮清新香衣物柔軟精 5.53公升 / 276蓋次",
+      "price": "$529",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h11/h58/361110424846366.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h6e/hcb/206736995450910.jpg"
     },
     {
       "code": "127280",
@@ -67561,6 +67553,22 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h1c/hee/34118069747742.jpg"
+    },
+    {
+      "code": "145406",
+      "name": "亞培 小安素 均衡完整營養配方 (牛奶口味) 無添加蔗糖 850公克 X 2入 + 48.6公克 X 6包",
+      "price": "$1,945",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h7b/h93/239550032936990.jpg"
+    },
+    {
+      "code": "120408",
+      "name": "貓倍麗 香烤鮭魚佐鮮蝦主食罐 85公克 X 24入",
+      "price": "$579",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/h9a/11133447536670.jpg"
     },
     {
       "code": "159119",
@@ -67577,14 +67585,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/h7f/139880155840542.jpg"
-    },
-    {
-      "code": "120408",
-      "name": "貓倍麗 香烤鮭魚佐鮮蝦主食罐 85公克 X 24入",
-      "price": "$579",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/h9a/11133447536670.jpg"
     },
     {
       "code": "1805039",
@@ -67619,12 +67619,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3d/h3f/433249609908254.jpg"
     },
     {
-      "code": "1739170",
-      "name": "科克蘭 超濃縮清新香衣物柔軟精 5.53公升 / 276蓋次",
-      "price": "$529",
+      "code": "210702",
+      "name": "妙而舒妙兒褲 日本版 XXL 號 90片",
+      "price": "$1,199",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h6e/hcb/206736995450910.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hed/hee/344500547059742.jpg"
     },
     {
       "code": "220232",
@@ -67633,6 +67633,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3d/h3e/416282433749022.jpg"
+    },
+    {
+      "code": "1829715",
+      "name": "科克蘭 檸檬香洗碗錠 (洗碗機專用) 115入",
+      "price": "$489",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h11/h58/361110424846366.jpg"
     },
     {
       "code": "135390",
@@ -67659,14 +67667,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h63/h23/171819065737246.jpg"
     },
     {
-      "code": "210702",
-      "name": "妙而舒妙兒褲 日本版 XXL 號 90片",
-      "price": "$1,199",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hed/hee/344500547059742.jpg"
-    },
-    {
       "code": "149191",
       "name": "好奇 小森林學習褲 XXL號 80片",
       "price": "$1,099",
@@ -67675,20 +67675,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/heb/hff/365472252952606.jpg"
     },
     {
-      "code": "1777078",
-      "name": "Catit Creamy 鮮肉泥貓零食 15公克 X 72入",
-      "price": "$599",
+      "code": "992187",
+      "name": "科克蘭 雞肉&米配方乾狗糧 12公斤",
+      "price": "$929",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2d/h17/466199172218910.jpg"
-    },
-    {
-      "code": "1739160",
-      "name": "科克蘭 薰衣草香草香濃縮柔軟精 4.4公升/ 220蓋次",
-      "price": "$449",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/hf5/192181529706526.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4d/hea/68097128333342.jpg"
     },
     {
       "code": "159718",
@@ -67697,14 +67689,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5f/h09/467794284740638.jpg"
-    },
-    {
-      "code": "992187",
-      "name": "科克蘭 雞肉&米配方乾狗糧 12公斤",
-      "price": "$929",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4d/hea/68097128333342.jpg"
     },
     {
       "code": "637421",
@@ -67721,6 +67705,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/h9b/68097118240798.jpg"
+    },
+    {
+      "code": "1777078",
+      "name": "Catit Creamy 鮮肉泥貓零食 15公克 X 72入",
+      "price": "$599",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2d/h17/466199172218910.jpg"
     },
     {
       "code": "160331",
@@ -67755,20 +67747,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h17/h98/190634471227422.jpg"
     },
     {
-      "code": "254316",
-      "name": "立得清 75% 酒精擦濕巾 單片包 30片 X 6入",
-      "price": "$375",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h59/h08/383295737888798.jpg"
-    },
-    {
       "code": "238832",
       "name": "法拉夏 馬賽皂濃縮洗衣精 2公升 / 40蓋次",
       "price": "$879",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5c/h05/501515177263134.jpg"
+    },
+    {
+      "code": "1739160",
+      "name": "科克蘭 薰衣草香草香濃縮柔軟精 4.4公升/ 220蓋次",
+      "price": "$449",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/hf5/192181529706526.jpg"
     },
     {
       "code": "8528029",
@@ -67811,12 +67803,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h00/hda/316046287536158.jpg"
     },
     {
-      "code": "1742004",
-      "name": "科克蘭 家用清潔擦拭濕巾 80張 X 4入",
-      "price": "$479",
+      "code": "254316",
+      "name": "立得清 75% 酒精擦濕巾 單片包 30片 X 6入",
+      "price": "$375",
       "original_price": null,
       "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h41/hb7/293903613067294.jpg"
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h59/h08/383295737888798.jpg"
     },
     {
       "code": "116418",
@@ -67825,14 +67817,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc5/hf3/168536087920670.jpg"
-    },
-    {
-      "code": "215777",
-      "name": "Tidy Cats 超輕量凝結型貓砂 3.86公斤 X 2罐",
-      "price": "$969",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/h88/349175375822878.jpg"
     },
     {
       "code": "210700",
@@ -67865,6 +67849,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hef/hc7/30680894996510.jpg"
+    },
+    {
+      "code": "1742004",
+      "name": "科克蘭 家用清潔擦拭濕巾 80張 X 4入",
+      "price": "$479",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h41/hb7/293903613067294.jpg"
     },
     {
       "code": "159794",
@@ -67915,14 +67907,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/hbe/16243886260254.jpg"
     },
     {
-      "code": "430541",
-      "name": "科克蘭 體重管理配方乾狗糧 18.14公斤",
-      "price": "$1,239",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd0/h9c/68097126039582.jpg"
-    },
-    {
       "code": "1456005",
       "name": "奔放 鮭魚配方無穀貓糧 4.98公斤",
       "price": "$899",
@@ -67945,6 +67929,22 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hbe/hd5/379632047915038.jpg"
+    },
+    {
+      "code": "430541",
+      "name": "科克蘭 體重管理配方乾狗糧 18.14公斤",
+      "price": "$1,239",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd0/h9c/68097126039582.jpg"
+    },
+    {
+      "code": "215777",
+      "name": "Tidy Cats 超輕量凝結型貓砂 3.86公斤 X 2罐",
+      "price": "$969",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/h88/349175375822878.jpg"
     },
     {
       "code": "161657",
@@ -68011,6 +68011,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/he5/h6f/150739351830558.jpg"
     },
     {
+      "code": "162300",
+      "name": "魔術靈 馬桶磁吸泡清潔劑 噴槍 300毫升+補充包 600毫升 X 3入",
+      "price": "$429",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc0/h15/485340851306526.jpg"
+    },
+    {
       "code": "157762",
       "name": "克潮靈 吊掛式除濕袋 385毫升 X 15入",
       "price": "$429",
@@ -68041,14 +68049,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h40/h49/450045557375006.jpg"
-    },
-    {
-      "code": "162300",
-      "name": "魔術靈 馬桶磁吸泡清潔劑 噴槍 300毫升+補充包 600毫升 X 3入",
-      "price": "$429",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc0/h15/485340851306526.jpg"
     },
     {
       "code": "151102",
@@ -68243,14 +68243,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6d/hec/262500482449438.jpg"
     },
     {
-      "code": "241524",
-      "name": "汪喵星球 犬貓冷凍乾燥寵物零食 雞胸肉塊 348公克 X 2入",
-      "price": "$1,999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd6/h55/188821529198622.jpg"
-    },
-    {
       "code": "160058",
       "name": "古寶無患子 蔬果碗盤洗潔液補充包 800公克 X 12入",
       "price": "$639",
@@ -68409,6 +68401,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3e/h19/119403520131102.jpg"
+    },
+    {
+      "code": "241524",
+      "name": "汪喵星球 犬貓冷凍乾燥寵物零食 雞胸肉塊 348公克 X 2入",
+      "price": "$1,999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd6/h55/188821529198622.jpg"
     },
     {
       "code": "241093",
@@ -68635,6 +68635,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h06/h4f/399197061578782.jpg"
     },
     {
+      "code": "456004",
+      "name": "奔放 去骨雞肉糙米配方乾貓糧 1.36公斤",
+      "price": "$269",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hab/hf8/98597950095390.jpg"
+    },
+    {
       "code": "262466",
       "name": "五月花 掛式三層紙巾 300 抽 X 12入",
       "price": "$1,199",
@@ -68761,14 +68769,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd0/h03/262500478746654.jpg"
-    },
-    {
-      "code": "456004",
-      "name": "奔放 去骨雞肉糙米配方乾貓糧 1.36公斤",
-      "price": "$269",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hab/hf8/98597950095390.jpg"
     },
     {
       "code": "166136",
