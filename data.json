@@ -1,7 +1,1263 @@
 {
-  "updated_at": "2027/1/1 下午8:08:01",
-  "count": 5043,
+  "updated_at": "2027/1/2 上午3:20:55",
+  "count": 5042,
   "items": [
+    {
+      "code": "4021200",
+      "name": "Miles The Label 兒童刷毛外套",
+      "price": "$347",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb2/ha6/503356618637342.jpg"
+    },
+    {
+      "code": "1912123",
+      "name": "32 Degrees 兒童輕量連帽羽絨外套",
+      "price": "$747",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hab/h4e/522406071304222.jpg"
+    },
+    {
+      "code": "159699",
+      "name": "32 Degrees 兒童羽絨背心",
+      "price": "$597",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hdf/hcc/503356389523486.jpg"
+    },
+    {
+      "code": "144261",
+      "name": "兒童卡通圖案連帽外套",
+      "price": "$447",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd8/h23/490097825513502.jpg"
+    },
+    {
+      "code": "2009562",
+      "name": "Gerry 大童軟殼外套",
+      "price": "$749",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h5f/h82/526007516561438.jpg"
+    },
+    {
+      "code": "1614511",
+      "name": "Gerry 兒童 鋪棉外套",
+      "price": "$649",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha3/h2c/522405970149406.jpg"
+    },
+    {
+      "code": "160429",
+      "name": "Fila 兒童運動長袖套裝 2件組",
+      "price": "$749",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha7/h59/520916813742110.jpg"
+    },
+    {
+      "code": "1162400",
+      "name": "Lole 兒童 Primaloft 填充外套",
+      "price": "$1,049",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h42/h6b/507674356449310.jpg"
+    },
+    {
+      "code": "144743",
+      "name": "32 Degrees 兒童保暖衣 2件組",
+      "price": "$349",
+      "original_price": "$449",
+      "discount": "$100",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd8/ha3/519858640257054.jpg"
+    },
+    {
+      "code": "2014984",
+      "name": "Timberland 兒童刷毛連帽上衣",
+      "price": "$599",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h1f/hee/520192219873310.jpg"
+    },
+    {
+      "code": "136664",
+      "name": "Pekkle 兒童長袖上衣四件組",
+      "price": "$447",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha9/h1a/502596705452062.jpg"
+    },
+    {
+      "code": "160703",
+      "name": "超人力霸王 兒童短袖上衣",
+      "price": "$147",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/h2b/484306923814942.jpg"
+    },
+    {
+      "code": "1024477",
+      "name": "卡通兒童刷毛連帽上衣",
+      "price": "$499",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h87/hbd/537814475538462.jpg"
+    },
+    {
+      "code": "139556",
+      "name": "Licensed 卡通授權兒童長袖刷毛上衣 附小包",
+      "price": "$549",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha3/h18/523257389776926.jpg"
+    },
+    {
+      "code": "149509",
+      "name": "女童卡通圖案長袖居家組 12",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/hbb/526007361142814.jpg"
+    },
+    {
+      "code": "4091717",
+      "name": "Scotch & Soda 兒童刷毛長袖上衣",
+      "price": "$519",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h38/h02/522084023959582.jpg"
+    },
+    {
+      "code": "149504",
+      "name": "男童卡通圖案長袖居家組 12",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h8a/526007355637790.jpg"
+    },
+    {
+      "code": "149503",
+      "name": "男童卡通圖案長袖居家組 10",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h8a/526007355637790.jpg"
+    },
+    {
+      "code": "149500",
+      "name": "男童卡通圖案長袖居家組 4",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h8a/526007355637790.jpg"
+    },
+    {
+      "code": "1733674",
+      "name": "兒童長袖上衣三件組",
+      "price": "$397",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h45/h58/379898268876830.jpg"
+    },
+    {
+      "code": "149508",
+      "name": "女童卡通圖案長袖居家組 10",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/hbb/526007361142814.jpg"
+    },
+    {
+      "code": "149502",
+      "name": "男童卡通圖案長袖居家組 8",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h8a/526007355637790.jpg"
+    },
+    {
+      "code": "149507",
+      "name": "女童卡通圖案長袖居家組 8",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/hbb/526007361142814.jpg"
+    },
+    {
+      "code": "149506",
+      "name": "女童卡通圖案長袖居家組 6",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/hbb/526007361142814.jpg"
+    },
+    {
+      "code": "149505",
+      "name": "女童卡通圖案長袖居家組 4",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/hbb/526007361142814.jpg"
+    },
+    {
+      "code": "149501",
+      "name": "男童卡通圖案長袖居家組 6",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h8a/526007355637790.jpg"
+    },
+    {
+      "code": "140444",
+      "name": "Pekkle 兒童長褲二件組",
+      "price": "$347",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2e/he1/502596900880414.jpg"
+    },
+    {
+      "code": "1815877",
+      "name": "Hurley 兒童刷毛長褲",
+      "price": "$449",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h69/537814764519454.jpg"
+    },
+    {
+      "code": "8529134",
+      "name": "Ikali 女童Elsa洋裝",
+      "price": "$899",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/hc5/523258257145886.jpg"
+    },
+    {
+      "code": "2015093",
+      "name": "Timberland 兒童刷毛長褲",
+      "price": "$549",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/hbb/520192224395294.jpg"
+    },
+    {
+      "code": "159501",
+      "name": "Weatherproof Vintage 兒童運動褲 2入",
+      "price": "$347",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h12/h1b/503356315205662.jpg"
+    },
+    {
+      "code": "1998237",
+      "name": "Trimfit 兒童襪子 12入",
+      "price": "$397",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/h7f/503356560900126.jpg"
+    },
+    {
+      "code": "37674-B",
+      "name": "女童卡通圖案純棉內褲 6件入",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc7/hbf/224741956419614.jpg"
+    },
+    {
+      "code": "37670-B",
+      "name": "男童卡通圖案純棉內褲 6 件入",
+      "price": "$385",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h76/h91/224741936037918.jpg"
+    },
+    {
+      "code": "7771523",
+      "name": "科克蘭 兒童睡衣4件組",
+      "price": "$499",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/hd0/508720232661022.jpg"
+    },
+    {
+      "code": "155446",
+      "name": "郡是 男童衛生衣 2入組",
+      "price": "$499",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h58/h8b/378823260995614.jpg"
+    },
+    {
+      "code": "1848606",
+      "name": "Puma 兒童中筒襪 10入組",
+      "price": "$449",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc0/h05/438876256534558.jpg"
+    },
+    {
+      "code": "155450",
+      "name": "郡是 女童衛生衣 2入組",
+      "price": "$499",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h17/h4d/378823262175262.jpg"
+    },
+    {
+      "code": "152419",
+      "name": "郡是 純棉女童背心 2-Pack",
+      "price": "$349",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h66/h6b/344480201015326.jpg"
+    },
+    {
+      "code": "152422",
+      "name": "郡是 純棉男童背心 2-Pack",
+      "price": "$349",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h97/h8d/344480200884254.jpg"
+    },
+    {
+      "code": "247719",
+      "name": "LILI 女童紗裙3件組",
+      "price": "$397",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha8/h2e/502597269389342.jpg"
+    },
+    {
+      "code": "2010509",
+      "name": "Pekkle 兒童長袖套組兩件組",
+      "price": "$347",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h6f/haa/489268562984990.jpg"
+    },
+    {
+      "code": "8528587",
+      "name": "Ikali 兒童長袖刷毛睡衣套組",
+      "price": "$749",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h1c/ha0/526007845486622.jpg"
+    },
+    {
+      "code": "8523774",
+      "name": "Jurassic World 兒童軟殼外套",
+      "price": "$597",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h31/h77/419358486069278.jpg"
+    },
+    {
+      "code": "2060447",
+      "name": "KPOP Demon Hunter 兒童上衣外套套組",
+      "price": "$689",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h53/h4a/527372130680862.jpg"
+    },
+    {
+      "code": "1526722",
+      "name": "Pekkle 嬰兒秋冬服飾四件套組",
+      "price": "$539",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf7/h54/381454818213918.jpg"
+    },
+    {
+      "code": "157456",
+      "name": "Sunday Afternoons 兒童抗UV遮陽帽",
+      "price": "$197",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hdf/h48/450045195681822.jpg"
+    },
+    {
+      "code": "156492",
+      "name": "Champion 女童運動鞋",
+      "price": "$859",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hbd/h43/472952385208350.jpg"
+    },
+    {
+      "code": "7771763",
+      "name": "科克蘭 兒童羊皮毛絨靴 棕",
+      "price": "$839",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h0d/hf0/508720244883486.jpg"
+    },
+    {
+      "code": "160871",
+      "name": "Mizuno 兒童足球鞋 α ll SELECT Jr IN P1GG256560 紅+黃底",
+      "price": "$1,399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4c/hba/472591560409118.jpg"
+    },
+    {
+      "code": "162210",
+      "name": "母子鱷魚 女童洞洞拖鞋 粉紅",
+      "price": "$379",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h64/h33/505969168711710.jpg"
+    },
+    {
+      "code": "160870",
+      "name": "Mizuno 兒童足球鞋 α ll SELECT Jr P1GB256560 紅+黑",
+      "price": "$1,399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf6/h4a/472591559622686.jpg"
+    },
+    {
+      "code": "162212",
+      "name": "母子鱷魚 女童洞洞拖鞋 水藍",
+      "price": "$379",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h19/h90/505969172643870.jpg"
+    },
+    {
+      "code": "162211",
+      "name": "母子鱷魚 女童洞洞拖鞋 玫紅",
+      "price": "$379",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h45/h01/505969168810014.jpg"
+    },
+    {
+      "code": "160899",
+      "name": "Mizuno 兒童足球鞋 MONARCIDA α lll SELECT Jr P1GB262525 藍+白",
+      "price": "$1,299",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/hed/472952452644894.jpg"
+    },
+    {
+      "code": "160898",
+      "name": "Mizuno 兒童足球鞋 MONARCIDA α lll SELECT Jr P1GB266525 藍+白",
+      "price": "$1,599",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h0f/h86/472591606874142.jpg"
+    },
+    {
+      "code": "160886",
+      "name": "Adidas 大童室內足球鞋 Speedportal Messi.3 IN GZ5143 橘",
+      "price": "$1,189",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4a/h2b/472591605563422.jpg"
+    },
+    {
+      "code": "160885",
+      "name": "Adidas 兒童室內足球鞋 Speedportal Messi.3 IN GZ5141 橘+黑",
+      "price": "$1,189",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2c/hd0/472952448122910.jpg"
+    },
+    {
+      "code": "160884",
+      "name": "Adidas 兒童室內足球鞋 Speedportal 4 IN J GZ2450 黃",
+      "price": "$999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h8f/he2/472952446877726.jpg"
+    },
+    {
+      "code": "160883",
+      "name": "Adidas 兒童室內足球鞋 Predator Accuracy.3 GW7075 橘",
+      "price": "$1,189",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h71/h29/472952443863070.jpg"
+    },
+    {
+      "code": "160872",
+      "name": "Mizuno 兒童足球鞋 MONARCIDA NEO lll SELECT Jr",
+      "price": "$1,299",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h79/hcd/472591595733022.jpg"
+    },
+    {
+      "code": "1864508",
+      "name": "Adidas 兒童休閒鞋",
+      "price": "$247",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h3d/h8e/454001909891102.jpg"
+    },
+    {
+      "code": "2010218",
+      "name": "Skechers 男休閒運動鞋",
+      "price": "$1,649",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h71/h92/526375689027614.jpg"
+    },
+    {
+      "code": "157326",
+      "name": "Teva 女戶外機能涼鞋",
+      "price": "$747",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4a/h85/485750834954270.jpg"
+    },
+    {
+      "code": "2037432",
+      "name": "Reebok 男慢跑鞋",
+      "price": "$1,089",
+      "original_price": "$1,369",
+      "discount": "$280",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h9f/h38/520917120778270.jpg"
+    },
+    {
+      "code": "8528535",
+      "name": "三麗鷗 女毛絨室內拖鞋",
+      "price": "$449",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/hdc/522406201065502.jpg"
+    },
+    {
+      "code": "7771020",
+      "name": "科克蘭 女絨毛拖鞋",
+      "price": "$749",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h24/h29/509996203180062.jpg"
+    },
+    {
+      "code": "164228",
+      "name": "Snoopy 女絨毛室內拖鞋",
+      "price": "$399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hee/h40/536636063252510.jpg"
+    },
+    {
+      "code": "2033959",
+      "name": "Hi-Tec 男越野跑鞋",
+      "price": "$839",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hfd/hff/526375736115230.jpg"
+    },
+    {
+      "code": "157325",
+      "name": "Teva 男戶外機能涼鞋",
+      "price": "$747",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf1/hce/485340756181022.jpg"
+    },
+    {
+      "code": "1763737",
+      "name": "Havaianas 男夾腳拖鞋",
+      "price": "$497",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hfe/h24/503356546875422.jpg"
+    },
+    {
+      "code": "156947",
+      "name": "Palladium 女橘標防水鯊齒鞋",
+      "price": "$2,259",
+      "original_price": "$2,859",
+      "discount": "$600",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h60/ha7/422090925375518.jpg"
+    },
+    {
+      "code": "160661",
+      "name": "New Balance 女W996慢跑鞋",
+      "price": "$2,059",
+      "original_price": "$2,559",
+      "discount": "$500",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h59/h69/523257644580894.jpg"
+    },
+    {
+      "code": "7771757",
+      "name": "科克蘭 女羊皮短靴",
+      "price": "$999",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/hf0/509161307439134.jpg"
+    },
+    {
+      "code": "164239",
+      "name": "貓咪女室內拖鞋 橘",
+      "price": "$319",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h98/h4e/536636066856990.jpg"
+    },
+    {
+      "code": "160660",
+      "name": "New Balance 男U996慢跑鞋",
+      "price": "$2,059",
+      "original_price": "$2,559",
+      "discount": "$500",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb2/h20/523569714036766.jpg"
+    },
+    {
+      "code": "7771737",
+      "name": "科克蘭 中性款毛絨拖鞋",
+      "price": "$747",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc9/hef/509161264676894.jpg"
+    },
+    {
+      "code": "1977628",
+      "name": "Adidas 男慢跑鞋",
+      "price": "$1,259",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd3/hdc/508719890825246.jpg"
+    },
+    {
+      "code": "164232",
+      "name": "貓咪女室內拖鞋 灰",
+      "price": "$319",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h1d/h09/536636063383582.jpg"
+    },
+    {
+      "code": "160689",
+      "name": "Fila 女慢跑鞋",
+      "price": "$1,089",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h9a/h15/540619956584478.jpg"
+    },
+    {
+      "code": "162195",
+      "name": "Snoopy 厚底柔軟拖鞋",
+      "price": "$389",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h06/h87/506668908183582.jpg"
+    },
+    {
+      "code": "160000",
+      "name": "Adidas Ultraboost 5X 男慢跑鞋",
+      "price": "$3,059",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/h66/537814679650334.jpg"
+    },
+    {
+      "code": "154891",
+      "name": "Adidas 女戶外涼鞋",
+      "price": "$447",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf8/ha4/466558443257886.jpg"
+    },
+    {
+      "code": "1719434",
+      "name": "Camper 男Pelotas XLF休閒鞋",
+      "price": "$3,399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h15/h19/277970989383710.jpg"
+    },
+    {
+      "code": "2034065",
+      "name": "Hi-Tec 女越野跑鞋",
+      "price": "$839",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4a/h47/526375739949086.jpg"
+    },
+    {
+      "code": "2006970",
+      "name": "Puma 男慢跑鞋",
+      "price": "$1,629",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h1f/h11/524432104030238.jpg"
+    },
+    {
+      "code": "1846454",
+      "name": "Hunter 女高筒雨靴",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h86/h4e/540254815617054.jpg"
+    },
+    {
+      "code": "162196",
+      "name": "Olaf 厚底柔軟拖鞋",
+      "price": "$389",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/h2c/506668912279582.jpg"
+    },
+    {
+      "code": "158279",
+      "name": "Adidas 女休閒鞋 黑",
+      "price": "$1,259",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h40/h0c/489268207714334.jpg"
+    },
+    {
+      "code": "1977627",
+      "name": "Adidas 女慢跑鞋",
+      "price": "$1,259",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb8/h24/509161196191774.jpg"
+    },
+    {
+      "code": "1846458",
+      "name": "Tory Burch 女芭蕾舞鞋",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h70/h38/537814773301278.jpg"
+    },
+    {
+      "code": "160688",
+      "name": "Fila 男慢跑鞋",
+      "price": "$1,059",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hbe/h23/504930809053214.jpg"
+    },
+    {
+      "code": "156464",
+      "name": "Fila 女慢跑鞋",
+      "price": "$1,059",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h81/he1/487710995808286.jpg"
+    },
+    {
+      "code": "159176",
+      "name": "母子鱷魚 兩穿洞洞鞋 橄欖",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h93/ha8/450418167250974.jpg"
+    },
+    {
+      "code": "1953732",
+      "name": "Steve Madden 女針織拖鞋",
+      "price": "$747",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h00/h5a/488918997696542.jpg"
+    },
+    {
+      "code": "162225",
+      "name": "Snoopy 夾腳拖鞋 卡其",
+      "price": "$389",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/haf/h94/507674616692766.jpg"
+    },
+    {
+      "code": "161000",
+      "name": "Adidas Ultraboost 5X 女慢跑鞋",
+      "price": "$3,059",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h37/h5e/537814721986590.jpg"
+    },
+    {
+      "code": "1846439",
+      "name": "Saucony 男慢跑鞋",
+      "price": "$3,399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/h22/509995923013662.jpg"
+    },
+    {
+      "code": "1846422",
+      "name": "Berkemann Allegra 女休閒鞋",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h6f/h4c/488918755082270.jpg"
+    },
+    {
+      "code": "162224",
+      "name": "Snoopy 夾腳拖鞋 粉藍",
+      "price": "$389",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h08/hdf/507674612236318.jpg"
+    },
+    {
+      "code": "160817",
+      "name": "New Balance DynaSoft Flash 女運動鞋",
+      "price": "$1,599",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h7e/hf2/470130456133662.jpg"
+    },
+    {
+      "code": "160812",
+      "name": "New Balance 500 女復古慢跑鞋 紫",
+      "price": "$1,599",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hff/hc6/472952403296286.jpg"
+    },
+    {
+      "code": "160813",
+      "name": "New Balance DynaSoft Flash 男復古慢跑鞋",
+      "price": "$1,639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hcd/h36/470130443223070.jpg"
+    },
+    {
+      "code": "160811",
+      "name": "New Balance 500 男復古慢跑鞋 藍",
+      "price": "$1,599",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hcc/h65/472952398577694.jpg"
+    },
+    {
+      "code": "159173",
+      "name": "母子鱷魚 兩穿洞洞鞋 黑",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb7/h62/450418163187742.jpg"
+    },
+    {
+      "code": "159162",
+      "name": "母子鱷魚 水陸雙色洞洞鞋 米白",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he7/h89/450418126422046.jpg"
+    },
+    {
+      "code": "159154",
+      "name": "母子鱷魚 水陸雙色洞洞鞋 灰",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h32/hf4/450418122096670.jpg"
+    },
+    {
+      "code": "158283",
+      "name": "Adidas 女休閒鞋 豹紋",
+      "price": "$1,259",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hdd/h45/489268212432926.jpg"
+    },
+    {
+      "code": "1846423",
+      "name": "Berkemann Allegro 男休閒鞋",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he2/hb6/487296845185054.jpg"
+    },
+    {
+      "code": "160864",
+      "name": "Mizuno 男足球鞋 MONARCIDA NEO lll SELECT",
+      "price": "$1,399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2a/hff/472591544418334.jpg"
+    },
+    {
+      "code": "160863",
+      "name": "Mizuno 男足球鞋 MORELIA ll CLUB",
+      "price": "$1,599",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h06/ha0/472591539503134.jpg"
+    },
+    {
+      "code": "160815",
+      "name": "New Balance 410 v5 男慢跑鞋",
+      "price": "$1,639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/h5e/470130451546142.jpg"
+    },
+    {
+      "code": "160814",
+      "name": "New Balance 515 男復古慢跑鞋",
+      "price": "$1,779",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd6/h66/470130447155230.jpg"
+    },
+    {
+      "code": "159181",
+      "name": "母子鱷魚 兩穿洞洞鞋 紫",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hdf/h13/450418168299550.jpg"
+    },
+    {
+      "code": "159175",
+      "name": "母子鱷魚 兩穿洞洞鞋 淺灰",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h66/hc3/450418163712030.jpg"
+    },
+    {
+      "code": "159172",
+      "name": "母子鱷魚 水陸雙色洞洞鞋 淺灰",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h00/hee/483940549034014.jpg"
+    },
+    {
+      "code": "159170",
+      "name": "母子鱷魚 水陸雙色洞洞鞋 綠",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h75/hb5/453636526637086.jpg"
+    },
+    {
+      "code": "159164",
+      "name": "母子鱷魚 水陸雙色洞洞鞋 卡其+黑底",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4a/h6e/450418163449886.jpg"
+    },
+    {
+      "code": "159163",
+      "name": "母子鱷魚 水陸雙色洞洞鞋 黑+白底",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf0/h24/450418126782494.jpg"
+    },
+    {
+      "code": "159161",
+      "name": "母子鱷魚 水陸雙色洞洞鞋 深藍",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h63/h8e/450418126159902.jpg"
+    },
+    {
+      "code": "159159",
+      "name": "母子鱷魚 水陸雙色洞洞鞋 岩綠",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h65/hbc/450418122620958.jpg"
+    },
+    {
+      "code": "155816-B",
+      "name": "SIDAS 3Feet 高足弓薄型鞋墊 2雙組",
+      "price": "$1,745",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc6/hfd/157251848798238.jpg"
+    },
+    {
+      "code": "1344736",
+      "name": "Tory Burch 女涼鞋",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h1f/ha8/501514794008606.jpg"
+    },
+    {
+      "code": "1846457",
+      "name": "Tory Burch 女 Double T Sport 拖鞋",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h78/hfd/537814768844830.jpg"
+    },
+    {
+      "code": "1846435",
+      "name": "Tory Burch 女芭蕾舞鞋",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h9a/hc1/504930945237022.jpg"
+    },
+    {
+      "code": "1846425",
+      "name": "Berkemann Linus 男休閒鞋",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hc0/he6/487296854261790.jpg"
+    },
+    {
+      "code": "1846415",
+      "name": "Berkemann Allexis 女休閒運動鞋",
+      "price": "$5,059",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h6d/h81/468935675707422.jpg"
+    },
+    {
+      "code": "162201",
+      "name": "母子鱷魚 女夾腳拖鞋 藍綠",
+      "price": "$419",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h73/hdf/505969160126494.jpg"
+    },
+    {
+      "code": "162200",
+      "name": "母子鱷魚 女夾腳拖鞋 寶藍",
+      "price": "$419",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h92/hea/505969157046302.jpg"
+    },
+    {
+      "code": "162199",
+      "name": "母子鱷魚 女夾腳拖鞋 深藍",
+      "price": "$419",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/hb1/505969156718622.jpg"
+    },
+    {
+      "code": "162198",
+      "name": "母子鱷魚 女夾腳拖鞋 橘",
+      "price": "$419",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hcd/h59/505969155866654.jpg"
+    },
+    {
+      "code": "160900",
+      "name": "Mizuno 男足球鞋 MONARCIDA NEO lll SELECT AS P1GD252537 白+綠",
+      "price": "$1,299",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hec/h49/471660353093662.jpg"
+    },
+    {
+      "code": "160869",
+      "name": "Mizuno 男足球鞋 MONARCIDA NEO lll P1GA262709 白+黑",
+      "price": "$1,299",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h36/h3f/472591558180894.jpg"
+    },
+    {
+      "code": "160868",
+      "name": "Mizuno 男足球鞋 MONARCIDA NEO lll SELECT P1GA262525 藍+灰",
+      "price": "$1,399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/h54/472591555887134.jpg"
+    },
+    {
+      "code": "160867",
+      "name": "Mizuno 男足球鞋 MORELIA ll CLUB P1GA260825 藍+白",
+      "price": "$1,599",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h08/hfb/472591555919902.jpg"
+    },
+    {
+      "code": "160866",
+      "name": "Mizuno 男足球鞋 α lll SELECT P1GA266525 藍+黃",
+      "price": "$1,899",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hd0/h5c/472591552086046.jpg"
+    },
+    {
+      "code": "160862",
+      "name": "Mizuno 男足球鞋 α ll SELECT P1GA256560 紅+黑",
+      "price": "$1,799",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha5/hd5/472591537995806.jpg"
+    },
+    {
+      "code": "160861",
+      "name": "Mizuno 男足球鞋 MONARCIDA NEO lll SELECT",
+      "price": "$1,399",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h14/h91/471660348702750.jpg"
+    },
+    {
+      "code": "160860",
+      "name": "Mizuno 男足球鞋 MORELIA ll CLUB P1GA251604 銀+金",
+      "price": "$1,599",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2c/hde/471660348178462.jpg"
+    },
+    {
+      "code": "160859",
+      "name": "Mizuno 男足球鞋 α ll SELECT P1GA256504 銀+金",
+      "price": "$1,799",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h26/h22/471660345229342.jpg"
+    },
+    {
+      "code": "159177",
+      "name": "母子鱷魚 兩穿洞洞鞋 卡其",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/he3/h8b/450418167676958.jpg"
+    },
+    {
+      "code": "159174",
+      "name": "母子鱷魚 兩穿洞洞鞋 白",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb4/h1e/450418163777566.jpg"
+    },
+    {
+      "code": "159167",
+      "name": "母子鱷魚 水陸雙色洞洞鞋 黑",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h9d/h97/453636526440478.jpg"
+    },
+    {
+      "code": "159166",
+      "name": "母子鱷魚 水陸雙色洞洞鞋 海軍藍",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hf0/h7c/453636522639390.jpg"
+    },
+    {
+      "code": "159160",
+      "name": "母子鱷魚 水陸雙色洞洞鞋 黃",
+      "price": "$639",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h88/h1c/450418125832222.jpg"
+    },
+    {
+      "code": "158282",
+      "name": "Adidas 女休閒鞋 深藍",
+      "price": "$1,259",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/ha5/hbc/489268212957214.jpg"
+    },
+    {
+      "code": "157419",
+      "name": "Converse 高筒帆布鞋",
+      "price": "$1,979",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hb9/he4/470130399445022.jpg"
+    },
+    {
+      "code": "157365",
+      "name": "FitFlop Lulu 牛皮女拖鞋",
+      "price": "$2,079",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h3b/hf5/455116667355166.jpg"
+    },
+    {
+      "code": "156471",
+      "name": "Puma 男復古休閒鞋",
+      "price": "$1,449",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h30/hf1/487711000330270.jpg"
+    },
+    {
+      "code": "156465",
+      "name": "New Balance 男跑步鞋",
+      "price": "$1,789",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h49/h63/453636513759262.jpg"
+    },
+    {
+      "code": "155783-B",
+      "name": "SIDAS 緩震凝膠薄型鞋墊 2雙組",
+      "price": "$735",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h33/hd5/157251821830174.jpg"
+    },
+    {
+      "code": "7482110",
+      "name": "Skechers 女 Swift Fit 休閒鞋 US 8",
+      "price": "$1,037",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h90/ha9/505689684803614.jpg"
+    },
+    {
+      "code": "1957334",
+      "name": "Puma 女慢跑運動鞋",
+      "price": "$797",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/haf/505689522929694.jpg"
+    },
+    {
+      "code": "155825-B",
+      "name": "SIDAS 3Feet 低足弓薄型鞋墊 2雙組",
+      "price": "$1,745",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hcc/h8c/157251935928350.jpg"
+    },
+    {
+      "code": "155821-B",
+      "name": "SIDAS 3Feet 中足弓薄型鞋墊 2雙組",
+      "price": "$1,745",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h80/hb2/157251921772574.jpg"
+    },
+    {
+      "code": "144435-B",
+      "name": "SIDAS 緩震凝膠記憶鞋墊 2雙組",
+      "price": "$959",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/hb2/157251812458526.jpg"
+    },
+    {
+      "code": "2015334",
+      "name": "Costco 好市多帆布購物袋 2入組",
+      "price": "$289",
+      "original_price": "$349",
+      "discount": "$60",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hce/hbb/488919003758622.jpg"
+    },
     {
       "code": "615812",
       "name": "SWISS MILITARY 24吋行李箱",
@@ -33,6 +1289,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h89/h9c/471216320348190.jpg"
+    },
+    {
+      "code": "2069936",
+      "name": "The North Face 後背包",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h77/h7c/541505001947166.jpg"
     },
     {
       "code": "154848-B",
@@ -67,6 +1331,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd5/haa/368528731144222.jpg"
     },
     {
+      "code": "3823771",
+      "name": "Lole 空氣托特包",
+      "price": "$789",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h1d/h25/526007653007390.jpg"
+    },
+    {
       "code": "154838-B",
       "name": "Arowana 25吋 + 29吋 河馬煞車行李箱 (2.0) 組合",
       "price": "$6,999",
@@ -91,6 +1363,30 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/h5d/368528613670942.jpg"
     },
     {
+      "code": "157384",
+      "name": "Samsonite Ascella 3 旅行袋",
+      "price": "$2,049",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/hcd/ha5/505969053564958.jpg"
+    },
+    {
+      "code": "155156",
+      "name": "MAGEASY 2L 機能隨行包",
+      "price": "$1,199",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h56/h87/378823232159774.jpg"
+    },
+    {
+      "code": "155155",
+      "name": "MAGEASY 2L 機能隨行包",
+      "price": "$1,299",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h31/h6a/378823223771166.jpg"
+    },
+    {
       "code": "154812-B",
       "name": "Arowana 20吋 河馬煞車行李箱 (2.0)",
       "price": "$2,999",
@@ -113,6 +1409,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5d/h5c/522406183796766.jpg"
+    },
+    {
+      "code": "160670",
+      "name": "Roots 後背包",
+      "price": "$949",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h85/h79/488918681026590.jpg"
     },
     {
       "code": "156062-B",
@@ -147,6 +1451,22 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/h2f/344480383729694.jpg"
     },
     {
+      "code": "1846406",
+      "name": "Lacoste 女肩背包",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h38/hb0/491698072518686.jpg"
+    },
+    {
+      "code": "157383",
+      "name": "Samsonite NAIAD 後背包",
+      "price": "$1,849",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h4b/h13/504581523374110.jpg"
+    },
+    {
       "code": "156066-B",
       "name": "Eminent Albert 20吋 + 24吋 PC 鋁合金細框行李箱組",
       "price": "$6,899",
@@ -161,6 +1481,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/h64/34275970154526.jpg"
+    },
+    {
+      "code": "155154",
+      "name": "MAGEASY 2L 機能隨行包 白+黑掛繩",
+      "price": "$1,799",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h33/h2c/378303654363166.jpg"
     },
     {
       "code": "154852-B",
@@ -331,6 +1659,22 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/he5/h23/12295346094110.jpg"
     },
     {
+      "code": "1805676",
+      "name": "Bondstreet Ultimate 多功能後背包",
+      "price": "$1,089",
+      "original_price": "$1,349",
+      "discount": "$260",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h73/hd9/523257896599582.jpg"
+    },
+    {
+      "code": "2049436",
+      "name": "TUMI Search 多功能後背包",
+      "price": "點入確認價格",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h18/ha1/523258125090846.jpg"
+    },
+    {
       "code": "147264",
       "name": "Delsey 30吋 前開式行李箱",
       "price": "$3,999",
@@ -361,102 +1705,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h88/ha8/12295347339294.jpg"
-    },
-    {
-      "code": "2015334",
-      "name": "Costco 好市多帆布購物袋 2入組",
-      "price": "$289",
-      "original_price": "$349",
-      "discount": "$60",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hce/hbb/488919003758622.jpg"
-    },
-    {
-      "code": "2069936",
-      "name": "The North Face 後背包",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h77/h7c/541505001947166.jpg"
-    },
-    {
-      "code": "3823771",
-      "name": "Lole 空氣托特包",
-      "price": "$789",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h1d/h25/526007653007390.jpg"
-    },
-    {
-      "code": "157384",
-      "name": "Samsonite Ascella 3 旅行袋",
-      "price": "$2,049",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hcd/ha5/505969053564958.jpg"
-    },
-    {
-      "code": "155156",
-      "name": "MAGEASY 2L 機能隨行包",
-      "price": "$1,199",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h56/h87/378823232159774.jpg"
-    },
-    {
-      "code": "155155",
-      "name": "MAGEASY 2L 機能隨行包",
-      "price": "$1,299",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h31/h6a/378823223771166.jpg"
-    },
-    {
-      "code": "160670",
-      "name": "Roots 後背包",
-      "price": "$949",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h85/h79/488918681026590.jpg"
-    },
-    {
-      "code": "1846406",
-      "name": "Lacoste 女肩背包",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h38/hb0/491698072518686.jpg"
-    },
-    {
-      "code": "157383",
-      "name": "Samsonite NAIAD 後背包",
-      "price": "$1,849",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4b/h13/504581523374110.jpg"
-    },
-    {
-      "code": "155154",
-      "name": "MAGEASY 2L 機能隨行包 白+黑掛繩",
-      "price": "$1,799",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h33/h2c/378303654363166.jpg"
-    },
-    {
-      "code": "1805676",
-      "name": "Bondstreet Ultimate 多功能後背包",
-      "price": "$1,089",
-      "original_price": "$1,349",
-      "discount": "$260",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h73/hd9/523257896599582.jpg"
-    },
-    {
-      "code": "2049436",
-      "name": "TUMI Search 多功能後背包",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h18/ha1/523258125090846.jpg"
     },
     {
       "code": "1594179",
@@ -1667,14 +2915,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h04/h1a/505689325142046.jpg"
     },
     {
-      "code": "144743",
-      "name": "32 Degrees 兒童保暖衣 2件組",
-      "price": "$349",
-      "original_price": "$449",
-      "discount": "$100",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd8/ha3/519858640257054.jpg"
-    },
-    {
       "code": "1789710",
       "name": "32 Degrees 男羽絨背心",
       "price": "$819",
@@ -1715,14 +2955,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd9/he1/507674940375070.jpg"
     },
     {
-      "code": "2037432",
-      "name": "Reebok 男慢跑鞋",
-      "price": "$1,089",
-      "original_price": "$1,369",
-      "discount": "$280",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h9f/h38/520917120778270.jpg"
-    },
-    {
       "code": "2010523",
       "name": "32 Degrees 男輕量羽絨外套",
       "price": "$1,399",
@@ -1737,14 +2969,6 @@
       "original_price": "$649",
       "discount": "$130",
       "img": "https://www.costco.com.tw/medias/sys_master/images/he1/ha7/505689518538782.jpg"
-    },
-    {
-      "code": "1930280",
-      "name": "Puma 男機能型保暖底層衣褲套組 2件組",
-      "price": "$629",
-      "original_price": "$799",
-      "discount": "$170",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h81/h98/520917100724254.jpg"
     },
     {
       "code": "153823",
@@ -1779,36 +3003,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h03/h38/527372094767134.jpg"
     },
     {
-      "code": "156947",
-      "name": "Palladium 女橘標防水鯊齒鞋",
-      "price": "$2,259",
-      "original_price": "$2,859",
-      "discount": "$600",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h60/ha7/422090925375518.jpg"
-    },
-    {
-      "code": "160661",
-      "name": "New Balance 女W996慢跑鞋",
-      "price": "$2,059",
-      "original_price": "$2,559",
-      "discount": "$500",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h59/h69/523257644580894.jpg"
-    },
-    {
       "code": "163783",
       "name": "AS 男吸濕發熱高領長袖上衣",
       "price": "$769",
       "original_price": "$969",
       "discount": "$200",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h82/hd2/509161158246430.jpg"
-    },
-    {
-      "code": "160660",
-      "name": "New Balance 男U996慢跑鞋",
-      "price": "$2,059",
-      "original_price": "$2,559",
-      "discount": "$500",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb2/h20/523569714036766.jpg"
     },
     {
       "code": "163778",
@@ -1875,14 +3075,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6b/h00/504930973089822.jpg"
     },
     {
-      "code": "2010218",
-      "name": "Skechers 男休閒運動鞋",
-      "price": "$1,649",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h71/h92/526375689027614.jpg"
-    },
-    {
       "code": "8528765",
       "name": "Ikali 女 Disney 卡通人物睡袍",
       "price": "$949",
@@ -1897,14 +3089,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd4/hd4/523569906712606.jpg"
-    },
-    {
-      "code": "4021200",
-      "name": "Miles The Label 兒童刷毛外套",
-      "price": "$347",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb2/ha6/503356618637342.jpg"
     },
     {
       "code": "1601554",
@@ -1923,22 +3107,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h7c/h7d/384281445793822.jpg"
     },
     {
-      "code": "140444",
-      "name": "Pekkle 兒童長褲二件組",
-      "price": "$347",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2e/he1/502596900880414.jpg"
-    },
-    {
-      "code": "157326",
-      "name": "Teva 女戶外機能涼鞋",
-      "price": "$747",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4a/h85/485750834954270.jpg"
-    },
-    {
       "code": "7789780",
       "name": "科克蘭 女休閒直筒長褲",
       "price": "$347",
@@ -1955,44 +3123,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc2/h51/118957155319838.jpg"
     },
     {
-      "code": "1998237",
-      "name": "Trimfit 兒童襪子 12入",
-      "price": "$397",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/h7f/503356560900126.jpg"
-    },
-    {
-      "code": "1815877",
-      "name": "Hurley 兒童刷毛長褲",
-      "price": "$449",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h13/h69/537814764519454.jpg"
-    },
-    {
-      "code": "8529134",
-      "name": "Ikali 女童Elsa洋裝",
-      "price": "$899",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/hc5/523258257145886.jpg"
-    },
-    {
       "code": "1977560",
       "name": "GAP 男麻棉短袖襯衫",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h24/hd6/471660433768478.jpg"
-    },
-    {
-      "code": "2014984",
-      "name": "Timberland 兒童刷毛連帽上衣",
-      "price": "$599",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h1f/hee/520192219873310.jpg"
     },
     {
       "code": "1956448",
@@ -2025,14 +3161,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/he0/449275437514782.jpg"
-    },
-    {
-      "code": "1912123",
-      "name": "32 Degrees 兒童輕量連帽羽絨外套",
-      "price": "$747",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hab/h4e/522406071304222.jpg"
     },
     {
       "code": "1878949",
@@ -2077,34 +3205,10 @@
     {
       "code": "2010452",
       "name": "Tommy Hilfiger 女軟殼外套",
-      "price": "$1,399",
-      "original_price": "$1,749",
-      "discount": "$350",
+      "price": "$1,749",
+      "original_price": null,
+      "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h1a/h7b/492430122516510.jpg"
-    },
-    {
-      "code": "159699",
-      "name": "32 Degrees 兒童羽絨背心",
-      "price": "$597",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hdf/hcc/503356389523486.jpg"
-    },
-    {
-      "code": "136664",
-      "name": "Pekkle 兒童長袖上衣四件組",
-      "price": "$447",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha9/h1a/502596705452062.jpg"
-    },
-    {
-      "code": "8528535",
-      "name": "三麗鷗 女毛絨室內拖鞋",
-      "price": "$449",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/hdc/522406201065502.jpg"
     },
     {
       "code": "7771773",
@@ -2113,14 +3217,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/h87/386411542347806.jpg"
-    },
-    {
-      "code": "7771020",
-      "name": "科克蘭 女絨毛拖鞋",
-      "price": "$749",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h24/h29/509996203180062.jpg"
     },
     {
       "code": "2010505",
@@ -2147,14 +3243,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h50/h35/527372101189662.jpg"
     },
     {
-      "code": "164228",
-      "name": "Snoopy 女絨毛室內拖鞋",
-      "price": "$399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hee/h40/536636063252510.jpg"
-    },
-    {
       "code": "8526954",
       "name": "Skechers 男三合一刷毛外套",
       "price": "$1,649",
@@ -2169,22 +3257,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h45/h93/467458989752350.jpg"
-    },
-    {
-      "code": "2033959",
-      "name": "Hi-Tec 男越野跑鞋",
-      "price": "$839",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hfd/hff/526375736115230.jpg"
-    },
-    {
-      "code": "2015093",
-      "name": "Timberland 兒童刷毛長褲",
-      "price": "$549",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/hbb/520192224395294.jpg"
     },
     {
       "code": "2010503",
@@ -2209,14 +3281,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h32/hbb/505689320259614.jpg"
-    },
-    {
-      "code": "144261",
-      "name": "兒童卡通圖案連帽外套",
-      "price": "$447",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd8/h23/490097825513502.jpg"
     },
     {
       "code": "1218344",
@@ -2267,22 +3331,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5d/h3b/502266178699294.jpg"
     },
     {
-      "code": "160703",
-      "name": "超人力霸王 兒童短袖上衣",
-      "price": "$147",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha4/h2b/484306923814942.jpg"
-    },
-    {
-      "code": "157325",
-      "name": "Teva 男戶外機能涼鞋",
-      "price": "$747",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf1/hce/485340756181022.jpg"
-    },
-    {
       "code": "153825",
       "name": "郡是 裏起毛男圓領發熱衣",
       "price": "$799",
@@ -2313,22 +3361,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h6a/h26/540620103188510.jpg"
-    },
-    {
-      "code": "37674-B",
-      "name": "女童卡通圖案純棉內褲 6件入",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc7/hbf/224741956419614.jpg"
-    },
-    {
-      "code": "1763737",
-      "name": "Havaianas 男夾腳拖鞋",
-      "price": "$497",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hfe/h24/503356546875422.jpg"
     },
     {
       "code": "144252",
@@ -2371,36 +3403,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc2/hab/467458991456286.jpg"
     },
     {
-      "code": "159501",
-      "name": "Weatherproof Vintage 兒童運動褲 2入",
-      "price": "$347",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h12/h1b/503356315205662.jpg"
-    },
-    {
       "code": "1419419",
       "name": "Under Armour 男運動短袖上衣",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h63/hce/540619758075934.jpg"
-    },
-    {
-      "code": "1024477",
-      "name": "卡通兒童刷毛連帽上衣",
-      "price": "$499",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h87/hbd/537814475538462.jpg"
-    },
-    {
-      "code": "7771757",
-      "name": "科克蘭 女羊皮短靴",
-      "price": "$999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/hf0/509161307439134.jpg"
     },
     {
       "code": "1763776",
@@ -2419,28 +3427,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfc/h63/537814756065310.jpg"
     },
     {
-      "code": "164239",
-      "name": "貓咪女室內拖鞋 橘",
-      "price": "$319",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h98/h4e/536636066856990.jpg"
-    },
-    {
       "code": "8524374",
       "name": "Brush Finch 男 Polartec 刷毛外套",
       "price": "$1,149",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/h07/413801564078110.jpg"
-    },
-    {
-      "code": "7771737",
-      "name": "科克蘭 中性款毛絨拖鞋",
-      "price": "$747",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc9/hef/509161264676894.jpg"
     },
     {
       "code": "154416",
@@ -2475,22 +3467,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h60/hf7/467458994733086.jpg"
     },
     {
-      "code": "247719",
-      "name": "LILI 女童紗裙3件組",
-      "price": "$397",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha8/h2e/502597269389342.jpg"
-    },
-    {
-      "code": "1977628",
-      "name": "Adidas 男慢跑鞋",
-      "price": "$1,259",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd3/hdc/508719890825246.jpg"
-    },
-    {
       "code": "1846550",
       "name": "ellesse 男短袖上衣",
       "price": "點入確認價格",
@@ -2505,14 +3481,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h05/h17/502266072793118.jpg"
-    },
-    {
-      "code": "164232",
-      "name": "貓咪女室內拖鞋 灰",
-      "price": "$319",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h1d/h09/536636063383582.jpg"
     },
     {
       "code": "155745",
@@ -2627,14 +3595,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h35/523257889390622.jpg"
     },
     {
-      "code": "160689",
-      "name": "Fila 女慢跑鞋",
-      "price": "$1,089",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h9a/h15/540619956584478.jpg"
-    },
-    {
       "code": "155810-B",
       "name": "F-SEASONS 50吋 自動折傘",
       "price": "$469",
@@ -2715,36 +3675,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h8d/h0a/522083973431326.jpg"
     },
     {
-      "code": "2009562",
-      "name": "Gerry 大童軟殼外套",
-      "price": "$749",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h5f/h82/526007516561438.jpg"
-    },
-    {
       "code": "1846555",
       "name": "The North Face Evolution Simple Dome 男短袖上衣",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hed/hea/520917030993950.jpg"
-    },
-    {
-      "code": "162195",
-      "name": "Snoopy 厚底柔軟拖鞋",
-      "price": "$389",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h06/h87/506668908183582.jpg"
-    },
-    {
-      "code": "160000",
-      "name": "Adidas Ultraboost 5X 男慢跑鞋",
-      "price": "$3,059",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/h66/537814679650334.jpg"
     },
     {
       "code": "158492",
@@ -2755,28 +3691,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc2/hc2/508494994079774.jpg"
     },
     {
-      "code": "154891",
-      "name": "Adidas 女戶外涼鞋",
-      "price": "$447",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf8/ha4/466558443257886.jpg"
-    },
-    {
       "code": "150550",
       "name": "AS 神極衣 女長袖刷毛保暖內衣",
       "price": "$799",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf3/hf8/332442424016926.jpg"
-    },
-    {
-      "code": "139556",
-      "name": "Licensed 卡通授權兒童長袖刷毛上衣 附小包",
-      "price": "$549",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha3/h18/523257389776926.jpg"
     },
     {
       "code": "137416",
@@ -2833,14 +3753,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hcc/h28/524873066512414.jpg"
-    },
-    {
-      "code": "2010509",
-      "name": "Pekkle 兒童長袖套組兩件組",
-      "price": "$347",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h6f/haa/489268562984990.jpg"
     },
     {
       "code": "2010504",
@@ -2915,14 +3827,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h7b/h6a/506669019856926.jpg"
     },
     {
-      "code": "37670-B",
-      "name": "男童卡通圖案純棉內褲 6 件入",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h76/h91/224741936037918.jpg"
-    },
-    {
       "code": "2010516",
       "name": "Tommy Hilfiger 男圓領毛衣",
       "price": "$999",
@@ -2937,14 +3841,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hee/h63/541504980647966.jpg"
-    },
-    {
-      "code": "1719434",
-      "name": "Camper 男Pelotas XLF休閒鞋",
-      "price": "$3,399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h15/h19/277970989383710.jpg"
     },
     {
       "code": "155207-B",
@@ -2969,14 +3865,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h7d/hc9/432046415675422.jpg"
-    },
-    {
-      "code": "7771523",
-      "name": "科克蘭 兒童睡衣4件組",
-      "price": "$499",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/hd0/508720232661022.jpg"
     },
     {
       "code": "602491",
@@ -3083,14 +3971,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc6/hc6/524432120479774.jpg"
     },
     {
-      "code": "2034065",
-      "name": "Hi-Tec 女越野跑鞋",
-      "price": "$839",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4a/h47/526375739949086.jpg"
-    },
-    {
       "code": "2010525",
       "name": "Calvin Klein 男五口袋長褲",
       "price": "$1,149",
@@ -3107,14 +3987,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h29/ha5/486580384399390.jpg"
     },
     {
-      "code": "2006970",
-      "name": "Puma 男慢跑鞋",
-      "price": "$1,629",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h1f/h11/524432104030238.jpg"
-    },
-    {
       "code": "2005167",
       "name": "Puma 女束口長褲",
       "price": "$649",
@@ -3123,28 +3995,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha6/h27/502597214928926.jpg"
     },
     {
-      "code": "1846454",
-      "name": "Hunter 女高筒雨靴",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h86/h4e/540254815617054.jpg"
-    },
-    {
       "code": "1763688",
       "name": "Nike Team Club 女連帽上衣",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf0/h87/506668947177502.jpg"
-    },
-    {
-      "code": "162196",
-      "name": "Olaf 厚底柔軟拖鞋",
-      "price": "$389",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h3c/h2c/506668912279582.jpg"
     },
     {
       "code": "162190",
@@ -3161,14 +4017,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h68/h73/503697351180318.jpg"
-    },
-    {
-      "code": "158279",
-      "name": "Adidas 女休閒鞋 黑",
-      "price": "$1,259",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h40/h0c/489268207714334.jpg"
     },
     {
       "code": "155147-B",
@@ -3251,28 +4099,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h8b/h37/492430078672926.jpg"
     },
     {
-      "code": "1977627",
-      "name": "Adidas 女慢跑鞋",
-      "price": "$1,259",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb8/h24/509161196191774.jpg"
-    },
-    {
       "code": "1846568",
       "name": "Dickies 男厚磅長袖上衣",
       "price": "$699",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc4/hcb/504930952052766.jpg"
-    },
-    {
-      "code": "1846458",
-      "name": "Tory Burch 女芭蕾舞鞋",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h70/h38/537814773301278.jpg"
     },
     {
       "code": "1844965",
@@ -3289,14 +4121,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha1/h8a/503697447649310.jpg"
-    },
-    {
-      "code": "160688",
-      "name": "Fila 男慢跑鞋",
-      "price": "$1,059",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hbe/h23/504930809053214.jpg"
     },
     {
       "code": "159503",
@@ -3369,22 +4193,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h5d/h42/509994866999326.jpg"
-    },
-    {
-      "code": "8528587",
-      "name": "Ikali 兒童長袖刷毛睡衣套組",
-      "price": "$749",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h1c/ha0/526007845486622.jpg"
-    },
-    {
-      "code": "8523774",
-      "name": "Jurassic World 兒童軟殼外套",
-      "price": "$597",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h31/h77/419358486069278.jpg"
     },
     {
       "code": "7771939",
@@ -3467,14 +4275,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf9/h63/503697446928414.jpg"
     },
     {
-      "code": "1614511",
-      "name": "Gerry 兒童 鋪棉外套",
-      "price": "$649",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha3/h2c/522405970149406.jpg"
-    },
-    {
       "code": "160561",
       "name": "Gunze 輕柔無鋼圈內衣",
       "price": "$729",
@@ -3483,36 +4283,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/he0/hdb/470130425462814.jpg"
     },
     {
-      "code": "160429",
-      "name": "Fila 兒童運動長袖套裝 2件組",
-      "price": "$749",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha7/h59/520916813742110.jpg"
-    },
-    {
       "code": "159027",
       "name": "Tommy Hilfiger 女長袖上衣",
       "price": "$1,049",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h65/hb3/526375453818910.jpg"
-    },
-    {
-      "code": "156492",
-      "name": "Champion 女童運動鞋",
-      "price": "$859",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hbd/h43/472952385208350.jpg"
-    },
-    {
-      "code": "156464",
-      "name": "Fila 女慢跑鞋",
-      "price": "$1,059",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h81/he1/487710995808286.jpg"
     },
     {
       "code": "154417",
@@ -3763,14 +4539,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfb/h95/507674578190366.jpg"
     },
     {
-      "code": "159176",
-      "name": "母子鱷魚 兩穿洞洞鞋 橄欖",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h93/ha8/450418167250974.jpg"
-    },
-    {
       "code": "158800",
       "name": "Jezebel 女匹馬棉內褲五入組 S",
       "price": "$569",
@@ -3793,14 +4561,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h85/h25/470130391187486.jpg"
-    },
-    {
-      "code": "155446",
-      "name": "郡是 男童衛生衣 2入組",
-      "price": "$499",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h58/h8b/378823260995614.jpg"
     },
     {
       "code": "154415",
@@ -3867,14 +4627,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc7/h48/486580536115230.jpg"
     },
     {
-      "code": "7771763",
-      "name": "科克蘭 兒童羊皮毛絨靴 棕",
-      "price": "$839",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h0d/hf0/508720244883486.jpg"
-    },
-    {
       "code": "7771740",
       "name": "科克蘭 女圓領長袖上衣",
       "price": "$335",
@@ -3897,14 +4649,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hef/h5f/488919044292638.jpg"
-    },
-    {
-      "code": "2060447",
-      "name": "KPOP Demon Hunter 兒童上衣外套套組",
-      "price": "$689",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h53/h4a/527372130680862.jpg"
     },
     {
       "code": "2039400",
@@ -3947,14 +4691,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfc/h36/492571171422238.jpg"
     },
     {
-      "code": "1953732",
-      "name": "Steve Madden 女針織拖鞋",
-      "price": "$747",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h00/h5a/488918997696542.jpg"
-    },
-    {
       "code": "1846597",
       "name": "Canada Goose 男Lawrence系列羽絨外套",
       "price": "點入確認價格",
@@ -3985,30 +4721,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h1d/h0e/540620009209886.jpg"
-    },
-    {
-      "code": "162225",
-      "name": "Snoopy 夾腳拖鞋 卡其",
-      "price": "$389",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/haf/h94/507674616692766.jpg"
-    },
-    {
-      "code": "161000",
-      "name": "Adidas Ultraboost 5X 女慢跑鞋",
-      "price": "$3,059",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h37/h5e/537814721986590.jpg"
-    },
-    {
-      "code": "160871",
-      "name": "Mizuno 兒童足球鞋 α ll SELECT Jr IN P1GG256560 紅+黃底",
-      "price": "$1,399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4c/hba/472591560409118.jpg"
     },
     {
       "code": "160641",
@@ -4081,14 +4793,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd6/he0/378822894551070.jpg"
-    },
-    {
-      "code": "1526722",
-      "name": "Pekkle 嬰兒秋冬服飾四件套組",
-      "price": "$539",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf7/h54/381454818213918.jpg"
     },
     {
       "code": "138977",
@@ -4171,14 +4875,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3b/ha6/503356558540830.jpg"
     },
     {
-      "code": "1846439",
-      "name": "Saucony 男慢跑鞋",
-      "price": "$3,399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd1/h22/509995923013662.jpg"
-    },
-    {
       "code": "1846438",
       "name": "MAMMUT 女輕量連帽外套",
       "price": "點入確認價格",
@@ -4193,14 +4889,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf5/hec/523257903710238.jpg"
-    },
-    {
-      "code": "1846422",
-      "name": "Berkemann Allegra 女休閒鞋",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h6f/h4c/488918755082270.jpg"
     },
     {
       "code": "1763838",
@@ -4227,36 +4915,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hae/h6f/504582769213470.jpg"
     },
     {
-      "code": "162224",
-      "name": "Snoopy 夾腳拖鞋 粉藍",
-      "price": "$389",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h08/hdf/507674612236318.jpg"
-    },
-    {
       "code": "160962",
       "name": "Herschel 男長袖上衣",
       "price": "$739",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h8b/h2e/527371838586910.jpg"
-    },
-    {
-      "code": "160817",
-      "name": "New Balance DynaSoft Flash 女運動鞋",
-      "price": "$1,599",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h7e/hf2/470130456133662.jpg"
-    },
-    {
-      "code": "160812",
-      "name": "New Balance 500 女復古慢跑鞋 紫",
-      "price": "$1,599",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hff/hc6/472952403296286.jpg"
     },
     {
       "code": "160684",
@@ -4347,14 +5011,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hec/h9a/329850429603870.jpg"
     },
     {
-      "code": "149509",
-      "name": "女童卡通圖案長袖居家組 12",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/hbb/526007361142814.jpg"
-    },
-    {
       "code": "144436",
       "name": "郡是 男純棉平口褲 2入",
       "price": "$699",
@@ -4427,14 +5083,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2e/h47/492430272004126.jpg"
     },
     {
-      "code": "4091717",
-      "name": "Scotch & Soda 兒童刷毛長袖上衣",
-      "price": "$519",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h38/h02/522084023959582.jpg"
-    },
-    {
       "code": "2376000",
       "name": "Calvin Klein 男內褲 4入組 S",
       "price": "點入確認價格",
@@ -4499,14 +5147,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/had/h9e/489268504395806.jpg"
     },
     {
-      "code": "1848606",
-      "name": "Puma 兒童中筒襪 10入組",
-      "price": "$449",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc0/h05/438876256534558.jpg"
-    },
-    {
       "code": "1846428",
       "name": "Columbia 女風衣外套",
       "price": "點入確認價格",
@@ -4531,14 +5171,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/had/h88/503697422745630.jpg"
     },
     {
-      "code": "162210",
-      "name": "母子鱷魚 女童洞洞拖鞋 粉紅",
-      "price": "$379",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h64/h33/505969168711710.jpg"
-    },
-    {
       "code": "162208",
       "name": "母子鱷魚 中性厚底拖鞋 白",
       "price": "$459",
@@ -4553,22 +5185,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hae/h42/470130469601310.jpg"
-    },
-    {
-      "code": "160813",
-      "name": "New Balance DynaSoft Flash 男復古慢跑鞋",
-      "price": "$1,639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hcd/h36/470130443223070.jpg"
-    },
-    {
-      "code": "160811",
-      "name": "New Balance 500 男復古慢跑鞋 藍",
-      "price": "$1,599",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hcc/h65/472952398577694.jpg"
     },
     {
       "code": "160677",
@@ -4595,30 +5211,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hfc/hbb/484306823708702.jpg"
     },
     {
-      "code": "159173",
-      "name": "母子鱷魚 兩穿洞洞鞋 黑",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb7/h62/450418163187742.jpg"
-    },
-    {
-      "code": "159162",
-      "name": "母子鱷魚 水陸雙色洞洞鞋 米白",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he7/h89/450418126422046.jpg"
-    },
-    {
-      "code": "159154",
-      "name": "母子鱷魚 水陸雙色洞洞鞋 灰",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h32/hf4/450418122096670.jpg"
-    },
-    {
       "code": "158907",
       "name": "AS 男圓領發熱衣",
       "price": "$899",
@@ -4633,14 +5225,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3f/h12/420739681615902.jpg"
-    },
-    {
-      "code": "158283",
-      "name": "Adidas 女休閒鞋 豹紋",
-      "price": "$1,259",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hdd/h45/489268212432926.jpg"
     },
     {
       "code": "158213",
@@ -4667,14 +5251,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h60/h47/468568604147742.jpg"
     },
     {
-      "code": "157456",
-      "name": "Sunday Afternoons 兒童抗UV遮陽帽",
-      "price": "$197",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hdf/h48/450045195681822.jpg"
-    },
-    {
       "code": "157380",
       "name": "F-SEASONS 降溫省力晴雨傘兩入組 43吋+46吋",
       "price": "$889",
@@ -4697,14 +5273,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd0/h02/228120233902110.jpg"
-    },
-    {
-      "code": "155450",
-      "name": "郡是 女童衛生衣 2入組",
-      "price": "$499",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h17/h4d/378823262175262.jpg"
     },
     {
       "code": "155157-B",
@@ -4737,30 +5305,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/he7/he1/329850499661854.jpg"
-    },
-    {
-      "code": "149504",
-      "name": "男童卡通圖案長袖居家組 12",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h8a/526007355637790.jpg"
-    },
-    {
-      "code": "149503",
-      "name": "男童卡通圖案長袖居家組 10",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h8a/526007355637790.jpg"
-    },
-    {
-      "code": "149500",
-      "name": "男童卡通圖案長袖居家組 4",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h8a/526007355637790.jpg"
     },
     {
       "code": "146686",
@@ -4939,28 +5483,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb3/he3/507674950533150.jpg"
     },
     {
-      "code": "1846423",
-      "name": "Berkemann Allegro 男休閒鞋",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he2/hb6/487296845185054.jpg"
-    },
-    {
       "code": "1846419",
       "name": "AG Jeans 女牛仔高腰寬褲 藍",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd7/h01/502597121474590.jpg"
-    },
-    {
-      "code": "1733674",
-      "name": "兒童長袖上衣三件組",
-      "price": "$397",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h45/h58/379898268876830.jpg"
     },
     {
       "code": "163669",
@@ -4993,46 +5521,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2c/h9e/472952452972574.jpg"
-    },
-    {
-      "code": "160870",
-      "name": "Mizuno 兒童足球鞋 α ll SELECT Jr P1GB256560 紅+黑",
-      "price": "$1,399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf6/h4a/472591559622686.jpg"
-    },
-    {
-      "code": "160864",
-      "name": "Mizuno 男足球鞋 MONARCIDA NEO lll SELECT",
-      "price": "$1,399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2a/hff/472591544418334.jpg"
-    },
-    {
-      "code": "160863",
-      "name": "Mizuno 男足球鞋 MORELIA ll CLUB",
-      "price": "$1,599",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h06/ha0/472591539503134.jpg"
-    },
-    {
-      "code": "160815",
-      "name": "New Balance 410 v5 男慢跑鞋",
-      "price": "$1,639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/h5e/470130451546142.jpg"
-    },
-    {
-      "code": "160814",
-      "name": "New Balance 515 男復古慢跑鞋",
-      "price": "$1,779",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd6/h66/470130447155230.jpg"
     },
     {
       "code": "160679",
@@ -5123,70 +5611,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h7a/hfe/439234020737054.jpg"
     },
     {
-      "code": "159181",
-      "name": "母子鱷魚 兩穿洞洞鞋 紫",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hdf/h13/450418168299550.jpg"
-    },
-    {
-      "code": "159175",
-      "name": "母子鱷魚 兩穿洞洞鞋 淺灰",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h66/hc3/450418163712030.jpg"
-    },
-    {
-      "code": "159172",
-      "name": "母子鱷魚 水陸雙色洞洞鞋 淺灰",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h00/hee/483940549034014.jpg"
-    },
-    {
-      "code": "159170",
-      "name": "母子鱷魚 水陸雙色洞洞鞋 綠",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h75/hb5/453636526637086.jpg"
-    },
-    {
-      "code": "159164",
-      "name": "母子鱷魚 水陸雙色洞洞鞋 卡其+黑底",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4a/h6e/450418163449886.jpg"
-    },
-    {
-      "code": "159163",
-      "name": "母子鱷魚 水陸雙色洞洞鞋 黑+白底",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf0/h24/450418126782494.jpg"
-    },
-    {
-      "code": "159161",
-      "name": "母子鱷魚 水陸雙色洞洞鞋 深藍",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h63/h8e/450418126159902.jpg"
-    },
-    {
-      "code": "159159",
-      "name": "母子鱷魚 水陸雙色洞洞鞋 岩綠",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h65/hbc/450418122620958.jpg"
-    },
-    {
       "code": "158909",
       "name": "三和 男羊毛內衣褲組-日本製",
       "price": "$1,239",
@@ -5233,14 +5657,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/h91/228120215617566.jpg"
-    },
-    {
-      "code": "155816-B",
-      "name": "SIDAS 3Feet 高足弓薄型鞋墊 2雙組",
-      "price": "$1,745",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc6/hfd/157251848798238.jpg"
     },
     {
       "code": "155748",
@@ -5291,14 +5707,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd6/h7f/350052635967518.jpg"
     },
     {
-      "code": "152419",
-      "name": "郡是 純棉女童背心 2-Pack",
-      "price": "$349",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h66/h6b/344480201015326.jpg"
-    },
-    {
       "code": "150552",
       "name": "AS 肌膚之心 女長袖保暖內衣",
       "price": "$669",
@@ -5321,22 +5729,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h85/h5c/329850428096542.jpg"
-    },
-    {
-      "code": "149508",
-      "name": "女童卡通圖案長袖居家組 10",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/hbb/526007361142814.jpg"
-    },
-    {
-      "code": "149502",
-      "name": "男童卡通圖案長袖居家組 8",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h8a/526007355637790.jpg"
     },
     {
       "code": "1460414",
@@ -5369,14 +5761,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf3/h05/119403442339870.jpg"
-    },
-    {
-      "code": "1344736",
-      "name": "Tory Burch 女涼鞋",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h1f/ha8/501514794008606.jpg"
     },
     {
       "code": "133635",
@@ -5579,28 +5963,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha1/hd2/542771815481374.jpg"
     },
     {
-      "code": "1846457",
-      "name": "Tory Burch 女 Double T Sport 拖鞋",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h78/hfd/537814768844830.jpg"
-    },
-    {
       "code": "1846437",
       "name": "MAMMUT 女連帽健行外套",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h0e/h29/524041777381406.jpg"
-    },
-    {
-      "code": "1846435",
-      "name": "Tory Burch 女芭蕾舞鞋",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h9a/hc1/504930945237022.jpg"
     },
     {
       "code": "1846432",
@@ -5611,28 +5979,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h8b/h80/504930964832286.jpg"
     },
     {
-      "code": "1846425",
-      "name": "Berkemann Linus 男休閒鞋",
-      "price": "點入確認價格",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc0/he6/487296854261790.jpg"
-    },
-    {
       "code": "1846418",
       "name": "AG Jeans 女中腰牛仔褲 藍",
       "price": "點入確認價格",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h49/h40/502597121277982.jpg"
-    },
-    {
-      "code": "1846415",
-      "name": "Berkemann Allexis 女休閒運動鞋",
-      "price": "$5,059",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h6d/h81/468935675707422.jpg"
     },
     {
       "code": "163715",
@@ -5691,22 +6043,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf5/h2f/536636048769054.jpg"
     },
     {
-      "code": "162212",
-      "name": "母子鱷魚 女童洞洞拖鞋 水藍",
-      "price": "$379",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h19/h90/505969172643870.jpg"
-    },
-    {
-      "code": "162211",
-      "name": "母子鱷魚 女童洞洞拖鞋 玫紅",
-      "price": "$379",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h45/h01/505969168810014.jpg"
-    },
-    {
       "code": "162209",
       "name": "母子鱷魚 中性厚底拖鞋 黃",
       "price": "$459",
@@ -5755,38 +6091,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hbb/h4d/505969160257566.jpg"
     },
     {
-      "code": "162201",
-      "name": "母子鱷魚 女夾腳拖鞋 藍綠",
-      "price": "$419",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h73/hdf/505969160126494.jpg"
-    },
-    {
-      "code": "162200",
-      "name": "母子鱷魚 女夾腳拖鞋 寶藍",
-      "price": "$419",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h92/hea/505969157046302.jpg"
-    },
-    {
-      "code": "162199",
-      "name": "母子鱷魚 女夾腳拖鞋 深藍",
-      "price": "$419",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/hb1/505969156718622.jpg"
-    },
-    {
-      "code": "162198",
-      "name": "母子鱷魚 女夾腳拖鞋 橘",
-      "price": "$419",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hcd/h59/505969155866654.jpg"
-    },
-    {
       "code": "162193",
       "name": "MORINO 摩力諾涼感中筒襪 6入",
       "price": "$459",
@@ -5817,134 +6121,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h07/hcb/472952455987230.jpg"
-    },
-    {
-      "code": "160900",
-      "name": "Mizuno 男足球鞋 MONARCIDA NEO lll SELECT AS P1GD252537 白+綠",
-      "price": "$1,299",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hec/h49/471660353093662.jpg"
-    },
-    {
-      "code": "160899",
-      "name": "Mizuno 兒童足球鞋 MONARCIDA α lll SELECT Jr P1GB262525 藍+白",
-      "price": "$1,299",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hc1/hed/472952452644894.jpg"
-    },
-    {
-      "code": "160898",
-      "name": "Mizuno 兒童足球鞋 MONARCIDA α lll SELECT Jr P1GB266525 藍+白",
-      "price": "$1,599",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h0f/h86/472591606874142.jpg"
-    },
-    {
-      "code": "160886",
-      "name": "Adidas 大童室內足球鞋 Speedportal Messi.3 IN GZ5143 橘",
-      "price": "$1,189",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h4a/h2b/472591605563422.jpg"
-    },
-    {
-      "code": "160885",
-      "name": "Adidas 兒童室內足球鞋 Speedportal Messi.3 IN GZ5141 橘+黑",
-      "price": "$1,189",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2c/hd0/472952448122910.jpg"
-    },
-    {
-      "code": "160884",
-      "name": "Adidas 兒童室內足球鞋 Speedportal 4 IN J GZ2450 黃",
-      "price": "$999",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h8f/he2/472952446877726.jpg"
-    },
-    {
-      "code": "160883",
-      "name": "Adidas 兒童室內足球鞋 Predator Accuracy.3 GW7075 橘",
-      "price": "$1,189",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h71/h29/472952443863070.jpg"
-    },
-    {
-      "code": "160872",
-      "name": "Mizuno 兒童足球鞋 MONARCIDA NEO lll SELECT Jr",
-      "price": "$1,299",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h79/hcd/472591595733022.jpg"
-    },
-    {
-      "code": "160869",
-      "name": "Mizuno 男足球鞋 MONARCIDA NEO lll P1GA262709 白+黑",
-      "price": "$1,299",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h36/h3f/472591558180894.jpg"
-    },
-    {
-      "code": "160868",
-      "name": "Mizuno 男足球鞋 MONARCIDA NEO lll SELECT P1GA262525 藍+灰",
-      "price": "$1,399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb0/h54/472591555887134.jpg"
-    },
-    {
-      "code": "160867",
-      "name": "Mizuno 男足球鞋 MORELIA ll CLUB P1GA260825 藍+白",
-      "price": "$1,599",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h08/hfb/472591555919902.jpg"
-    },
-    {
-      "code": "160866",
-      "name": "Mizuno 男足球鞋 α lll SELECT P1GA266525 藍+黃",
-      "price": "$1,899",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hd0/h5c/472591552086046.jpg"
-    },
-    {
-      "code": "160862",
-      "name": "Mizuno 男足球鞋 α ll SELECT P1GA256560 紅+黑",
-      "price": "$1,799",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha5/hd5/472591537995806.jpg"
-    },
-    {
-      "code": "160861",
-      "name": "Mizuno 男足球鞋 MONARCIDA NEO lll SELECT",
-      "price": "$1,399",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h14/h91/471660348702750.jpg"
-    },
-    {
-      "code": "160860",
-      "name": "Mizuno 男足球鞋 MORELIA ll CLUB P1GA251604 銀+金",
-      "price": "$1,599",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2c/hde/471660348178462.jpg"
-    },
-    {
-      "code": "160859",
-      "name": "Mizuno 男足球鞋 α ll SELECT P1GA256504 銀+金",
-      "price": "$1,799",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h26/h22/471660345229342.jpg"
     },
     {
       "code": "160683",
@@ -6027,60 +6203,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h75/hc4/524872818327582.jpg"
     },
     {
-      "code": "159177",
-      "name": "母子鱷魚 兩穿洞洞鞋 卡其",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he3/h8b/450418167676958.jpg"
-    },
-    {
-      "code": "159174",
-      "name": "母子鱷魚 兩穿洞洞鞋 白",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb4/h1e/450418163777566.jpg"
-    },
-    {
-      "code": "159167",
-      "name": "母子鱷魚 水陸雙色洞洞鞋 黑",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h9d/h97/453636526440478.jpg"
-    },
-    {
-      "code": "159166",
-      "name": "母子鱷魚 水陸雙色洞洞鞋 海軍藍",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hf0/h7c/453636522639390.jpg"
-    },
-    {
-      "code": "159160",
-      "name": "母子鱷魚 水陸雙色洞洞鞋 黃",
-      "price": "$639",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h88/h1c/450418125832222.jpg"
-    },
-    {
       "code": "158490",
       "name": "Scotch & Soda 女錐形牛仔褲",
       "price": "$889",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hf6/h70/507674572914718.jpg"
-    },
-    {
-      "code": "158282",
-      "name": "Adidas 女休閒鞋 深藍",
-      "price": "$1,259",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/ha5/hbc/489268212957214.jpg"
     },
     {
       "code": "158214",
@@ -6099,28 +6227,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc0/hd5/468568609128478.jpg"
     },
     {
-      "code": "157419",
-      "name": "Converse 高筒帆布鞋",
-      "price": "$1,979",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hb9/he4/470130399445022.jpg"
-    },
-    {
       "code": "157378",
       "name": "F.SEASONS 60吋遮光碳纖自動直傘",
       "price": "$979",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h69/hf7/509994880368670.jpg"
-    },
-    {
-      "code": "157365",
-      "name": "FitFlop Lulu 牛皮女拖鞋",
-      "price": "$2,079",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h3b/hf5/455116667355166.jpg"
     },
     {
       "code": "157339",
@@ -6153,30 +6265,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hd6/hbe/502266064207902.jpg"
-    },
-    {
-      "code": "156471",
-      "name": "Puma 男復古休閒鞋",
-      "price": "$1,449",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h30/hf1/487711000330270.jpg"
-    },
-    {
-      "code": "156465",
-      "name": "New Balance 男跑步鞋",
-      "price": "$1,789",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h49/h63/453636513759262.jpg"
-    },
-    {
-      "code": "155783-B",
-      "name": "SIDAS 緩震凝膠薄型鞋墊 2雙組",
-      "price": "$735",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h33/hd5/157251821830174.jpg"
     },
     {
       "code": "155727",
@@ -6251,14 +6339,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h78/h5b/350052607885342.jpg"
     },
     {
-      "code": "152422",
-      "name": "郡是 純棉男童背心 2-Pack",
-      "price": "$349",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h97/h8d/344480200884254.jpg"
-    },
-    {
       "code": "151594",
       "name": "AS 男柔棉網眼背心",
       "price": "$485",
@@ -6281,38 +6361,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h8a/hbc/298052377051166.jpg"
-    },
-    {
-      "code": "149507",
-      "name": "女童卡通圖案長袖居家組 8",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/hbb/526007361142814.jpg"
-    },
-    {
-      "code": "149506",
-      "name": "女童卡通圖案長袖居家組 6",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/hbb/526007361142814.jpg"
-    },
-    {
-      "code": "149505",
-      "name": "女童卡通圖案長袖居家組 4",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/he8/hbb/526007361142814.jpg"
-    },
-    {
-      "code": "149501",
-      "name": "男童卡通圖案長袖居家組 6",
-      "price": "$385",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h23/h8a/526007355637790.jpg"
     },
     {
       "code": "140674",
@@ -6363,20 +6411,20 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h69/h6e/117962325000222.jpg"
     },
     {
-      "code": "1162400",
-      "name": "Lole 兒童 Primaloft 填充外套",
-      "price": "$1,049",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h42/h6b/507674356449310.jpg"
-    },
-    {
       "code": "115703",
       "name": "郡是刷毛女緊身褲",
       "price": "$849",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h4f/hb3/378822832422942.jpg"
+    },
+    {
+      "code": "1930280",
+      "name": "Puma 男機能型保暖底層衣褲套組 2件組",
+      "price": "$629",
+      "original_price": "$799",
+      "discount": "$170",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h81/h98/520917100724254.jpg"
     },
     {
       "code": "8524663",
@@ -6387,14 +6435,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h98/h9c/506669032636446.jpg"
     },
     {
-      "code": "1864508",
-      "name": "Adidas 兒童休閒鞋",
-      "price": "$247",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h3d/h8e/454001909891102.jpg"
-    },
-    {
       "code": "159690",
       "name": "Weatherproof Vintage 女燈芯絨背心",
       "price": "$467",
@@ -6403,28 +6443,12 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h3a/h05/505689172639774.jpg"
     },
     {
-      "code": "7482110",
-      "name": "Skechers 女 Swift Fit 休閒鞋 US 8",
-      "price": "$1,037",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h90/ha9/505689684803614.jpg"
-    },
-    {
       "code": "163666",
       "name": "宜而爽 1/2 除臭休閒襪 9入組",
       "price": "$469",
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h70/h7f/503697418158110.jpg"
-    },
-    {
-      "code": "1957334",
-      "name": "Puma 女慢跑運動鞋",
-      "price": "$797",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hdc/haf/505689522929694.jpg"
     },
     {
       "code": "8527267-BLU",
@@ -6499,22 +6523,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h8c/ha4/434798767636510.jpg"
     },
     {
-      "code": "155825-B",
-      "name": "SIDAS 3Feet 低足弓薄型鞋墊 2雙組",
-      "price": "$1,745",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hcc/h8c/157251935928350.jpg"
-    },
-    {
-      "code": "155821-B",
-      "name": "SIDAS 3Feet 中足弓薄型鞋墊 2雙組",
-      "price": "$1,745",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h80/hb2/157251921772574.jpg"
-    },
-    {
       "code": "155784-B",
       "name": "F-SEASONS 60吋極致撥水全碳纖直傘",
       "price": "$989",
@@ -6529,14 +6537,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h2a/h75/439233885011998.jpg"
-    },
-    {
-      "code": "144435-B",
-      "name": "SIDAS 緩震凝膠記憶鞋墊 2雙組",
-      "price": "$959",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/hcb/hb2/157251812458526.jpg"
     },
     {
       "code": "1917895",
@@ -12225,14 +12225,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/hc2/h0b/488032512868382.jpg"
-    },
-    {
-      "code": "160154",
-      "name": "COCODOR 花境之遇香氛 4件組",
-      "price": "$769",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h33/h38/450418247532574.jpg"
     },
     {
       "code": "159437",
@@ -23291,6 +23283,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h23/hdc/506508245434398.jpg"
     },
     {
+      "code": "160154",
+      "name": "COCODOR 花境之遇香氛 4件組",
+      "price": "$769",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h33/h38/450418247532574.jpg"
+    },
+    {
       "code": "163325",
       "name": "普利司通 265/35 R19 98Y POTENZA SPORT EVO 輪胎",
       "price": "點入確認價格",
@@ -26633,14 +26633,6 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/he7/h0e/505969142562846.jpg"
-    },
-    {
-      "code": "115777",
-      "name": "Tidy Cats 高效清香凝結罐裝貓砂 6.35公斤 X 3罐",
-      "price": "$759",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h84/hc5/61939548454942.jpg"
     },
     {
       "code": "2048748",
@@ -30929,6 +30921,14 @@
       "original_price": null,
       "discount": null,
       "img": "https://www.costco.com.tw/medias/sys_master/images/h83/hf0/243378399543326.jpg"
+    },
+    {
+      "code": "115777",
+      "name": "Tidy Cats 高效清香凝結罐裝貓砂 6.35公斤 X 3罐",
+      "price": "$759",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h84/hc5/61939548454942.jpg"
     },
     {
       "code": "1487739",
@@ -39699,14 +39699,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h51/hcc/69511097679902.jpg"
     },
     {
-      "code": "151137",
-      "name": "蘇菲 超熟睡夜用草本衛生棉 35公分 13片 X 16包",
-      "price": "$799",
-      "original_price": "$999",
-      "discount": "$200",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h6e/h9b/330166881386526.jpg"
-    },
-    {
       "code": "160747",
       "name": "舒特膚 活化緊緻潤膚霜 340公克 X 2入",
       "price": "$979",
@@ -39721,14 +39713,6 @@
       "original_price": "$499",
       "discount": "$100",
       "img": "https://www.costco.com.tw/medias/sys_master/images/h06/hdc/504581718704158.jpg"
-    },
-    {
-      "code": "1134089",
-      "name": "元進莊 冷凍麻油雞 1.2公斤 X 2入",
-      "price": "$529",
-      "original_price": "$629",
-      "discount": "$100",
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h05/h51/520916774780958.jpg"
     },
     {
       "code": "142926",
@@ -40083,14 +40067,6 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/h55/h61/139437318078494.jpg"
     },
     {
-      "code": "152867",
-      "name": "Dinto 水光鏡面唇釉 3.5公克 X 3入",
-      "price": "$497",
-      "original_price": null,
-      "discount": null,
-      "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/h99/432345022201886.jpg"
-    },
-    {
       "code": "888120",
       "name": "Dr.B 保博適 綜合維生素B群 微發泡口含錠 30錠 X 2入",
       "price": "$397",
@@ -40283,6 +40259,14 @@
       "img": "https://www.costco.com.tw/medias/sys_master/images/ha0/h34/368770434793502.jpg"
     },
     {
+      "code": "151137",
+      "name": "蘇菲 超熟睡夜用草本衛生棉 35公分 13片 X 16包",
+      "price": "$799",
+      "original_price": "$999",
+      "discount": "$200",
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h6e/h9b/330166881386526.jpg"
+    },
+    {
       "code": "3226803",
       "name": "Over & Back 陶瓷餐具 16件組",
       "price": "$799",
@@ -40305,6 +40289,14 @@
       "original_price": "$529",
       "discount": "$100",
       "img": "https://www.costco.com.tw/medias/sys_master/images/hb1/h50/506938225786910.jpg"
+    },
+    {
+      "code": "152867",
+      "name": "Dinto 水光鏡面唇釉 3.5公克 X 3入",
+      "price": "$497",
+      "original_price": null,
+      "discount": null,
+      "img": "https://www.costco.com.tw/medias/sys_master/images/h2b/h99/432345022201886.jpg"
     },
     {
       "code": "158219",
